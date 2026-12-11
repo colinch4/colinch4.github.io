@@ -1,27 +1,24 @@
 # Colin's Blog
 
-GitHub Pages에서 운영하는 Jekyll 블로그다. 글의 날짜와 파일명으로 기존 URL을 만든다.
+GitHub Pages에서 운영하는 Jekyll 블로그다. 기존 글은 날짜와 파일명으로 만든 URL을 유지한다. 과거 글은 일괄 제외하지 않는다.
 
-## 공개 범위
+## 빌드와 검증
 
-- `_posts/2023/` 원본은 저장소에 보관한다. 공개 빌드에는 `scripts/retained-2023.tsv`에 등록된 글만 들어간다.
-- 초기 목록은 Search Console의 현재 색인 목록과 최근 16개월 검색 실적에서 확인한 URL을 합쳐 만들었다. 다른 연도의 글과 기존 사이트 인증 파일을 함께 배포한다.
-- 2023년 글을 보완해 다시 공개할 때는 원본 경로와 기존 URL 경로를 탭으로 구분해 목록에 추가한다. 검색 데이터에만 있는 깨진 URL 표기는 원본의 정상 URL로 대신한다.
-- 배포 후 제외된 글 주소는 GitHub Pages의 404 응답을 반환한다. 새 글은 2023년 이외의 연도 경로에 작성한다.
-
-## 로컬 확인
-
-Jekyll 3.10과 `jekyll-paginate`, `jekyll-seo-tag`, `kramdown-parser-gfm`이 설치된 상태에서 실행한다.
+Ruby 3.3과 Gemfile에 지정한 Jekyll을 사용한다.
 
 ```sh
+bundle install
 build_dir="$(mktemp -d)"
-python3 scripts/prepare_pages.py stage "$build_dir/source"
-JEKYLL_ENV=production jekyll build --source "$build_dir/source" --destination "$build_dir/site"
-python3 scripts/prepare_pages.py verify "$build_dir/site"
+JEKYLL_ENV=production bundle exec jekyll build --safe --destination "$build_dir/site"
+python3 scripts/prepare_pages.py "$build_dir/site"
 ```
 
-## GitHub Pages
+두 번째 명령은 생성된 글을 기준으로 월별 XML 사이트맵을 작성하고, 게시 월과 날짜별 HTML 아카이브 및 검색 데이터를 생성한다. 각 사이트맵의 주소 수와 크기, 게시물 응답 파일, 중복, 복구 URL, AdSense 설정, 소유권 인증 파일과 배포 크기를 확인한다.
 
-저장소의 **Settings → Pages → Build and deployment → Source**에서 **GitHub Actions**를 선택한다. `Publish the blog` 워크플로가 공개용 소스를 구성하고, 사이트맵 대상 및 승인 목록의 URL과 검색엔진 인증 파일, AdSense 스크립트를 검증한 후 배포한다.
+운영 사이트의 게시물 경로를 줄 단위로 저장한 파일이 있다면 `--baseline 파일경로`를 붙여 URL 누락 검사도 실행한다. 비교에는 같은 주소의 퍼센트 인코딩 차이를 반영한다.
 
-소유권 확인 URL, `ads.txt`, GA4 및 AdSense 계정 식별자는 그대로 사용한다. 기존에 제출한 `/sitemap_index.xml`과 `/feed.xml` 주소도 계속 사용할 수 있다. 네이버와 Bing, Yandex에 연결된 속성은 기존 주소에서 관리한다.
+## 운영 반영
+
+**Settings → Pages → Build and deployment → Source**가 **GitHub Actions**여야 한다. 기본 브랜치에 반영하기 전에 개선 브랜치의 빌드 결과를 검토한다. `Publish the blog` 워크플로는 게시물 전체를 빌드하고 검증을 통과한 산출물만 배포한다.
+
+`/sitemap_index.xml`, `/sitemap.xml`, `/feed.xml`와 기존 검색엔진 소유권 확인 URL을 유지한다. 배포 후 Search Console에서 사이트맵을 다시 읽는지 확인하고, 복구하거나 개선한 대표 글은 URL 검사에서 재크롤링을 요청한다.

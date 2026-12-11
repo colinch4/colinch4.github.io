@@ -81,3 +81,11 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
   .article-list li { grid-template-columns: 1fr; gap: 0; padding-top: .55rem; }
   .article-list a { padding-top: .15rem; }
 }
+
+.archive-links { padding-inline-start: 1.3rem; }
+.archive-links li { overflow-wrap: anywhere; }
+.archive-links a { display: inline-block; min-height: 44px; padding-block: .45rem; }
+#archive-search + section, #archive-search ~ section { margin-top: 2rem; }
+.archive-period { display: grid; grid-template-columns: auto minmax(0, 12rem); align-items: center; gap: .5rem; margin-bottom: .7rem; }
+.archive-period label { margin: 0; }
+.archive-period select { min-height: 44px; padding: .35rem; font: inherit; color: var(--ink); background: var(--white); border: 1px solid #7d9286; border-radius: .55rem; }

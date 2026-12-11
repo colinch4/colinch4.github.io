@@ -4,8 +4,14 @@ title: 글 찾기
 permalink: /archive/
 description: 제목과 태그로 Colin의 개발 노트를 검색한다.
 ---
-<div id="archive-search" data-index="{{ '/archive/posts.json' | relative_url }}">
+<div id="archive-search" data-index="{{ '/archive/catalog.json' | relative_url }}">
   <form class="search-form" role="search" action="{{ '/archive/' | relative_url }}">
+    <div class="archive-period">
+      <label for="search-period">게시 월</label>
+      <select id="search-period" name="month">
+        <option value="">전체 기간</option>
+      </select>
+    </div>
     <label for="search-query">제목 또는 태그</label>
     <div class="search-row">
       <input type="search" id="search-query" name="q" placeholder="예: Flutter, 네트워크" required maxlength="120">
@@ -22,5 +28,6 @@ description: 제목과 태그로 Colin의 개발 노트를 검색한다.
     <p><a href="{{ '/page2/' | relative_url }}">이전 게시글 보기</a></p>
   </div>
 </div>
-<noscript><p>검색 기능에는 JavaScript가 필요하다. <a href="{{ '/tags/' | relative_url }}">태그 목록</a>이나 아래 글 링크로 이동할 수 있다.</p></noscript>
+<noscript><p>검색 기능에는 JavaScript가 필요하다. <a href="{{ '/tags/' | relative_url }}">태그 목록</a>이나 게시 월별 목록으로 이동할 수 있다.</p></noscript>
+<!-- archive-months -->
 <script src="{{ '/assets/js/archive.js' | relative_url }}" defer></script>

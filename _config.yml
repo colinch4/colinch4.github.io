@@ -48,13 +48,14 @@ timezone:           Asia/Seoul
 permalink:          /:year-:month-:day/:title/
 
 # Pagination
-paginate:           18
+paginate:           100
 paginate_path:      /page:num/
 
 # Markdown
 markdown:           kramdown
 kramdown:
   input:            GFM
+  syntax_highlighter: none
 
 # Sass
 sass:
@@ -81,4 +82,5 @@ plugins:
   - jekyll-seo-tag
   - jekyll-paginate
 
-exclude:            [vendor]
+whitelist:          [jekyll-seo-tag, jekyll-paginate]
+exclude:            [vendor, scripts, README.md, Gemfile, Gemfile.lock]
