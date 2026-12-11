@@ -1,5 +1,6 @@
 """Generate navigable archives and sitemaps from the rendered Jekyll posts."""
 import argparse
+import gzip
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -230,7 +231,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
     baseline = parser.add_mutually_exclusive_group()
-    baseline.add_argument("--baseline", type=Path, help="Newline-separated production post paths")
+    baseline.add_argument("--baseline", type=Path, help="Newline-separated production post paths, optionally gzip-compressed")
     baseline.add_argument("--compare-live", action="store_true", help="Check URLs in the live sitemap index")
     args = parser.parse_args()
     directory = args.directory.resolve()
@@ -244,7 +245,11 @@ def main():
     write_archive(directory, groups)
     live = production_posts() if args.compare_live else set()
     if args.baseline:
-        live = set(args.baseline.read_text(encoding="utf-8").splitlines())
+        open_baseline = gzip.open if args.baseline.suffix == ".gz" else open
+        with open_baseline(args.baseline, "rt", encoding="utf-8") as file:
+            live = set(file.read().splitlines())
+        if not live:
+            raise ValueError("The published URL baseline is empty")
     verify(directory, posts, live)
     (directory / "archive/posts.json").unlink()
 

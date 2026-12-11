@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
@@ -28,7 +28,7 @@ jobs:
           JEKYLL_ENV: production
         run: bundle exec jekyll build --safe --destination _site
       - name: Generate and verify sitemaps and archive pages
-        run: python3 scripts/prepare_pages.py _site --compare-live
+        run: python3 scripts/prepare_pages.py _site --baseline scripts/published-urls.txt.gz
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
         with:
