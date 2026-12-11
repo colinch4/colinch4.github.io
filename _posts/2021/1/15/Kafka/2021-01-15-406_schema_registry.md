@@ -1,37 +1,33 @@
 ---
 layout: post
-title: "[Kafka] 6장. 스키마 레지스트리"
-description: " "
+title: "Kafka Schema Registry — Avro 필드를 추가할 때 호환성 확인"
+description: "Avro 이벤트에 필드를 추가할 때 기본값, BACKWARD와 BACKWARD_TRANSITIVE의 차이, 소비자와 생산자의 배포 순서를 예제로 확인한다."
 date: 2021-01-15
-tags: [kafka]
+lastmod: 2026-12-11
+tags: [kafka, avro, schema-registry]
 comments: true
 share: true
 ---
 
-## Kafka 기초 다지기
+Kafka에 저장된 기존 Avro 이벤트를 새 소비자가 읽어야 한다면, 새 필드를 추가하기 전에 읽기 스키마의 기본값을 확인한다. 예를 들어 예전 주문 이벤트에는 할인 코드가 없으므로, 새 스키마에서 이 필드에 기존 데이터에 적용할 값을 정의한다.
 
- **출처 : [카프카 핵심 가이드 (O'Reilly)](https://book.naver.com/bookdb/book_detail.nhn?bid=14093855)**
+| 호환성 설정 | 확인할 방향 |
+| --- | --- |
+| `BACKWARD` | 새 스키마로 직전 버전의 데이터를 읽을 수 있는지 확인한다. |
+| `BACKWARD_TRANSITIVE` | 새 스키마로 등록된 모든 이전 버전의 데이터를 읽을 수 있는지 확인한다. |
+| `FORWARD` | 직전 스키마로 새 버전의 데이터를 읽을 수 있는지 확인한다. |
+| `FULL` | 직전 버전과 양쪽 방향으로 호환되는지 확인한다. |
 
-#### 목차
+아래는 기존 Avro 레코드 스키마의 `fields` 배열에 넣을 필드 정의다. 옛 레코드에 이 필드가 없으면 새 읽기 스키마가 `null`을 사용한다.
 
-1. [카프카 훑어보기](https://colinch4.github.io/2021-01-15/401_Intro/)
-2. [범용 메시지 큐와 비교하기](https://colinch4.github.io/2021-01-15/402_compare/)
-3. [카프카 프로듀서 : 카프카에 메시지 쓰기](https://colinch4.github.io/2021-01-15/403_producer/)
-4. [카프카 컨슈머 : 중요 개념](https://colinch4.github.io/2021-01-15/404_consumer_core/)
-5. [카프카 컨슈머 : 카프카에서 데이터 읽기](https://colinch4.github.io/2021-01-15/405_consumer_use/)
-6. **스키마 레지스트리**
-7. [카프카 내부 메커니즘](https://colinch4.github.io/2021-01-15/407_inside/)
-8. [신뢰성 있는 데이터 전달](https://colinch4.github.io/2021-01-15/408_reliability/)
-9. [데이터 파이프라인 구축하기](https://colinch4.github.io/2021-01-15/409_data_pipeline/)
+```json
+{
+  "name": "couponCode",
+  "type": ["null", "string"],
+  "default": null
+}
+```
 
-- [confluent 예제](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2021/1/15/Kafka/2021-01-15-99_confluent_example)
-- [schema registry 예제](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2021/1/15/Kafka/2021-01-15-99_schema_registry_example)
+오래된 데이터를 다시 읽는 소비자라면 직전 스키마뿐 아니라 실제로 재처리할 가장 오래된 버전으로도 역직렬화를 확인한다. `BACKWARD`만 요구하는 경우에는 새 소비자를 먼저 배포하고, 이전 소비자가 모두 교체된 뒤 새 생산자를 배포하는 순서를 고려한다. 호환성 검사에 통과해도 소비자의 비즈니스 로직이 `null`을 허용하는지 별도로 확인한다.
 
-
-
-------
-
-## 스키마 레지스트리
-
-### 1. 
-
+[Confluent Schema Registry 스키마 변경과 호환성](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html)
