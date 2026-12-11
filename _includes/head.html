@@ -1,66 +1,29 @@
 <head>
   <meta charset="utf-8">
-  <meta name="NaverBot" content="All"/>
-  <meta name="NaverBot" content="index,follow"/>
-  <meta name="Yeti" content="All"/>
-  <meta name="Yeti" content="index,follow"/>	
-  <meta name="google-site-verification" content="a0juri_ZWoD0x4I16apXAsasl419-Vf6qpz1DzD39QQ" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="개발 강좌 블로그">
-  <meta property="og:type" content="website"> 
-  <meta property="og:title" content="colin's 블로그">
-  <meta property="og:description" content="개발 강좌 블로그">
-  <meta property="og:image" content="https://colinch4.github.io/images/2018-03-28-1.PNG">
-  <meta property="og:url" content="https://colinch4.github.io">
-  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.name }}{% endif %}</title>
-  
+  {% if page.url == "/" %}<meta name="google-site-verification" content="a0juri_ZWoD0x4I16apXAsasl419-Vf6qpz1DzD39QQ">{% endif %}
+  {% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+  {% if page.layout == 'post' %}
+  {%- assign summary = page.description | strip -%}
+  {%- if summary == '' or summary == nil -%}
+    {%- assign summary = page.excerpt | strip_html | normalize_whitespace | truncate: 155 -%}
+  {%- endif %}
+  <title>{{ page.title | escape }}</title>
+  <link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+  {% if summary != '' %}<meta name="description" content="{{ summary | escape }}">{% endif %}
+  <meta property="og:type" content="article">
+  {% else %}{% seo %}{% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32x32.png' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml" href="{{ '/feed.xml' | absolute_url }}" title="{{ site.name | escape }}">
+  <meta name="theme-color" content="#f7f8f5">
+
   <script data-ad-client="ca-pub-8520309069286753" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-
-  <script async custom-element="amp-auto-ads"
-        src="https://cdn.ampproject.org/v0/amp-auto-ads-0.1.js">
-  </script>
-
-  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TZLP94MENS"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-
     gtag('config', 'G-TZLP94MENS');
   </script>
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css" type="text/css">
-
-  <!-- Font -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link href='//spoqa.github.io/spoqa-han-sans/css/SpoqaHanSans-kr.css' rel='stylesheet' type='text/css'>
-  <link href="https://fonts.googleapis.com/css?family=Ubuntu+Mono" rel="stylesheet">
-
-  <link rel="alternate" type="application/rss+xml" href="{{ site.url }}/feed.xml" title="{{ site.title }} Feed">
-
-  <link rel="apple-touch-icon" sizes="57x57" href="{{ site.baseurl }}/assets/images/apple-icon-57x57.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="{{ site.baseurl }}/assets/images//apple-icon-60x60.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="{{ site.baseurl }}/assets/images//apple-icon-72x72.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="{{ site.baseurl }}/assets/images//apple-icon-76x76.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="{{ site.baseurl }}/assets/images//apple-icon-114x114.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="{{ site.baseurl }}/assets/images//apple-icon-120x120.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="{{ site.baseurl }}/assets/images//apple-icon-144x144.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="{{ site.baseurl }}/assets/images//apple-icon-152x152.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="{{ site.baseurl }}/assets/images//apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192"  href="{{ site.baseurl }}/assets/images//android-icon-192x192.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="{{ site.baseurl }}/assets/images//favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="{{ site.baseurl }}/assets/images//favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="{{ site.baseurl }}/assets/images//favicon-16x16.png">
-  <link rel="manifest" href="{{ site.baseurl }}/assets/images//manifest.json">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="{{ site.baseurl }}/assets/images//ms-icon-144x144.png">
-  <meta name="theme-color" content="#ffffff">
-
-  {% seo %}
-
-
-  {% include google-analytics.html %}
-  
 </head>

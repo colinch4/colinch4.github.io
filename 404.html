@@ -1,14 +1,8 @@
 ---
-layout: default
+layout: page
 permalink: /404.html
-title: 404 Not Found
+title: 페이지를 찾을 수 없다
+noindex: true
 ---
-<header>
-  <h1 class="header-small">
-    <a href="{{site.url}}{{site.baseurl}}">{{ site.name }}</a>
-  </h1>
-</header>
-<div class="page">
-  <h1 class="page-title">{{ page.title }}</h1>
-  <span>Sorry, but the page you were trying to view does not exist.</span>
-</div>
+<p>주소가 바뀌었거나 공개가 종료된 글일 수 있다.</p>
+<a class="action-link" href="{{ '/archive/' | relative_url }}">글 검색하기 <span aria-hidden="true">→</span></a>
