@@ -185,7 +185,44 @@ def production_posts():
     return live
 
 
-def verify(directory, posts, live):
+def write_post_redirects(directory, posts):
+    redirects = json.loads((ROOT / "scripts/post-redirects.json").read_text(encoding="utf-8"))
+    published = {unquote(post["url"]) for post in posts}
+    indexable = {unquote(post["url"]) for post in posts if post["indexable"]}
+    for source, target in redirects.items():
+        if not re.fullmatch(r"/\d{4}-\d{2}-\d{2}/[^/]+/", source) or unquote(source) != source:
+            raise ValueError(f"Expected a decoded post URL: {source}")
+        path = output_path(directory, source)
+        if source in published or path.exists():
+            raise ValueError(f"Redirect source still exists: {source}")
+        if target not in indexable:
+            raise ValueError(f"Redirect target must be an indexable post: {target}")
+        destination = escape(ORIGIN + target, quote=True)
+        write(directory, source, (
+            '<!doctype html><html lang="ko"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            '<title>통합 게시물로 이동</title>'
+            f'<link rel="canonical" href="{destination}">'
+            f'<meta http-equiv="refresh" content="0;url={destination}"></head>'
+            f'<body><p><a href="{destination}">통합 게시물 읽기</a></p></body></html>\n'
+        ))
+    return set(redirects)
+
+
+def verify_post_removals(directory, posts, redirects):
+    removed = json.loads((ROOT / "scripts/post-removals.json").read_text(encoding="utf-8"))
+    published = {unquote(post["url"]) for post in posts}
+    if len(removed) != len(set(removed)):
+        raise ValueError("Duplicate post removal URL")
+    for url in removed:
+        if not re.fullmatch(r"/\d{4}-\d{2}-\d{2}/[^/]+/", url) or unquote(url) != url:
+            raise ValueError(f"Expected a decoded post URL: {url}")
+        if url in published or url in redirects or output_path(directory, url).exists():
+            raise ValueError(f"Removed post still exists: {url}")
+    return set(removed)
+
+
+def verify(directory, posts, live, redirects, removed):
     for name in VERIFY_FILES:
         if (directory / name).read_bytes() != (ROOT / name).read_bytes():
             raise ValueError(f"Verification or advertising file changed: {name}")
@@ -193,9 +230,10 @@ def verify(directory, posts, live):
     if RESTORED_POST not in public:
         raise ValueError("The repaired article URL is missing")
     if live:
-        if missing := live - public:
+        if missing := live - public - redirects - removed:
             raise ValueError(f"{len(missing)} production URLs are missing: {sorted(missing)[:12]}")
-        print(f"Verified all {len(live):,} production post URLs")
+        print(f"Checked {len(live):,} production post URLs: "
+              f"{len(live & redirects):,} redirects and {len(live & removed):,} confirmed removals")
 
     index = ET.parse(directory / "sitemap_index.xml").getroot()
     sitemap_paths = set()
@@ -243,6 +281,8 @@ def main():
         groups[post["date"][:7]].append(post)
     write_sitemaps(directory, groups)
     write_archive(directory, groups)
+    redirects = write_post_redirects(directory, posts)
+    removed = verify_post_removals(directory, posts, redirects)
     live = production_posts() if args.compare_live else set()
     if args.baseline:
         open_baseline = gzip.open if args.baseline.suffix == ".gz" else open
@@ -250,7 +290,7 @@ def main():
             live = set(file.read().splitlines())
         if not live:
             raise ValueError("The published URL baseline is empty")
-    verify(directory, posts, live)
+    verify(directory, posts, live, redirects, removed)
     (directory / "archive/posts.json").unlink()
 
 
