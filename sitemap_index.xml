@@ -1,15 +1,7 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap>
-    <loc>https://colinch4.github.io/sitemap_1.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>https://colinch4.github.io/sitemap_2.xml</loc>
-  </sitemap>
-    <sitemap>
-    <loc>https://colinch4.github.io/sitemap_3.xml</loc>
-  </sitemap>
-    <sitemap>
-    <loc>https://colinch4.github.io/sitemap_4.xml</loc>
-  </sitemap>
+  <sitemap><loc>{{ '/sitemap.xml' | absolute_url | xml_escape }}</loc></sitemap>
 </sitemapindex>

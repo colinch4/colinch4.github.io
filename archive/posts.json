@@ -1,0 +1,10 @@
+---
+layout: null
+---
+[
+{% assign canonical_posts = site.posts | group_by: 'url' -%}
+{% for group in canonical_posts -%}
+{% assign post = group.items | first -%}
+  {"title":{{ post.title | jsonify }},"url":{{ post.url | relative_url | jsonify }},"date":{{ post.date | date: '%Y-%m-%d' | jsonify }},"tags":{{ post.tags | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor -%}
+]

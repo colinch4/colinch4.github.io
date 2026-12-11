@@ -1,37 +1,27 @@
 ---
 layout: default
 ---
-<header>
-  <div class="header-small">
-    <a href="{{site.url}}{{site.baseurl}}">{{ site.name }}</a>
-  </div>
-</header>
-<div class="post">
-  <div class="post-title">{{ page.title }}</div>
-  <span class="post-date">
-    <time>{{ page.date | date_to_string }}</time>
-  </span>
-  <div class="post-tag">
-    <ul>
+<article class="post">
+  <header class="post-header">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.tags.size > 0 %}
+    <ul class="pills" aria-label="태그">
       {% for tag in page.tags %}
-      <li>
-        <a href="{{ site.url }}{{ site.baseurl }}/tags#{{ tag }}">
-          <span>{{ tag }}</span>
-        </a>
-      </li>
-      {% unless forloop.last %}{% endunless %}
+      <li><a href="{{ '/archive/' | relative_url }}?tag={{ tag | url_encode }}">{{ tag | escape }}</a></li>
       {% endfor %}
     </ul>
-  </div>
+    {% endif %}
+  </header>
 
-  {{ content }}
-  
-  <!-- Disqus -->
+  <div class="post-content">{{ content }}</div>
+
   {% if page.comments != false and site.disqus.id %}
-  <div class="post-disqus">
-      <section id="disqus_thread"></section>
-      {% include disqus.html %}
-  </div>
+  <details class="comments" data-disqus="{{ site.disqus.id | escape }}">
+    <summary>댓글 보기</summary>
+    <div id="disqus_thread"></div>
+    <noscript><p>댓글을 보려면 JavaScript를 켜 주세요.</p></noscript>
+  </details>
+  <script src="{{ '/assets/js/comments.js' | relative_url }}" defer></script>
   {% endif %}
-
-</div>
+</article>

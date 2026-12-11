@@ -1,28 +1,26 @@
 ---
 layout: page
-title: Archive
+title: 글 찾기
+permalink: /archive/
+description: 제목과 태그로 Colin의 개발 노트를 검색한다.
 ---
-<div class="archive">
-  <div class="archive-list">
-  {% if site.posts.size == 0 %}
-    <h2>No post found</h2>
-  {% else %}
-  {% for post in site.posts %}
-    <div class="archive-list-post">
-      {% if post.link %}
-      <a href="{{ post.link }}">
-      {% else %}
-      <a href="{{ post.url | prepend: site.baseurl }}">
-      {% endif %}  
-        <span class="archive-list-post-title">
-          {{ post.title }}
-        </span>
-        <span class="archive-list-post-date">
-          <time>| {{ post.date | date_to_string }}</time>
-        </span>
-      </a>
+<div id="archive-search" data-index="{{ '/archive/posts.json' | relative_url }}">
+  <form class="search-form" role="search" action="{{ '/archive/' | relative_url }}">
+    <label for="search-query">제목 또는 태그</label>
+    <div class="search-row">
+      <input type="search" id="search-query" name="q" placeholder="예: Flutter, 네트워크" required maxlength="120">
+      <button type="submit">검색</button>
     </div>
-  {% endfor %}
-  {% endif %}
+  </form>
+  <p id="search-status" role="status" hidden></p>
+  <ul id="search-results" class="article-list" hidden></ul>
+  <button id="search-more" type="button" hidden>결과 더 보기</button>
+  <div id="archive-recent">
+    <h2>최근 글</h2>
+    {% assign recent_posts = site.posts | slice: 0, 18 %}
+    {% include post-list.html posts=recent_posts %}
+    <p><a href="{{ '/page2/' | relative_url }}">이전 게시글 보기</a></p>
   </div>
 </div>
+<noscript><p>검색 기능에는 JavaScript가 필요하다. <a href="{{ '/tags/' | relative_url }}">태그 목록</a>이나 아래 글 링크로 이동할 수 있다.</p></noscript>
+<script src="{{ '/assets/js/archive.js' | relative_url }}" defer></script>

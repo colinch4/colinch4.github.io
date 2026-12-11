@@ -1,11 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="{{ page.lang | default: 'ko' }}">
 {% include head.html %}
 <body>
-  <div class="content-container">
+  <a class="skip-link" href="#content">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="site-name" href="{{ '/' | relative_url }}">{{ site.name | escape }}</a>
+      <nav aria-label="주 메뉴">
+        <a href="{{ '/archive/' | relative_url }}">글 찾기</a>
+        <a href="{{ '/tags/' | relative_url }}">태그</a>
+        <a href="{{ '/about/' | relative_url }}">소개</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="shell" tabindex="-1">
     {{ content }}
-
-    {% include footer.html %}
-  </div>
+  </main>
+  {% include footer.html %}
 </body>
 </html>

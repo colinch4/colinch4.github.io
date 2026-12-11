@@ -1,72 +1,26 @@
 ---
 layout: default
+title: 개발 노트
+description: Flutter와 웹 개발, 프로그래밍을 공부하며 정리한 개발 노트.
 ---
-
-<header class="header">
-  <div class="header-title">
-    <a href="{{ site.url }}{{ site.baseurl }}">{{ site.name }}</a>
-  </div>
-  <nav class="header-nav">
-    {% for nav in site.nav %}
-    {% if nav.url contains 'http://' or nav.url contains 'https://' %}
-    <a href="{{ nav.url }}">{{ nav.name }}</a>
-    {% else %}
-    <a href="{{ nav.url | prepend: site.baseurl }}">{{ nav.name }}</a>
-    {% endif %}
-    {% endfor %}
-  </nav>
-</header>
-
-<div class="list">
-{% if site.posts.size == 0 %}
-  <h2>No post found</h2>
-{% else %}
-<!-- This loops through the paginated posts -->
-{% for post in paginator.posts %}
-  <div class="list-post">
-    {% if post.link %}
-    <a href="{{ post.link }}">
-    {% else %}
-    <a href="{{ post.url | prepend: site.baseurl }}">
-    {% endif %}  
-      <div class="list-post-date">
-        <time>{{ post.date | date_to_string }}</time>
-      </div>
-      <div class="list-post-title">
-        {{ post.title }}
-      </div>
-      {% if post.description %}
-      <div class="list-post-desc">
-        {{ post.description }}
-      </div>
-      {% endif %}
-    </a>
-
-
-  </div>
-{% endfor %}
-  <!-- Pagination links -->
-  <div class="list-pagination">
-    <span class="list-pagination-previous">
-      {% if paginator.previous_page %}
-        <a href="{{ paginator.previous_page_path | prepend: site.baseurl }}" class="previous">
-          &#xE000; previous
-        </a>
-      {% else %}
-
-      {% endif %}
-    </span>
-
-    <span class="list-pagination-next">
-      {% if paginator.next_page %}
-        <a href="{{ paginator.next_page_path | prepend: site.baseurl }}" class="next">
-          next &#xE001;
-        </a>
-      {% else %}
-
-      {% endif %}
-    </span>
-
-  </div>
+{% if paginator.page == 1 or paginator.page == nil %}
+<section class="intro">
+  <h1>개발 노트</h1>
+  <p>Flutter와 웹 개발, 프로그래밍을 공부하고 구현하며 정리한 글을 모았다.</p>
+  <a class="action-link" href="{{ '/archive/' | relative_url }}">글 검색하기 <span aria-hidden="true">→</span></a>
+</section>
 {% endif %}
-</div>
+<section class="listing">
+  {% if paginator.page > 1 %}<h1>글 목록 · {{ paginator.page }}페이지</h1>
+  {% else %}<h2>최근 게시글</h2>{% endif %}
+  {% assign recent_posts = paginator.posts %}
+  {% unless paginator.posts %}{% assign recent_posts = site.posts | slice: 0, 18 %}{% endunless %}
+  {% include post-list.html posts=recent_posts %}
+  {% if paginator.total_pages > 1 %}
+  <nav class="pagination" aria-label="글 목록 페이지">
+    {% if paginator.previous_page %}<a rel="prev" href="{{ paginator.previous_page_path | relative_url }}">이전 페이지</a>{% endif %}
+    <span>{{ paginator.page }} / {{ paginator.total_pages }}</span>
+    {% if paginator.next_page %}<a rel="next" href="{{ paginator.next_page_path | relative_url }}">다음 페이지</a>{% endif %}
+  </nav>
+  {% endif %}
+</section>

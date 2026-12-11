@@ -1,0 +1,47 @@
+name: Publish the blog
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Stage the public posts
+        run: |
+          python3 scripts/prepare_pages.py stage "$RUNNER_TEMP/blog-source"
+          mv "$RUNNER_TEMP/blog-source" ./.pages-source
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./.pages-source
+          destination: ./_site
+      - name: Verify URLs, AdSense and search verification files
+        run: python3 scripts/prepare_pages.py verify _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@v4
