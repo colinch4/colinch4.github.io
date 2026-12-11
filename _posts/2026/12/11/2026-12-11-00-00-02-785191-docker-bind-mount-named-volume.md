@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Docker bind mount와 named volume — 파일 공유와 데이터 영속화"
+title: "Docker bind mount와 volume 차이 — 호스트 파일 공유와 데이터 보존"
 description: "Docker 컨테이너에서 호스트 파일을 읽는 bind mount와 컨테이너 교체 뒤 데이터를 보존하는 named volume을 비교한다. CLI와 Python SDK 예제로 경로, 권한, 읽기 전용 설정을 확인한다."
 date: 2026-12-11
 permalink: /2026-12-11/docker-bind-mount-named-volume/
@@ -16,6 +16,8 @@ share: true
 | 로컬 설정 파일이나 소스 코드를 컨테이너에서 읽기 | Bind mount | Docker 데몬이 보는 절대 경로와 읽기 전용 여부 |
 | 데이터베이스나 앱 파일을 새 컨테이너에서 다시 사용하기 | Named volume | 새 컨테이너에 지정한 볼륨 이름과 대상 경로 |
 | 컨테이너에서 결과 파일 하나만 꺼내기 | `docker cp` | 복사 원본과 대상. 이후 변경은 서로 반영되지 않는다. |
+
+bind mount는 호스트 경로를 컨테이너에 연결하고, named volume은 Docker가 이름으로 관리하는 저장소를 연결한다. 컨테이너를 교체할 때 전자는 원본 경로를, 후자는 볼륨 이름을 다시 지정한다.
 
 ## Bind mount로 호스트 파일 읽기
 
@@ -69,5 +71,7 @@ print(result.decode().strip())
 ```
 
 예를 들어 위 코드를 `mount_demo.py`로 저장했다면 SDK가 설치된 환경에서 `DEMO_INPUT_DIR="$sample_dir" python mount_demo.py`를 실행한다. 쓰기가 실패하면 읽기 전용 설정부터 확인하고, 읽기·쓰기가 허용된 마운트라면 컨테이너 프로세스의 사용자와 호스트 디렉터리 권한을 비교한다. 마운트 직후 이미지에 있던 파일이 사라져 보인다면 대상 경로를 마운트가 가린 것인지 확인한다.
+
+두 CLI 예제는 Bash 문법을 검사했고, 마운트 옵션과 예상 결과는 공식 문서와 대조했다. Docker 데몬에서 실행할 때는 예제의 출력과 `Mounts` 값을 확인한다.
 
 [Docker bind mount 문서](https://docs.docker.com/engine/storage/bind-mounts/) · [Docker volume 문서](https://docs.docker.com/engine/storage/volumes/) · [Docker SDK for Python 문서](https://docker-py.readthedocs.io/en/stable/containers.html)

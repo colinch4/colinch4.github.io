@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Kafka Schema Registry — Avro 필드를 추가할 때 호환성 확인"
+title: "Kafka Schema Registry BACKWARD vs BACKWARD_TRANSITIVE — Avro 필드 추가"
 description: "Avro 이벤트에 필드를 추가할 때 기본값, BACKWARD와 BACKWARD_TRANSITIVE의 차이, 소비자와 생산자의 배포 순서를 예제로 확인한다."
 date: 2021-01-15
 lastmod: 2026-12-11
@@ -9,7 +9,7 @@ comments: true
 share: true
 ---
 
-Kafka에 저장된 기존 Avro 이벤트를 새 소비자가 읽어야 한다면, 새 필드를 추가하기 전에 읽기 스키마의 기본값을 확인한다. 예를 들어 예전 주문 이벤트에는 할인 코드가 없으므로, 새 스키마에서 이 필드에 기존 데이터에 적용할 값을 정의한다.
+Kafka에 저장된 기존 Avro 이벤트를 새 소비자가 읽어야 한다면, 새 필드를 추가하기 전에 읽기 스키마의 기본값을 확인한다. `BACKWARD`는 새 읽기 스키마를 직전 버전과 비교한다. `BACKWARD_TRANSITIVE`는 모든 이전 버전과 비교한다. 예전 주문 이벤트에 할인 코드가 없었다면 새 읽기 스키마에서 기본값을 지정한다.
 
 | 호환성 설정 | 확인할 방향 |
 | --- | --- |

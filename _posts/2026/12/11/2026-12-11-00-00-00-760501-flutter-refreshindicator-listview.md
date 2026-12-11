@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Flutter RefreshIndicator와 ListView — 빈 목록 새로고침과 실패 후 재시도"
+title: "Flutter RefreshIndicator가 안 뜰 때 — 빈 ListView 당겨서 새로고침"
 description: "Flutter에서 빈 목록을 당겨도 RefreshIndicator가 뜨게 하고, 요청이 끝날 때까지 표시를 유지한다. 실패 시 기존 목록을 보존하고 새로고침이나 재시도 버튼으로 다시 요청하는 예제를 제공한다."
 date: 2026-12-11
 permalink: /2026-12-11/flutter-refreshindicator-listview/
@@ -11,7 +11,7 @@ share: true
 ![Flutter의 초기 로딩, 목록 유지, 새로고침 실패와 재시도 흐름](/assets/images/flutter-refreshindicator-listview.png)
 빈 목록과 오류 화면도 같은 세로 스크롤 영역 안에 있어야 다시 당길 수 있다.
 
-목록이 비었을 때만 새로고침이 먹통이라면 `ListView`의 `physics`부터 확인한다. `AlwaysScrollableScrollPhysics`를 지정하면 내용이 화면보다 짧아도 아래로 당길 수 있다. 표시가 일찍 사라진다면 `onRefresh`에서 실제 요청이 끝날 때까지 기다리는지 확인한다.
+Flutter에서 당겨서 새로고침이 빈 목록에서만 먹통이라면 `ListView`의 `physics`부터 확인한다. `AlwaysScrollableScrollPhysics`를 지정하면 내용이 화면보다 짧아도 아래로 당길 수 있다. 표시가 일찍 사라진다면 `onRefresh`에서 실제 요청이 끝날 때까지 기다리는지 확인한다.
 
 | 증상 | 고칠 위치 |
 | --- | --- |
@@ -106,13 +106,13 @@ class _RefreshDemoState extends State<RefreshDemo> {
 }
 ```
 
-## 빈 화면과 실패를 확인하는 순서
+## 위젯 테스트로 확인한 빈 목록과 실패 후 재시도
 
 1. 첫 응답으로 빈 목록이 표시되면 아래로 당긴다. 약 0.8초 동안 새로고침 표시가 유지되고 항목이 나타난다.
 2. 다시 당기면 세 번째 요청이 실패한다. 오류 메시지가 표시되고 직전에 성공한 목록은 남는다.
 3. **재시도**를 누르거나 한 번 더 당겨 네 번째 요청을 보낸다. 목록이 교체되고 오류 메시지가 사라진다. 요청 중 버튼을 다시 눌러도 같은 `Future`를 사용한다.
 
-실제 앱에 붙일 때는 `_fetchItems`를 저장소나 API 호출로 교체한다. 요청이 진행되는 동안 화면을 떠날 수 있으므로 응답 뒤 `mounted` 확인을 유지한다. 초기 로딩에 별도 화면을 사용하더라도, 오류와 빈 상태에서는 당길 수 있는 세로 목록을 남긴다.
+로컬 Flutter 위젯 테스트에서 빈 목록의 당기기 동작, 실패할 때 기존 항목 유지, 재시도 후 목록 교체를 확인했다. 0.8초는 예제에서 정한 가상 응답 시간이다. 실제 앱에 붙일 때는 `_fetchItems`를 저장소나 API 호출로 교체한다. 요청이 진행되는 동안 화면을 떠날 수 있으므로 응답 뒤 `mounted` 확인을 유지한다. 초기 로딩에 별도 화면을 사용하더라도, 오류와 빈 상태에서는 당길 수 있는 세로 목록을 남긴다.
 
 ## 버튼에서도 같은 새로고침 표시 쓰기
 

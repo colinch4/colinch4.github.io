@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Python 정규식으로 문자열 추출하기 — findall의 튜플과 finditer의 위치"
+title: "Python re.findall과 re.finditer 차이 — 문자열, 튜플, 위치"
 description: "파이썬 re에서 첫 매치, 전체 문자열 목록, 캡처 그룹과 위치 중 무엇이 필요한지에 따라 search·match·fullmatch·findall·finditer를 고른다."
 date: 2026-12-11
 permalink: /2026-12-11/python-regex-findall-finditer/
@@ -21,7 +21,7 @@ share: true
 | 모든 일치 값 | `re.findall()` | 빈 리스트 |
 | 모든 일치 값과 위치 | `re.finditer()` | 항목이 없는 반복자 |
 
-## 같은 문자열에서 반환값 비교하기
+## findall이 문자열 대신 튜플을 반환하는 조건
 
 아래 예제는 공백으로 구분된 `키=숫자` 항목을 찾는다. 값만 모으거나 키와 값을 나눌 때는 캡처 수를 조정할 수 있다.
 
@@ -42,7 +42,7 @@ assert re.findall(r"([a-z]+)=([0-9]+)", text) == [
 
 ## 추출한 값의 위치까지 남기기
 
-아래 예제에서는 이름을 붙인 그룹으로 키와 숫자를 꺼내고, 원문에서 각 항목이 차지하는 범위를 확인한다.
+이름을 붙인 그룹으로 키와 숫자를 꺼내고, 원문에서 각 항목이 차지하는 범위를 확인한다. 이 코드는 앞 예제의 `text`에 이어 실행한다.
 
 ```python
 pattern = r"(?P<key>[a-z]+)=(?P<value>[0-9]+)"
@@ -58,5 +58,7 @@ assert re.fullmatch(pattern, text) is None
 ```
 
 `span()`의 끝 인덱스는 포함하지 않는다. 첫 항목의 범위가 `(0, 8)`이면 `text[0:8]`이 그 항목이다. 입력 한 칸 전체를 검증할 때는 우연히 부분 문자열이 일치하는 경우를 걸러낼 수 있도록 `fullmatch()`를 쓴다. 기본적으로 전체 검색은 서로 겹치지 않는 일치를 반환한다.
+
+두 코드 블록을 Python 3.9.6에서 이어서 실행해 문자열 목록, 튜플 목록, 두 일치 범위가 `assert`의 예상값과 일치하는 것을 확인했다.
 
 [Python 정규식 공식 문서](https://docs.python.org/3/library/re.html)
