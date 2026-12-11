@@ -4,7 +4,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from collections import defaultdict
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from urllib.request import urlopen
@@ -27,6 +27,10 @@ VERIFY_FILES = (
 )
 PUBLIC_PAGES = ("/", "/archive/", "/tags/", "/about/")
 RESTORED_POST = "/2021-05-31/컴퓨터-시스템-구조/"
+CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
+TITLE = re.compile(r"<title(?:[\s>])", re.I)
+DESCRIPTION = re.compile(r'<meta name="description"')
+SOCIAL_URL = re.compile(r'<meta property="og:url"')
 
 
 def output_path(directory, url):
@@ -53,8 +57,16 @@ def read_posts(directory):
     seen = set()
     for post in posts:
         key = unquote(post["url"])
-        if key in seen or not output_path(directory, post["url"]).is_file():
+        path = output_path(directory, post["url"])
+        if key in seen or not path.is_file():
             raise ValueError(f"Duplicate or missing rendered post: {post['url']}")
+        with path.open(encoding="utf-8") as file:
+            head = file.read(16_384).split("</head>", 1)[0]
+        canonical = [unquote(unescape(value)) for value in CANONICAL.findall(head)]
+        if canonical != [ORIGIN + key] or len(TITLE.findall(head)) != 1:
+            raise ValueError(f"Conflicting title or canonical: {post['url']}")
+        if len(DESCRIPTION.findall(head)) > 1 or len(SOCIAL_URL.findall(head)) > 1:
+            raise ValueError(f"Conflicting metadata: {post['url']}")
         seen.add(key)
     return posts
 

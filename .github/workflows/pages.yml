@@ -2,7 +2,7 @@ name: Publish the blog
 
 on:
   push:
-    branches: [master]
+    branches: [master, "improve/**"]
   pull_request:
     branches: [master]
   workflow_dispatch:
