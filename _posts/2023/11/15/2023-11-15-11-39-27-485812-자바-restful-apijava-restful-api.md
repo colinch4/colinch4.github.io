@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] 자바 RESTful API(Java RESTful API)"
-description: " "
+title: "자바 RESTful API(Java RESTful API)"
+description: "RESTful API란 무엇인가? 자바로 RESTful API 만들기 REST(Representational State Transfer)는 자원을 가리키는 URL을 통해 필요한 정보를 제공하는 간단하고 표준화된 아키텍처 스타일입니다."
 date: 2023-11-15
 tags: [java]
 comments: true
@@ -20,7 +20,7 @@ share: true
 
 REST(Representational State Transfer)는 자원을 가리키는 URL을 통해 필요한 정보를 제공하는 간단하고 표준화된 아키텍처 스타일입니다. RESTful API는 이러한 아키텍처 스타일을 따르는 API를 의미합니다.
 
-이번 블로그에서는 자바를 사용하여 RESTful API를 만드는 방법에 대해 알아보겠습니다.
+이번 블로그에서는 자바를 사용하여 RESTful API를 만드는 방법에 대해 정리합니다.
 
 ## REST란 무엇인가?
 

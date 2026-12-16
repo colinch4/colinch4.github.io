@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[swift] Swift PKRevealController와의 보안 취약점 분석 및 방지 방법"
-description: " "
+title: "Swift PKRevealController와의 보안 취약점 분석 및 방지 방법"
+description: "Swift PKRevealController는 iOS 앱에서 사이드 메뉴 기능을 구현할 때 널리 사용되는 라이브러리입니다. 그러나 최근 몇 가지 보안 취약점이 발견되어, 이러한 취약점에 대한 분석 및 방지 방법을 알아보려고 합니다."
 date: 2023-11-16
 tags: [swift]
 comments: true
@@ -45,7 +45,7 @@ guard isLoggedIn else {
 ```
 
 ## 4. 결론
-Swift PKRevealController는 매우 유용한 라이브러리이지만, 보안 취약점을 가지고 있을 수 있습니다. 따라서 앱의 보안을 강화하기 위해 개발자는 취약점을 분석하고 적절한 보안 메커니즘을 구현해야 합니다. 적절한 초기화 값과 권한 강화를 통해 보안 취약점을 방지하고, 사용자의 개인 정보 및 시스템 안전을 보장할 수 있습니다.
+Swift PKRevealController는 유용한 라이브러리이지만, 보안 취약점을 가지고 있을 수 있습니다. 따라서 앱의 보안을 강화하기 위해 개발자는 취약점을 분석하고 적절한 보안 메커니즘을 구현해야 합니다. 적절한 초기화 값과 권한 강화를 통해 보안 취약점을 방지하고, 사용자의 개인 정보 및 시스템 안전을 보장할 수 있습니다.
 
 ## 참고 자료
 - [PKRevealController GitHub 저장소](https://github.com/pkluz/PKRevealController)

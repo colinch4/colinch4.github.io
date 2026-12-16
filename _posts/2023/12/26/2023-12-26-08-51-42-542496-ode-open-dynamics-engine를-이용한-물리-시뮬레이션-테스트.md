@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)를 이용한 물리 시뮬레이션 테스트"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)를 이용한 물리 시뮬레이션 테스트"
+description: "물리 시뮬레이션은 게임 및 시뮬레이션 소프트웨어에서 중요한 부분을 차지합니다. ODE(Open Dynamics Engine)는 물리 시뮬레이션을 위한 오픈 소스 라이브러리입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
 ---
 
-물리 시뮬레이션은 게임 및 시뮬레이션 소프트웨어에서 중요한 부분을 차지합니다. ODE(Open Dynamics Engine)는 물리 시뮬레이션을 위한 오픈 소스 라이브러리입니다. 이번 포스트에서는 ODE를 이용하여 간단한 물리 시뮬레이션 테스트를 해보겠습니다.
+물리 시뮬레이션은 게임 및 시뮬레이션 소프트웨어에서 중요한 부분을 차지합니다. ODE(Open Dynamics Engine)는 물리 시뮬레이션을 위한 오픈 소스 라이브러리입니다. 
 
 ## ODE란?
 

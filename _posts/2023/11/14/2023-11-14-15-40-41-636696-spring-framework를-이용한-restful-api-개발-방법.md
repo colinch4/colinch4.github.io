@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Spring Framework를 이용한 RESTful API 개발 방법"
-description: " "
+title: "Java Spring Framework를 이용한 RESTful API 개발 방법"
+description: "Spring Framework는 Java 기반의 웹 애플리케이션을 개발하기 위해 널리 사용되고 있는 프레임워크입니다. 이러한 Spring Framework를 이용하여 RESTful API를 개발하는 방법을 알아봅시다."
 date: 2023-11-14
 tags: [java]
 comments: true
@@ -13,7 +13,7 @@ Spring Framework는 Java 기반의 웹 애플리케이션을 개발하기 위해
 ## 1. 프로젝트 설정과 의존성 추가
 Spring Boot를 이용하여 RESTful API를 개발하려면, 먼저 프로젝트를 설정하고 필요한 의존성을 추가해야 합니다. Maven이나 Gradle과 같은 빌드 도구를 사용하여 아래와 같이 의존성을 추가합니다.
 
-```
+```xml
 <dependencies>
     <dependency>
         <groupId>org.springframework.boot</groupId>
@@ -97,6 +97,3 @@ public class MyApplication {
 
 ## 6. API 호출 및 결과 확인
 Spring Boot가 실행되면, 정의한 API를 호출하여 결과를 확인할 수 있습니다. 예를 들어, `localhost:8080/users`로 GET 요청을 보내면 사용자 목록을 받아볼 수 있습니다.
-
-## 결론
-Spring Framework를 이용하여 RESTful API를 개발하는 방법을 알아보았습니다. 이를 통해 간단한 API를 구현하고 실행하여 결과를 확인할 수 있습니다. Spring Framework는 유연하고 강력한 기능을 제공하므로, 실제 프로젝트에서 RESTful API를 개발할 때 많은 도움이 될 것입니다.

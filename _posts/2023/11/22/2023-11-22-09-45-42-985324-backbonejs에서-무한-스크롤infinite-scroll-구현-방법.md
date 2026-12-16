@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[javascript] Backbone.js에서 무한 스크롤(Infinite Scroll) 구현 방법"
-description: " "
+title: "Backbone.js에서 무한 스크롤(Infinite Scroll) 구현 방법"
+description: "Backbone.js는 웹 애플리케이션 개발을 위한 자바스크립트 프레임워크로, 모델과 뷰를 효과적으로 관리할 수 있습니다. js를 사용하여 무한 스크롤(Infinite Scroll)을 구현하는 방법에 대해 정리합니다."
 date: 2023-11-22
 tags: [javascript]
 comments: true
 share: true
 ---
 
-Backbone.js는 웹 애플리케이션 개발을 위한 자바스크립트 프레임워크로, 모델과 뷰를 효과적으로 관리할 수 있습니다. 이번 포스트에서는 Backbone.js를 사용하여 무한 스크롤(Infinite Scroll)을 구현하는 방법에 대해 알아보겠습니다.
+Backbone.js는 웹 애플리케이션 개발을 위한 자바스크립트 프레임워크로, 모델과 뷰를 효과적으로 관리할 수 있습니다. js를 사용하여 무한 스크롤(Infinite Scroll)을 구현하는 방법에 대해 정리합니다.
 
 ## 1. 기본 설정
 
@@ -103,7 +103,7 @@ var ScrollContainerView = Backbone.View.extend({
 
 ## 3. 마치며
 
-이번 포스트에서는 Backbone.js를 사용하여 무한 스크롤을 구현하는 방법에 대해 알아보았습니다. 스크롤 이벤트 감지, 다음 페이지 아이템 로드, 그리고 아이템 렌더링을 위한 간단한 코드를 작성하여 무한 스크롤을 구현할 수 있습니다. 이를 활용하여 웹 애플리케이션의 사용자 경험을 향상시킬 수 있습니다.
+js를 사용하여 무한 스크롤을 구현하는 방법에 대해 알아보았습니다. 스크롤 이벤트 감지, 다음 페이지 아이템 로드, 그리고 아이템 렌더링을 위한 간단한 코드를 작성하여 무한 스크롤을 구현할 수 있습니다. 이를 활용하여 웹 애플리케이션의 사용자 경험을 향상시킬 수 있습니다.
 
 ## 참고 자료
 

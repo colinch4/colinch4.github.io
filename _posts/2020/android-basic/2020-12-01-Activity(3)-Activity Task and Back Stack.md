@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[안드로이드 기초] Activity Task & Back Stack"
-description: " "
+title: "안드로이드 기초 Activity Task & Back Stack"
+description: "Task는 특정 작업을 수행할 때 사용자와 상호작용하는 Activity의 모음이다. Activity는 Stack안에 정렬되며 이때 순서는 각 Activity가 열린 순서이다. 해당 Stack을 Back Stack이라고 한다."
 date: 2020-12-01
 tags: [android]
 comments: true
@@ -10,7 +10,7 @@ share: true
 
 ## Task
 
-![](https://developer.android.com/images/fundamentals/diagram_backstack.png?hl=ko)
+![diagram backstack](https://developer.android.com/images/fundamentals/diagram_backstack.png?hl=ko)
 
 **Task는 특정 작업을 수행할 때 사용자와 상호작용하는 Activity의 모음**이다. Activity는 **Stack안에 정렬되며 이때 순서는 각 Activity가 열린 순서이다. 해당 Stack을 Back Stack**이라고 한다.
 
@@ -62,7 +62,7 @@ launchMode는 Task에 대해 액티비티가 시작되는 방식을 지정한다
 
 아래 그림은 singleTask로 실행된 경우 백그라운드에 있던 Task가 스택 맨위에 위치하게 된다.
 
-![](https://developer.android.com/images/fundamentals/diagram_backstack_singletask_multiactivity.png?hl=ko)
+![diagram backstack singletask multiactivity](https://developer.android.com/images/fundamentals/diagram_backstack_singletask_multiactivity.png?hl=ko)
 
 **Intent Flag 사용**
 

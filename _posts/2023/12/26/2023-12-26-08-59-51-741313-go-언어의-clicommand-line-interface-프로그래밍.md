@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[go] Go 언어의 CLI(Command Line Interface) 프로그래밍"
-description: " "
+title: "Go 언어의 CLI(Command Line Interface) 프로그래밍"
+description: "CLI(Command Line Interface)는 사용자와 컴퓨터 사이의 상호작용을 위해 텍스트 명령을 사용하는 방법을 제공합니다. Go 언어는 이러한 CLI 프로그램을 개발하는 데 매우 적합한 언어입니다."
 date: 2023-12-26
 tags: [go]
 comments: true
@@ -12,7 +12,7 @@ CLI(Command Line Interface)는 사용자와 컴퓨터 사이의 상호작용을 
 
 ## CLI 프로그램 만들기
 
-Go 언어를 사용하여 기본적인 CLI 프로그램을 만들어보겠습니다. 먼저, 프로그램의 진입점인 `main` 함수를 작성합니다. 
+Go 언어를 사용하여 기본적인 CLI 프로그램을 만듭니다. 먼저, 프로그램의 진입점인 `main` 함수를 작성합니다. 
 
 ```go
 package main
@@ -78,4 +78,4 @@ func main() {
 
 CLI 프로그램을 개발할 때는 사용자 경험, 안정성, 처리 속도 등을 고려해야 합니다. Go 언어를 사용하면 이러한 측면을 고려하여 안정적이고 효율적인 CLI 프로그램을 쉽게 만들 수 있습니다.
 
-Go 언어를 활용하여 CLI 프로그램을 개발해보세요. CLI 프로그래밍은 다양한 오픈소스 프로젝트에 기여하고, 자신만의 강력한 도구를 만들 수 있는 흥미로운 분야입니다.
+Go 언어를 활용하여 CLI 프로그램을 개발해보세요. CLI 프로그래밍은 다양한 오픈소스 프로젝트에 기여하고, 자신만의 도구를 만들 수 있는 흥미로운 분야입니다.

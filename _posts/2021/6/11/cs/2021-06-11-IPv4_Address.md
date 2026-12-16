@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "IPv4 Address "
-description: " "
+description: "CIDR(Classess Inter-Domain Routing) 처음엔 클래스를 나눠 IP address 를 구분하곤 했다. 하지만 지금은 classless한 addressing ( 바로 CIDR ) 을 사용한다. IP address는 두 부분으로 나눠진다"
 date: 2021-06-11
 tags: [cs]
 comments: true
@@ -17,12 +17,12 @@ share: true
 
 ![classful](https://user-images.githubusercontent.com/38216027/71251485-d88cda00-2365-11ea-99fd-ff475643a499.png)
 
-* 처음엔 클래스를 나눠 IP address 를 구분하곤 했다. 하지만 지금은 classless한 addressing ( 바로 CIDR ) 을 사용한다.  
+* 처음엔 클래스를 나눠 IP address 를 구분하곤 했다. 하지만 지금은 classless한 addressing ( 바로 CIDR ) 을 사용한다. 
 * IP address는 두 부분으로 나눠진다 - network and host
 
 * 클래스는 다섯 개의 클래스를 가지고 있다 - A, B, C, D 그리고 E
-  * A, B, C 는 보편적인 unicast 할때 사용하는 addressing
-  * D는 multicast(IPTV) 할 때의 addressing, E 는 future use 할 때의 addressing 
+ * A, B, C 는 보편적인 unicast 할때 사용하는 addressing
+ * D는 multicast(IPTV) 할 때의 addressing, E 는 future use 할 때의 addressing 
 
 > classful 하게 나눈 이유 
 
@@ -53,20 +53,18 @@ subnet address 는 200.23.16.0/21 이 된다.
 * 또한 route aggreagtion 이나 route summarization 으로 불린다. 
 
 * 한 기관은 전형적으로 연속적인 주소들의 한 블록으로 할당된다.
-  * 공통 prefix 가 있는 주소 범위   
+ * 공통 prefix 가 있는 주소 범위 
 
 * 다수의 네트워크의 한 블록 주소들은 하나의 prefix로 외부에 알려질 수 있다. (can be advertised by) 
-
 
 > Before aggregation example 
 
 ![before_aggregation](https://user-images.githubusercontent.com/38216027/71256074-1e9c6a80-2373-11ea-865d-f124953b9a55.png)
 
-=> aggregation이 되지 않아 라우터의 table에 여러 개의 네트워크 주소를 적어야만 한다. 이는 라우터의 성능을 낮춘다.     
+=> aggregation이 되지 않아 라우터의 table에 여러 개의 네트워크 주소를 적어야만 한다. 이는 라우터의 성능을 낮춘다. 
 > Address aggregation example 
 
 ![aggregation](https://user-images.githubusercontent.com/38216027/71256102-307e0d80-2373-11ea-9653-4e9d4ad9c192.png)
 **200.23.16.0/20**
 
-=> aggregation 되어 여러개의 네트워크 주소를 라우터의 table에 하나의 네트워크 주소로 통합하여 기록할 수 있다. 이는 통신할 때 라우터의 성능을 높여 더 빠르게 보낼 수 있다. 
-
+=> aggregation 되어 여러개의 네트워크 주소를 라우터의 table에 하나의 네트워크 주소로 통합하여 기록할 수 있다. 이는 통신할 때 라우터의 성능을 높여 더 빠르게 보낼 수 있다.

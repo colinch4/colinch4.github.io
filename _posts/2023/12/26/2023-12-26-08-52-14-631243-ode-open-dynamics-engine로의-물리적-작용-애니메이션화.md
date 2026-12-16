@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)로의 물리적 작용 애니메이션화"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)로의 물리적 작용 애니메이션화"
+description: "물리 엔진은 게임 개발과 애니메이션에서 중요한 역할을 합니다. ODE(Open Dynamics Engine)는 오픈 소스 물리 엔진으로, 실제 세계에서 발생하는 물리적 작용과 반응을 시뮬레이션하는 데 사용됩니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
@@ -58,6 +58,6 @@ int main() {
 
 ODE를 사용하여 물리적 작용을 애니메이션화하는 것은 게임 및 시뮬레이션 프로젝트에서 현실적이고 자연스러운 모션을 구현하는 데 중요한 역할을 합니다. 또한 물리 시뮬레이션을 이용하면 객체 간의 상호작용 및 환경과의 상호작용을 시뮬레이션하여 현실적인 시뮬레이션을 구현할 수 있습니다. ODE를 활용하여 복잡한 애니메이션과 물리 시뮬레이션을 구현하는 것은 매우 흥미로운 일이며, 더 많은 가능성을 제공할 것입니다.
 
-**참고 자료:**  
+**참고 자료:** 
 - ODE 공식 웹사이트: [https://ode.org/](https://ode.org/)
 - ODE 설치 및 사용 설명서: [https://ode.org/ode-latest-userguide.html](https://ode.org/ode-latest-userguide.html)

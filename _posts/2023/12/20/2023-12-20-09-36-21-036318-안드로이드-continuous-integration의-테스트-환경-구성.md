@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[android] 안드로이드 Continuous Integration의 테스트 환경 구성"
-description: " "
+title: "안드로이드 Continuous Integration의 테스트 환경 구성"
+description: "안드로이드 애플리케이션의 개발 및 유지 보수를 위해서는 안정적인 Continuous Integration (CI) 환경을 구성하는 것이 중요합니다. CI를 통해 코드 변경 사항을 더 작은 단위로 빈번하게 통합하고 빌드하며, 코드 품질을 유지하는 것이 가능합니다."
 date: 2023-12-20
 tags: [android]
 comments: true

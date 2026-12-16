@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[swift] Swift에서 NVActivityIndicatorView를 사용하여 버튼 클릭 시 로딩 표시하기"
-description: " "
+title: "Swift에서 NVActivityIndicatorView를 사용하여 버튼 클릭 시 로딩 표시하기"
+description: "이번 예제에서는 Swift에서 NVActivityIndicatorView 라이브러리를 사용하여 버튼 클릭 시 로딩 표시하는 방법을 정리합니다. 우선 NVActivityIndicatorView 라이브러리를 설치해야 합니다."
 date: 2023-11-24
 tags: [swift]
 comments: true
 share: true
 ---
 
-이번 예제에서는 Swift에서 NVActivityIndicatorView 라이브러리를 사용하여 버튼 클릭 시 로딩 표시하는 방법을 알아보겠습니다.
+이번 예제에서는 Swift에서 NVActivityIndicatorView 라이브러리를 사용하여 버튼 클릭 시 로딩 표시하는 방법을 정리합니다.
 
 ## 1. NVActivityIndicatorView 라이브러리 설치하기
 
@@ -45,7 +45,7 @@ class ViewController: UIViewController {
 
 ## 3. 버튼 클릭 시 로딩 표시하기
 
-이제 버튼을 클릭할 때마다 로딩 표시를 할 수 있도록 코드를 추가해보겠습니다. 다음은 버튼을 클릭할 때 `startAnimating()` 메서드를 호출하여 로딩을 시작하고, 작업이 완료되면 `stopAnimating()` 메서드를 호출하여 로딩을 종료하는 예제입니다.
+이제 버튼을 클릭할 때마다 로딩 표시를 할 수 있도록 코드를 추가진행합니다. 다음은 버튼을 클릭할 때 `startAnimating()` 메서드를 호출하여 로딩을 시작하고, 작업이 완료되면 `stopAnimating()` 메서드를 호출하여 로딩을 종료하는 예제입니다.
 
 ```swift
 import NVActivityIndicatorView
@@ -72,8 +72,6 @@ class ViewController: UIViewController {
 
 위 예제에서는 `startAnimating()` 메서드를 호출하여 로딩을 시작하고, 2초 후에 `stopAnimating()` 메서드를 호출하여 로딩을 종료하도록 처리하였습니다.
 
-## 마무리
+## 참고 자료
 
-이제 NVActivityIndicatorView를 사용하여 Swift에서 버튼 클릭 시 로딩 표시하는 방법을 알아보았습니다. NVActivityIndicatorView는 다양한 로딩 표시 스타일을 제공하기 때문에 필요에 따라 적절한 스타일을 선택하여 사용할 수 있습니다.
-
-더 자세한 사용법은 [NVActivityIndicatorView GitHub 페이지](https://github.com/ninjaprox/NVActivityIndicatorView)에서 확인할 수 있습니다.
+- [NVActivityIndicatorView GitHub 페이지](https://github.com/ninjaprox/NVActivityIndicatorView)

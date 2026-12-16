@@ -1,17 +1,16 @@
 ---
 layout: post
-title: "[안드로이드 기초] Android는 어떻게 UI를 구성할까?(3) - CustomView"
-description: " "
+title: "안드로이드 기초 Android는 어떻게 UI를 구성할까?(3) - CustomView"
+description: "기존의 레이아웃이나 위젯이 프로젝트에서 사용되기에 기능이 부족할 때, View의 subclass를 만들어서 커스텀뷰를 생성할 수 있다. 만약 레이아웃이나 위젯이 기존의 것과 크게 상이하지 않으면, 기반이 되는 레이아웃이나 위젯을 상속받아 기능을 재정의하면 된다."
 date: 2020-12-01
 tags: [android]
 comments: true
 share: true
 ---
 
+![android view phrase](http://i0.wp.com/blog.burt.pe.kr/wp-content/uploads/2014/11/android_view_phrase.png)
 
-![](http://i0.wp.com/blog.burt.pe.kr/wp-content/uploads/2014/11/android_view_phrase.png)
-
-![](https://miro.medium.com/max/1384/1*abc0UlGj1myFD0eph4pZjQ.png)
+![1*abc0UlGj1myFD0eph4pZjQ](https://miro.medium.com/max/1384/1*abc0UlGj1myFD0eph4pZjQ.png)
 
 기존의 레이아웃이나 위젯이 프로젝트에서 사용되기에 기능이 부족할 때, View의 subclass를 만들어서 커스텀뷰를 생성할 수 있다. 만약 레이아웃이나 위젯이 기존의 것과 크게 상이하지 않으면, 기반이 되는 레이아웃이나 위젯을 상속받아 기능을 재정의하면 된다.
 
@@ -90,14 +89,14 @@ attrs.xml 경로는 /res/values/attrs.xml
 onMeasure() 메서는 조금 더 복잡하다.
 
 1. 오버라이드된 onMeasure() 메서드는 width, height 제약을 위한 요구사항으로써 처리되는 width, height Spec과 함께 호출된다. (widthMeasureSpec and heightMeasureSpec 파라미터) 자세한 내용은 [View.onMeasure(int, int)](https://developer.android.com/reference/android/view/View.html?hl=ko#onMeasure(int,%20int))에서 참고. MeasureSpec은 전의 내용대로.
-    - UNSPECIFIED - 부모 View는 자식 View가 원하는 치수대로 결정한다.
-    - EXACTLY - 부모 View가 자식 View에게 정확한 크기를 강요한다. (match_parent)
-    - AT MOST - 부모 View가 자식 View에게 최대 크기를 강요한다. (wrap_content)
+ - UNSPECIFIED - 부모 View는 자식 View가 원하는 치수대로 결정한다.
+ - EXACTLY - 부모 View가 자식 View에게 정확한 크기를 강요한다. (match_parent)
+ - AT MOST - 부모 View가 자식 View에게 최대 크기를 강요한다. (wrap_content)
 
-    뷰의 width와 height는 둘 중 하나이다.
+ 뷰의 width와 height는 둘 중 하나이다.
 
-    - 고정 (EXACTLY) - MeasureSpec.getSize() 함수로 얻은 값을 설정한다.
-    - 가변 (AT_MOST) - 내용물의 크기를 계산한 값을 넘겨준다. ex) getDip(10), width = 2 * (int)mPaint.measureText(mMessage) + padding1 + paddind2
+ - 고정 (EXACTLY) - MeasureSpec.getSize() 함수로 얻은 값을 설정한다.
+ - 가변 (AT_MOST) - 내용물의 크기를 계산한 값을 넘겨준다. ex) getDip(10), width = 2 * (int)mPaint.measureText(mMessage) + padding1 + paddind2
 2. 컴포넌트의 onMeasure() 메서드는 컴포넌트를 렌더링하는데 필요한 측정 width와 height를 계산해야한다.
 3. width와 height가 계산되면, setMeasuredDimension(int width, int height) 메서드에 계산된 값을 전달하면서 호출한다. 이것에 실패하면 exception이 발생한다.
 
@@ -106,25 +105,25 @@ onMeasure() 메서는 조금 더 복잡하다.
 ### 뷰의 기하(Geometry)
 
 1. 뷰의 기하는 사각형이다.
-    - [(left, top), (right, bottom)] or [(left, top), (width, height)] 로 사각형을 정의한다.
-    - 안드로이드에서 뷰는 두 종류의 width와 height를 가지고 있다.
-        - Measured Width, Measured Height 는 뷰가 부모뷰 크기의 범위 내에서 가지고 싶어하는 너비와 높이이다.
-        - Drawing Width, Drawing Height 는 뷰의 실제 너비와 높이로 뷰를 그리기 위해서 사용한다.
-            - 안드로이드에서는 이 Drawing Width와 Drawing Height를 width와 height로 표기한다.
-            - onMeasure -> sets up measuredWidth/measuredHeight
-            - onLayout -> sets up the width/height of the widget.
-        - 따라서 Measured Width, Measured Height 는 Drawing Width, Drawing Height 와 다를 수 있다.
-            - 왜냐하면 뷰의 패딩, 마진 등을 고려하면 원하는 크기에서 패딩 및 마진 값을 빼야 하기 때문이다.
+ - [(left, top), (right, bottom)] or [(left, top), (width, height)] 로 사각형을 정의한다.
+ - 안드로이드에서 뷰는 두 종류의 width와 height를 가지고 있다.
+ - Measured Width, Measured Height 는 뷰가 부모뷰 크기의 범위 내에서 가지고 싶어하는 너비와 높이이다.
+ - Drawing Width, Drawing Height 는 뷰의 실제 너비와 높이로 뷰를 그리기 위해서 사용한다.
+ - 안드로이드에서는 이 Drawing Width와 Drawing Height를 width와 height로 표기한다.
+ - onMeasure -> sets up measuredWidth/measuredHeight
+ - onLayout -> sets up the width/height of the widget.
+ - 따라서 Measured Width, Measured Height 는 Drawing Width, Drawing Height 와 다를 수 있다.
+ - 왜냐하면 뷰의 패딩, 마진 등을 고려하면 원하는 크기에서 패딩 및 마진 값을 빼야 하기 때문이다.
 2. 뷰의 정확한 위치와 크기는 언제 알 수 있는가?
-    - 안드로이드에서 뷰의 위치와 크기는 Layout 과정이 끝나야 정확히 계산된다.
-    - 이 Layout 과정은 여러번 호출 될 수 있다.
-    - 그렇기 때문에 Draw 과정이 시작되기 직전에 View의 정확한 위치와 크기를 알 수 있다.
-        1. 위치 얻기 : getLeft(), getTop()
-        2. 크기 얻기 : getWidth(), getHeight()
-    - 그렇다면 View의 Draw 과정이 시작되기 직전을 어떻게 알 수 있을까?
-        - ViewTreeObserver 사용
-            - 뷰의 크기를 알고자 하는 뷰에서 getViewTreeObserver() 를 통해서 ViewTreeObserver를 가져온다
-            - OnPreDrawListener 를 등록해서 드로잉 직전에 리스너가 호출 되도록 한다.
+ - 안드로이드에서 뷰의 위치와 크기는 Layout 과정이 끝나야 정확히 계산된다.
+ - 이 Layout 과정은 여러번 호출 될 수 있다.
+ - 그렇기 때문에 Draw 과정이 시작되기 직전에 View의 정확한 위치와 크기를 알 수 있다.
+ 1. 위치 얻기 : getLeft(), getTop()
+ 2. 크기 얻기 : getWidth(), getHeight()
+ - 그렇다면 View의 Draw 과정이 시작되기 직전을 어떻게 알 수 있을까?
+ - ViewTreeObserver 사용
+ - 뷰의 크기를 알고자 하는 뷰에서 getViewTreeObserver() 를 통해서 ViewTreeObserver를 가져온다
+ - OnPreDrawListener 를 등록해서 드로잉 직전에 리스너가 호출 되도록 한다.
 
 출처 : [https://blog.burt.pe.kr/안드로이드-커스텀뷰-이해하기/](https://blog.burt.pe.kr/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%BB%A4%EC%8A%A4%ED%85%80%EB%B7%B0-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0/)
 

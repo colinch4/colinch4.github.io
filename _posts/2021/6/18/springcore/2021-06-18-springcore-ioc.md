@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[springcore] Spring IoC컨테이너와 Bean"
-description: " "
+title: "springcore Spring IoC컨테이너와 Bean"
+description: "객체를 사용할 때 직접 만들어서 사용하는 것이 아니라, 주입 받아 사용하는 방법 최근에는 xml로 설정하는 것보다 자바 클래스로 설정파일을 생성하고, 객체 주입을 받을 때도 설정이나, 생성자를 이용하기보다"
 date: 2021-06-18
 tags: [springboot]
 comments: true
@@ -28,7 +28,7 @@ share: true
 		- @PostConstruct을 사용하면 빈 생성 이후의 작업을 정의할 수 있음
 	- 의존성 주입 가능
 		- 테스트 용이 (Mock객체를 생성하여 주입가능)
-	```java
+```java
 	...생략
 	@Mock
 	BookRepository bookRepository;
@@ -40,5 +40,4 @@ share: true
 		when(bookRepository.save()).thenReturn(book);
 		... 생략
 	}
-	```
-	
+```

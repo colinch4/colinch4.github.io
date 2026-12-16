@@ -1,11 +1,12 @@
 ---
 layout: post
-title: "[ios] SFSafariViewController"
-description: " "
+title: "iOS SFSafariViewController"
+description: "SFSafariViewController는 iOS 앱 내에서 웹 브라우징을 위한 시스템 제공 뷰 컨트롤러이다. 기본 브라우저 사용: SFSafariViewController는 사용자의 기본 웹 브라우저 설정을 따르므로 사용자가 이미 로그인한 상태나 쿠키가 저장된."
 date: 2023-12-26
 tags: [ios]
 comments: true
 share: true
+noindex: true
 ---
 
 SFSafariViewController는 iOS 앱 내에서 웹 브라우징을 위한 시스템 제공 뷰 컨트롤러이다.
@@ -28,8 +29,6 @@ let safariViewController = SFSafariViewController(url: url)
 present(safariViewController, animated: true, completion: nil)
 ```
 
-## 결론
+## 참고 자료
 
-SFSafariViewController를 사용하면 웹 브라우징 기능을 쉽게 앱에 추가할 수 있고, 기존의 사용자 브라우저 설정을 그대로 활용할 수 있어서 사용자 경험을 개선시킬 수 있다.
-
-더 많은 정보는 [애플 공식 문서](https://developer.apple.com/documentation/safariservices/sfsafariviewcontroller)에서 확인할 수 있다.
+- [애플 공식 문서](https://developer.apple.com/documentation/safariservices/sfsafariviewcontroller)

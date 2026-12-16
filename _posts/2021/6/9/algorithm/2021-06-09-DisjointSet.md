@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[알고리즘] Disjoint-Set(서로수 집합) 알고리즘"
-description: " "
+title: "Disjoint-Set(서로수 집합) 알고리즘"
+description: "- Union-Find 알고리즘 이라고도 불린다. 여러개의 노드가 존재할 때, 두개의 노드를 선택해서 이 노드들이 서로 같은 그래프에 속하는 판별하는 알고리즘 재귀 방법으르 통해 부모노드를 갱신 노드가 어느 그룹에 속해있는지 확인하는 것 : Find-Set 다른."
 date: 2021-06-09
 tags: [java]
 comments: true
@@ -16,17 +16,13 @@ share: true
 >
 > * 재귀 방법으르 통해 부모노드를 갱신
 
-
-
 * 노드가 어느 그룹에 속해있는지 확인하는 것 : Find-Set
 
-  <img src="./image/disjoint1.PNG" style="zoom:50%;" />
+ <!-- broken legacy image removed: ./image/disjoint1.PNG -->
 
 * 다른 그룹이었던 노드들을 하나의 그룹으로 합치는 것 : Union
 
-  <img src="./image/disjoint2.PNG" style="zoom:50%;" />
-
-
+ <!-- broken legacy image removed: ./image/disjoint2.PNG -->
 
 ### 부모 노드 초기화
 
@@ -43,8 +39,6 @@ for (int i = 1; i <= n; i++) {
 //< 연결 전 >
 1 2 3 4 5 6 7 8 9 10 
 ```
-
-
 
 ### Find-set 과정
 
@@ -66,8 +60,6 @@ public static int findSet(int[] parents, int x) {
 		return parent;
 }
 ```
-
-
 
 ### Union 과정
 
@@ -92,10 +84,6 @@ public static void unionParent(int[] parents, int x, int y) {
 }
 ```
 
-
-
-
-
 ### 문제
 
 [백준 1717](https://www.acmicpc.net/problem/1717)
@@ -103,4 +91,3 @@ public static void unionParent(int[] parents, int x, int y) {
 ### 정리된 코드
 
 [DisjointSet code](https://github.com/kyun9/PracticeAlgorithm/blob/master/src/Alone/Disjoint_Set.java)
-

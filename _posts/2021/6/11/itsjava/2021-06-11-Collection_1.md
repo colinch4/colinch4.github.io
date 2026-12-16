@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[이것이자바다] chapter 15. 컬렉션 - List 컬렉션"
-description: " "
+title: "이것이자바다 chapter 15. 컬렉션 - List 컬렉션"
+description: "List 컬렉션은 객체를 일렬로 늘어놓는 구조를 가지고 있다. 객체를 인덱스로 관리하기 때문에 객체를 저장하면 자동 인덱스가 부여되고 인덱스로 객체를 검색, 삭제할 수 있는 기능을 제공한다."
 date: 2021-06-11
 tags: [이것이자바다]
 comments: true
@@ -39,7 +39,6 @@ share: true
  }
 //위와 같이 List의 size() 메소드를 이용하여 for문을 만들도록 하자.
 
-
 for(String str : list){
 
 }
@@ -50,7 +49,7 @@ for(String str : list){
 ### ArrayList
 * ArrayList에 객체를 추가하면 객체가 인덱스로 관리된다. 
 * ArrayList가 일반 배열과 큰 차이점을 가지고 있는 것은 배열은 생성할 때 크기가 고정되고 사용중에 크기를 변경할 수 없지만, **ArrayList는 저장 용량(capacity)을 초과한 객체들이 들어오면 자동적으로 저장 용량(capacity)이 늘어난다는 점이다.**
-* 하지만 이러한 ArrayList도 단점이 존재한다. 중간 인덱스에 객체를 추가할때는 원래 객체부터 뒤로 1씩 밀려나고, 중간 인덱스에 객체를 삭제하는 경우에는 뒤의 인덱스의 객체들이 앞으로 1씩 당겨지는 특징이 있다. 따라서 삽입이나 제거의 경우에 ArrayList는 시간적으로 낭비가 크므로 조히하는 경우에만 ArrayList를 사용하고,  삽입, 삭제가 잦은 경우는 LinkedList를 사용하도록 하자.
+* 하지만 이러한 ArrayList도 단점이 존재한다. 중간 인덱스에 객체를 추가할때는 원래 객체부터 뒤로 1씩 밀려나고, 중간 인덱스에 객체를 삭제하는 경우에는 뒤의 인덱스의 객체들이 앞으로 1씩 당겨지는 특징이 있다. 따라서 삽입이나 제거의 경우에 ArrayList는 시간적으로 낭비가 크므로 조히하는 경우에만 ArrayList를 사용하고, 삽입, 삭제가 잦은 경우는 LinkedList를 사용하도록 하자.
 
 저장 공간을 초과해도 ArrayList는 동작한다. <br>
 ```java
@@ -181,7 +180,6 @@ public class VectorExample {
         list.remove(2);
         list.remove(3);
 
-
         //향샹된 for문
         for (Board board : list) {
             System.out.println(board.getSubject() + "\t" + board.getContent() + "\t" + board.getWriter());
@@ -192,16 +190,13 @@ public class VectorExample {
 
 ```
 
-
 ### LinkedList
 * LinkedList는 인접 참조를 링크해서 체인처럼 관리한다. 
 * LinkedList는 특정 인덱스의 객체를 제거하면 앞 뒤 링크만 변경되고 나머지 링크는 변경되지 않는다. 그리고 특정 인덱스에 객체를 추가하는 경우에도 마찬가지이다. 
 * ArrayList는 중간 인덱스의 객체를 제거하면 뒤의 객체는 인덱스가 1씩 앞으로 당겨지고, 중간 인덱스에 객체를 추가하면 원래 있던 객체부터 1씩 뒤로 물러나므로 시간적으로 오래 걸린다.
 * 하지만 LinkedList는 삽입 삭제시, 해당 인덱스의 앞 뒤 링크만 변경되기 때문에 시간적으로 빠르다. 따라서 삽입 삭제가 잦은 경우에는 ArrayList 보다 LinkedList 가 훨씬 효율적이라고 할 수 있다. 
 
-
-
-ArrayList vs LinkedList 삽입 속도 <br>  
+ArrayList vs LinkedList 삽입 속도 <br> 
 ```java
 public class LinkedListExample {
 

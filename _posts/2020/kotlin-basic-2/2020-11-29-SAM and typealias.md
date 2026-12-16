@@ -1,15 +1,14 @@
 ---
 layout: post
-title: "[kotlin] SAM & typealias"
-description: " "
+title: "Kotlin SAM & typealias"
+description: "SAM(Single Abstract Method)는 자바 API를 코틀린에서 활용할 때 람다 표현식을 이용해 쉽게 이용할 수 있게 제공해주는 기법이다."
 date: 2020-11-29
 tags: [kotlin]
 comments: true
 share: true
 ---
 
-
-### SAM 전환
+## SAM 전환
 
 SAM(Single Abstract Method)는 자바 API를 코틀린에서 활용할 때 람다 표현식을 이용해 쉽게 이용할 수 있게 제공해주는 기법이다. 안드로이드 프로그래밍이나 서버 측 웹 애플리케이션을 코틀린으로 작성할 때 코틀린 코드에서 자바 API를 자주 활용해야 하는데, 이 때 SAM은 유용하게 활용되는 기법이다.
 
@@ -61,7 +60,7 @@ SAM은 단어 뜻 그대로 하나의 추상 함수를 가지는 인터페이스
 ```
 코드가 굉장히 간결해진다. 인터페이스의 추상 함수 내부 코드 구현만 람다 식으로 표현해 주면 된다. 마치 고차함수를 인수로 받는 함수를 사용하는 것 같은 모양새가 된다.
 
-### typealias
+## typealias
 
 타입 에일리어스란 타입의 이름을 변경하는 방법을 이야기한다. 여기서 타입은 클래스명 혹은 인터페이스명을 가리킨다. 프로퍼티의 타입으로 지정할 수 있는 것에 대한 이름 변경을 제공한다는 의미이다.
 ```kotlin

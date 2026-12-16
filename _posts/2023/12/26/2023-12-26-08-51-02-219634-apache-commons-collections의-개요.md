@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 개요"
-description: " "
+title: "Java Apache Commons Collections의 개요"
+description: "Apache Commons Collections는 Java 언어용 유용한 확장형 데이터 구조 및 유틸리티를 제공하는 라이브러리입니다. 이 라이브러리는 자바 컬렉션 프레임워크를 보완하고, 더 풍부한 기능과 유연성을 제공합니다."
 date: 2023-12-26
 tags: [java]
 comments: true
@@ -38,6 +38,6 @@ public class Main {
 }
 ```
 
-Apache Commons Collections를 사용하여 컬렉션을 조작할 때 편리함과 유연성을 경험할 수 있습니다.  여기까지 Apache Commons Collections의 개요를 살펴보았습니다.
+Apache Commons Collections를 사용하여 컬렉션을 조작할 때 편리함과 유연성을 경험할 수 있습니다. 여기까지 Apache Commons Collections의 개요를 살펴보았습니다.
 
 더 자세한 정보는 [Apache Commons Collections 공식 웹사이트](https://commons.apache.org/proper/commons-collections/)를 참고하세요.

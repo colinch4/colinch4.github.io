@@ -1,12 +1,14 @@
 ---
 layout: post
-title: "[AWS] services - Well Architected"
-description: " "
+title: "AWS services - Well Architected"
+description: "Loose Coupling (느슨한 결합) + 클라우드는 시스템 구성 요소들을 더 느슨하게 결합할 수록, 이들 요소의 확장성이 더 향상된다는 SOA(Service-Oriented Architecture)설계 원칙을 재확인시켜 줍니다."
 date: 2021-11-18
 tags: [aws]
 comments: true
 share: true
 ---
+
+## 핵심 정리
 
 Loose Coupling (느슨한 결합)
 ---

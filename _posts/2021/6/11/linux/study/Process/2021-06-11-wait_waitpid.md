@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[linux] wait() , waitpid() 함수"
-description: " "
+title: "Linux wait(), waitpid() 함수"
+description: "좀비 프로세스(zombie process) : 프로세스 종료 후 메모리 상에서 사라지지 않는 프로세스 : 자식 프로세스가 종료하면서 SIGCHLD 시그널을 커널을 통해 부모 프로세스에 전달한 후, 부모가 wait()이나 waitpid()로 자식의 리턴값."
 date: 2021-06-11
 tags: [linux]
 comments: true
@@ -18,14 +18,14 @@ share: true
 
 - 좀비 프로세스 생성 이유
 
-: 자식 프로세스가 종료하면서 SIGCHLD 시그널을 커널을 통해 부모 프로세스에 전달한 후, 부모가  wait()이나 waitpid()로 자식의 리턴값(성공적으로 종료하면 값은 0)을 받아야 자식 프로세스를 소멸시킬 수 있다. 
+: 자식 프로세스가 종료하면서 SIGCHLD 시그널을 커널을 통해 부모 프로세스에 전달한 후, 부모가 wait()이나 waitpid()로 자식의 리턴값(성공적으로 종료하면 값은 0)을 받아야 자식 프로세스를 소멸시킬 수 있다. 
 
 : 하지만 반환값을 부모 프로세스에 전달하지 못한 경우 **자식 프로세스는 좀비로 존재하고 소멸되지 않는다.**(좀비프로세스로 있다가 부모 프로세스가 종료 후에야 소멸된다.)
 
 : 부모 프로세스가 커널에게 종료된 자식 프로세스의 리턴값을 **전달 요청**을 해야만 커널은 자식의 리턴값을 부모에게 전달 가능함.(wait(), waitpid()을 통해 전달요청 가능)
 
 **좀비 프로세스가 생기는 경우**
-```
+```bash
       # include <stdio.h>
       # include <stdlib.h>
       # include <unistd.h>
@@ -67,7 +67,7 @@ share: true
 ## ⇒ 좀비 프로세스가 생기지 않으려면 wait()이나 waitpid()를 통해 부모 프로세스가 자식의 리턴값을 받아야 한다.
 
 ## 1. wait()
-```
+```bash
     # include <sys/types.h>
     # include <sys/wait.h>
     
@@ -77,8 +77,8 @@ share: true
 
 - status: 포인터 status가 가리키는 변수에 자식 프로세스 종료시 리턴하거나 exit 함수 호출시 전달한 인자값이 저장됨(자식은 커널을 통해 SIGCHLD 시그널을 부모 프로세스에게 보낸다.)
 - 매크로 함수 WEXITSTATUS(status)로 종료시 리턴값이나 exit()인자로 넘겨진 값 확인
-- 호출 시점에 종료된 자식 프로세스가 없으면 blocking 상태에 빠진다. ⇒  **부모 프로세스가 wait()으로 인해 자식 프로세스가 종료될때까지 기다린다.**
-```
+- 호출 시점에 종료된 자식 프로세스가 없으면 blocking 상태에 빠진다. ⇒ **부모 프로세스가 wait()으로 인해 자식 프로세스가 종료될때까지 기다린다.**
+```bash
       # include <unistd.h>
       # include <sys/wait.h>
       # include <stdlib.h>
@@ -111,14 +111,14 @@ share: true
       
         return 0;
       }
-``` 
+```
 
 - wait() 을 통해 부모 프로세스는 자식의 리턴값을 받게된다. 따라서 자식 프로세스는 리턴값을 부모에게 주었으므로 **좀비 프로세스가 되지않고 소멸될 수 있다.**
 - wait을 통해 자식의 리턴값의 위의 코드는 status로 받는데, 자식 프로세스가 정상 종료하면 status는 리턴값을 0을 받게 되고 비정상 종료하면 리턴값이 0이 아닌 값을 받는다.(예를 들어, exit(0)이 아닐 때)
 - 하지만, wait()은 부모 프로세스를 **자식 프로세스가 종료될때까지 대기하게 하므로 부모와 자식이 병행 수행할 수 없는 단점을 가지고 있다.**
 
 ## wait()의 해결책
-```
+```c
        #include <unistd.h>
        #include <sys/wait.h>
        #include <stdio.h>
@@ -167,11 +167,11 @@ share: true
        }
 ```
 - 자식 프로세스가 종료가 되면 커널을 통해 SIGCHLD 시그널(17)을 보내게되는데 이를 이용해 시그널 핸들러를 만들어 wait()이 있음에도 부모와 자식이 병행수행하게 할 수 있다.
-- 헤더함수 \<signal.h>를 이용해 signal()함수를 이용하고 또 그안에 매개변수로 foo함수를 이용해 SIGCHLD 값을 받는다.(int signum으로 받는데 SIGCHLD 의 값은 17이다.)  이후 foo함수에 wait()함수를 작성하여 자식 프로세스의 리턴값을 받는다.
+- 헤더함수 \<signal.h>를 이용해 signal()함수를 이용하고 또 그안에 매개변수로 foo함수를 이용해 SIGCHLD 값을 받는다.(int signum으로 받는데 SIGCHLD 의 값은 17이다.) 이후 foo함수에 wait()함수를 작성하여 자식 프로세스의 리턴값을 받는다.
 - 이 방법은 부모 프로세스가 자식과 상관없이 코드를 수행하다 자식이 종료하면 그때 signal()가 동작해 자식 프로세스의 리턴값을 받게 한다. **따라서 부모와 자식이 병행 수행하다 자식프로세스가 좀비 프로세스로 되는 것 없이 소멸시킬 수 있다는 것이다.**
 
 ## 그러나 또 문제점
-```
+```c
      #include <unistd.h>
      #include <sys/wait.h>
      #include <stdio.h>
@@ -213,14 +213,14 @@ share: true
         exit(0);
       
       }
-```  
+```
 
 - **하지만 시그널 핸들러도 자식 프로세스가 여러개인 경우 문제가 생긴다.** SIGCHLD 시그널은 한 순간 한번만 사용될 수 있으므로, 만약 하나의 자식 프로세스가 종료되고 SIGCHLD 시그널을 사용중이라면 다른 자식 프로세스가 SIGCHLD 시그널를 사용할 수 없으므로 리턴값을 못보내 좀비프로세스가 되어버리는 문제점이 생겨버린다.
-- 위의 경우는 fork()가 10번 호출되지만, status는 10번 아래로 출력이 되므로(=자식의 리턴값 받는 횟수가 10이 안된다.)  좀비 프로세스가 발생한다. 좀비 프로세스가 생기지 않는 해결책을 찾아야 한다.
+- 위의 경우는 fork()가 10번 호출되지만, status는 10번 아래로 출력이 되므로(=자식의 리턴값 받는 횟수가 10이 안된다.) 좀비 프로세스가 발생한다. 좀비 프로세스가 생기지 않는 해결책을 찾아야 한다.
 
 ## 해결책
 
-```    
+```bash
      void foo(int signum) {
         int status;
         while (wait(&status) > 0) {
@@ -236,7 +236,7 @@ share: true
 - 따라서 처음에는 부모와 자식이 동시에 수행되다가 wait()을 호출할때는 부모가 기다려야 하므로 부모가 수행되지 않는 것이다. 이것은 부모 프로세스를 사용할때 큰 낭비이므로, **블록함수인 wait()을 사용하지 않고, 비블록함수인 waitpid()을 사용해 문제를 해결한다.**
 
 실행결과
-```
+```bash
     child process..
     child process..
     child process..
@@ -376,7 +376,7 @@ share: true
 ```
 ## 2. waitpid()
 
-```
+```bash
     # include <sys/types.h>
     # include <sys/wait.h>
     
@@ -386,9 +386,9 @@ share: true
 
 - pid : 종료 확인을 원하는 자식 프로세스 ID, 임의의 자식 프로세스인 경우 -1 대입.
 - sstatus: wait 함수의 status 와 같은 역할
-- options: sys/wait.h에 정의된 'WNOHANG' 상수를 인자로 전달하게 되면 이미 종료한 자식 프로세스가 없는 경우  blocking 상태로 가지않고 바로 리턴함. 이때 waitpid 함수의 리턴값은 **0**이 된다.
+- options: sys/wait.h에 정의된 'WNOHANG' 상수를 인자로 전달하게 되면 이미 종료한 자식 프로세스가 없는 경우 blocking 상태로 가지않고 바로 리턴함. 이때 waitpid 함수의 리턴값은 **0**이 된다.
 
-```
+```c
      #include <unistd.h>
      #include <sys/wait.h>
      #include <stdio.h>
@@ -427,13 +427,13 @@ share: true
         exit(0);
       
     }
-```  
+```
 
 - waitpid에 세번째 인자로 WNOHANG을 넣으면 , **기다리는 자식의 프로세스가 종료되지 않아 리턴값을 받을 수 없는 상황일때 wait()처럼 기다리지 않고 바로 0을 반환한다.**
 - 따라서 부모는 waitpid()가 호출될때 wait()처럼 자식의 리턴값을 받을때까지 기다리지 않아도 되므로 자신의 일을 수행할 수 있게된다. 즉 병행 작업이 훨씬 원활히 이루어지게 된다.
 
 실행내용
-```
+```bash
     child process..
     child process..
     child process..
@@ -582,4 +582,4 @@ share: true
     parent process..19
     parent process..20
     ^C
-```    
+```

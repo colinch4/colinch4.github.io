@@ -1,14 +1,13 @@
 ---
 layout: post
-title: "[java] Tomcat의 Connection Pooling과 데이터베이스 연결 관리"
-description: " "
+title: "Java Tomcat의 Connection Pooling과 데이터베이스 연결 관리"
+description: "Tomcat은 Java 웹 애플리케이션 서버이며, 많은 웹 애플리케이션에서 데이터베이스와의 연결을 필요로 합니다. 이러한 연결은 매우 중요하며, 최적의 성능과 안정성을 위해 효율적으로 관리되어야 합니다."
 date: 2023-11-28
 tags: [java]
 comments: true
 share: true
 ---
 
-## 서론
 Tomcat은 Java 웹 애플리케이션 서버이며, 많은 웹 애플리케이션에서 데이터베이스와의 연결을 필요로 합니다. 이러한 연결은 매우 중요하며, 최적의 성능과 안정성을 위해 효율적으로 관리되어야 합니다. 이를 위해 Tomcat은 Connection Pooling이라는 기능을 제공합니다. 
 
 ## Connection Pooling이란?

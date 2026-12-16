@@ -1,18 +1,16 @@
 ---
 layout: post
-title: "[js] Iteration / Generator"
-description: " "
+title: "JavaScript Iteration / Generator"
+description: "Iteration Protocol은 새롭게 추가된 Protocol로 문법이나 빌트인 함수가 아니고... iteration protocol이 도입된 이유?"
 date: 2021-05-14
 tags: [javascript]
 comments: true
 share: true
 ---
 
-
 ## Iteration / Generator
 
 Iteration Protocol은 새롭게 추가된 `Protocol`로 문법이나 빌트인 함수가 아니고...
-
 
 iteration protocol이 도입된 이유?
 
@@ -26,19 +24,14 @@ Iteration Protocol에는 아래와 같은 두 가지의 프로토콜이 있다.
 - iterable protocol
 - iterator protocol
 
-
-
-
 ## Iterable
-
 
 iterable은 `Symbol.iterator` 메서드를 `구현`하거나, 이를 `상속`한 객체를 말한다. iterate가 가능한 객체라는 뜻.
 
-따라서, 이터러블 객체의 경우에는  `for ... in` 문을 통해서 객체를 순회할 수 있다.
+따라서, 이터러블 객체의 경우에는 `for ... in` 문을 통해서 객체를 순회할 수 있다.
 
 > Symbol.iterator()
 > iterator protocol에 해당하는 객체를 반환한다.
-
 
 ```javascript
 const array = [1, 2, 3];
@@ -65,10 +58,9 @@ for (const p of obj) {
 }
 ```
 
-
 ## Iterator
 
-iterable 객체에  `Symbol.iterator()` 메서드 호출
+iterable 객체에 `Symbol.iterator()` 메서드 호출
 -> iterator 반환
 -> iterator 객체의 `next()` 메서드를 호출하며 순회
 
@@ -101,8 +93,6 @@ console.log(iterator.next()); // {value: 3, done: false}
 console.log(iterator.next()); // {value: undefined, done: true}
 ```
 
-
-
 ## 빌트인 이터러블
 
 - Array
@@ -112,15 +102,13 @@ console.log(iterator.next()); // {value: undefined, done: true}
 - DOM
 - Arguments
 
-
 ## Iteration Protocol이 사용되는 법
 
 ### for ... of
 
-`for ... of`의 경우에는 이터러블 객체로부터  이터레이터를 얻은 후 이를 순회하게 된다.
+`for ... of`의 경우에는 이터러블 객체로부터 이터레이터를 얻은 후 이를 순회하게 된다.
 
 위의 `iterator result`에서 `value`를 반환을 하고, `done` 프로퍼티를 보며, 이 프로퍼티가 true가 될때까지 순회를 하게된다.
-
 
 ```javascript
 // 이터러블
@@ -140,9 +128,8 @@ for (;;) {
 }
 ```
 
-
 ## 제네레이터(Generator)
-제네레이터는 generator function을 통해 반환된 객체로,  iterable 프로토콜과 iterator 프로토콜을 준수(구현)하고 있다.
+제네레이터는 generator function을 통해 반환된 객체로, iterable 프로토콜과 iterator 프로토콜을 준수(구현)하고 있다.
 
 ```javascript
 function* generator() {
@@ -173,7 +160,6 @@ console.log(gen2.next().value); // 2
 // next를 호출하면 아래의 값이 반환된다. 
 // {value: undefined, done: true} 
 ```
-
 
 ### yield
 
@@ -210,17 +196,13 @@ console.log(boo.next())
 // {value: undefined, done: true}
 ```
 
-
-
 A return statement in a generator, when executed, will make the generator finish (i.e. the done property of the object returned by it will be set to true). If a value is returned, it will be set as the value property of the object returned by the generator.
 Much like a return statement, an error thrown inside the generator will make the generator finished -- unless caught within the generator's body.
 When a generator is finished, subsequent next() calls will not execute any of that generator's code, they will just return an object of this form: {value: undefined, done: true}.
 
-
 ```javascript
 
 ```
-
 
 ### yield*
 
@@ -232,7 +214,5 @@ yield가 아닌 `yield*` 키워드를 사용하는 경우에는 또 다른 gener
 Generator에 (generator function X) 인자를 넘겨주는 경우에도 generator function이 실행된다.
 
 그리고 `yield` expression을 해당 인자(argument)로 대체하게 된다.
-
-
 
 #javascript/iteration

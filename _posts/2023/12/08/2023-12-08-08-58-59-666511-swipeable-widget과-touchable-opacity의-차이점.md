@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "[flutter] Swipeable Widget과 Touchable Opacity의 차이점"
-description: " "
+lang: en
+title: "Flutter Swipeable Widget과 Touchable Opacity의 차이점"
+description: "In Flutter, there are several ways to make parts of your app interactive. Two popular methods are Swipeable Widget and Touchable Opacity."
 date: 2023-12-08
 tags: [flutter]
 comments: true

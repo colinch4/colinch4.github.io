@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[swift] Swift에서 NVActivityIndicatorView를 사용하여 애니메이션 효과 추가하기"
-description: " "
+title: "Swift에서 NVActivityIndicatorView를 사용하여 애니메이션 효과 추가하기"
+description: "앱 개발 중에 사용자에게 시각적인 피드백을 제공하는 애니메이션 효과는 중요합니다. NVActivityIndicatorView는 Swift에서 사용할 수 있는 강력한 애니메이션 라이브러리입니다."
 date: 2023-11-24
 tags: [swift]
 comments: true
 share: true
 ---
 
-앱 개발 중에 사용자에게 시각적인 피드백을 제공하는 애니메이션 효과는 매우 중요합니다. NVActivityIndicatorView는 Swift에서 사용할 수 있는 강력한 애니메이션 라이브러리입니다. 이 라이브러리를 사용하면 간단한 몇 줄의 코드로 다양한 유형의 로딩 인디케이터를 만들 수 있습니다. 이번 포스트에서는 Swift에서 NVActivityIndicatorView를 사용하여 애니메이션 효과를 추가하는 방법에 대해 알아보겠습니다.
+앱 개발 중에 사용자에게 시각적인 피드백을 제공하는 애니메이션 효과는 중요합니다. NVActivityIndicatorView는 Swift에서 사용할 수 있는 강력한 애니메이션 라이브러리입니다. 이 라이브러리를 사용하면 간단한 몇 줄의 코드로 다양한 유형의 로딩 인디케이터를 만들 수 있습니다. 
 
 ## NVActivityIndicatorView 설치하기
 
@@ -50,7 +50,3 @@ indicatorView.startAnimating()
 ## 추가 옵션
 
 NVActivityIndicatorView의 생성자에는 다양한 옵션을 설정할 수 있습니다. 애니메이션 타입, 색상, 크기, 패딩 등을 사용자 지정할 수 있습니다. 자세한 내용은 [NVActivityIndicatorView GitHub 페이지](https://github.com/ninjaprox/NVActivityIndicatorView)에서 확인할 수 있습니다.
-
-## 결론
-
-Swift에서 NVActivityIndicatorView를 사용하여 애니메이션 효과를 추가하는 방법을 살펴보았습니다. 이 라이브러리는 간단하고 강력한 기능을 제공하기 때문에 앱에 시각적인 피드백을 제공하는데 매우 유용합니다. 다양한 옵션을 활용하여 원하는 스타일의 로딩 인디케이터를 만들 수 있으니 앱 개발에 활용해보시기 바랍니다.

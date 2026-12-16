@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[용어정리] 통합인증(SSO, Single Sign-On)"
-description: " "
+title: "개발 용어 통합인증(SSO, Single Sign-On)"
+description: "한 번의 인증 과정으로 여러 컴퓨터 상의 자원을 이용 가능하게 하는 인증 기능이다. 예를 들어 어느 컴퓨터에 로그인한 후 그룹웨어 등의 응용 프로그램을 사용할 때에 또 로그인, 다른 서버상의 응용 프로그램을 사용할 때에도 다시 로그인이 필요한 상황이라면, 사용자는."
 date: 2021-09-16
 tags: [개발]
 comments: true

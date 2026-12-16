@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[web] POST로 AJAX 처리하기"
-description: " "
+title: "web POST로 AJAX 처리하기"
+description: "jquery를 이용하면 쉽게 구현할 수 있다. 서버측에서 출력값이 리턴값이 되며, 포맷을 맞춰주면 된다. 시행착오가 있었지만 잘된다. 프로젝트 사이트에서 메시지를 남기면 메일로 쏴주는 기능을 구현중인데, 원페이지 사이트라서 페이지 리프레시가 없도록 ajax로 구현하였다."
 date: 2021-06-17
 tags: [web]
 comments: true

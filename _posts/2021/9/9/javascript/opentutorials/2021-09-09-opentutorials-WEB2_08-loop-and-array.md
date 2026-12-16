@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[JavaScript] 반복문과 배열"
-description: " "
+title: "JavaScript 반복문과 배열"
+description: "배열, 배열을 이용한 반복문을 학습한다. Array. 복잡한 내용 단순화하고 정리하기 위한 일종의 수납상자. 배열의 문법과 성격을 살펴본다. 배열은 대괄호 안에 들어가며 여러개의 값을 가질 수 있다."
 date: 2021-09-09
 tags: [javascript]
 comments: true
@@ -79,7 +79,7 @@ document.write(fruits.length);
 // 4
 ```
 
-  `while(boolean)` 의 boolean 쪽에 반복될 조건을 선언해준다. 위 코드의 경우 **3 미만** 까지 2, 3이 출력되도록 작성되어있다. 그래서 3번 반복되어 출력되게 된다.
+ `while(boolean)` 의 boolean 쪽에 반복될 조건을 선언해준다. 위 코드의 경우 **3 미만** 까지 2, 3이 출력되도록 작성되어있다. 그래서 3번 반복되어 출력되게 된다.
 
 ## 배열과 반복문
 
@@ -155,7 +155,7 @@ console.log(alist[0]);
 // <a href="index.html">WEB</a>
 ```
 
-`alist` 라는 변수를 지정해준 후 콘솔 로그로 `alist[0]` 를 통해 0 번째에 있는 `a`를  출력해보면 가장 위에 있는 `a` 태그가 출력되는걸 확인할 수 있다.
+`alist` 라는 변수를 지정해준 후 콘솔 로그로 `alist[0]` 를 통해 0 번째에 있는 `a`를 출력해보면 가장 위에 있는 `a` 태그가 출력되는걸 확인할 수 있다.
 
 ```jsx
 var alist = document.querySelectorAll('a');
@@ -189,4 +189,4 @@ while (i < alist.length){
 }
 ```
 
-반복문을 사용해 다양한 일을 할 수 있다. 컴퓨터는 결과를 배열의 형태로 주는 속성이 있어서 배열, 반복문은 매우 중요한 개념이다.
+반복문을 사용해 다양한 일을 할 수 있다. 컴퓨터는 결과를 배열의 형태로 주는 속성이 있어서 배열, 반복문은 중요한 개념이다.

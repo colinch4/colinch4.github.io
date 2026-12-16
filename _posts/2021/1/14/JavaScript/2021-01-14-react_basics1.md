@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "[javascript] React 기초 part-1"
-description: " "
+title: "JavaScript React 기초 part-1"
+description: "React의 구조 - Elements React의 구조 - Component [Component import 관련]() A JAVASCRIPT LIBRARY FOR BUILDING USER INTERFACES 리액트 공식 홈페이지에 들어가보면, 리액트란 UI를 만들기."
 date: 2021-01-14
 tags: [javascript]
 comments: true
 share: true
 ---
-
-
 
 ## React Basics1
 
@@ -23,8 +21,6 @@ share: true
 - [JSX](https://github.com/Shinye/TIL/blob/master/JavaScript/react_basics1.md#jsx)
 - [Component import 관련]()
 
-
-
 ## React란?
 
 > A JAVASCRIPT LIBRARY FOR BUILDING USER INTERFACES
@@ -34,44 +30,41 @@ share: true
 이 라이브러리는 `Virtual DOM` 이라는 개념을 사용하여 상태의 변함에 따라 선택적으로 유저인터페이스를 렌더링한다.
 따라서, 최소한의 DOM 처리로 컴포넌트들을 업데이트 할 수 있게 해준다.
 
-
-
 ### 라이브러리 vs 프레임워크
 
 이 때, 라이브러리와 함께 자주 언급되는 프레임워크의 차이를 먼저 알아보자.
 
 - **라이브러리 : 필요한 것만 가져다 쓰면 됨**
 
-  간략 설명: 프로그램 제작 시 필요한 기능<br>
-  비교 설명: 자동차 바퀴, 자동차 헤드라이트, 자동차 에어백
+ 간략 설명: 프로그램 제작 시 필요한 기능<br>
+ 비교 설명: 자동차 바퀴, 자동차 헤드라이트, 자동차 에어백
 
-  - 재사용이 필요한 기능으로 `반복적인 코드 작성을 없애기 위해` `언제든지 필요한 곳에서 호출` 하여 사용할 수 있도록 Class나 Function으로 만들어진 것.
-  - `사용 여부는 코드 작성자 선택 사항` 이며 새로운 라이브러리 제작 시에도 엄격한 규칙이 존재하지 않는다. 제작 의도에 맞게 작성하면 된다.
-  - **예시 :** jQuery, React, 객체지향 프로그래밍(OOP)은 기본적으로 각 기능마다 함수화하는 것으로 클래스 라이브러리라고 할수도 있다
+ - 재사용이 필요한 기능으로 `반복적인 코드 작성을 없애기 위해` `언제든지 필요한 곳에서 호출` 하여 사용할 수 있도록 Class나 Function으로 만들어진 것.
+ - `사용 여부는 코드 작성자 선택 사항` 이며 새로운 라이브러리 제작 시에도 엄격한 규칙이 존재하지 않는다. 제작 의도에 맞게 작성하면 된다.
+ - **예시 :** jQuery, React, 객체지향 프로그래밍(OOP)은 기본적으로 각 기능마다 함수화하는 것으로 클래스 라이브러리라고 할수도 있다
 
 - **프레임워크 : [제어의 역전] 필요한 기본적인 기능들이 이미 모두 만들어져있음. 틀이 있으면 이 안에 필요한 걸 채워넣는 것.**
 
-  간략 설명: 프로그램 기본 구조(뼈대)
-  비교 설명: 자동차 프레임
+ 간략 설명: 프로그램 기본 구조(뼈대)
+ 비교 설명: 자동차 프레임
 
-  - 원하는 기능 구현에만 집중하여 빠르게 개발 할 수 있도록 기본적으로 필요한 기능을 갖추고 있는 것이다. (라이브러리가 포함되어 있음)
-  - 필요한기능 : 코드의 품질, 필수적인 코드, 알고리즘, 암호화, 데이터베이스 연동 같은 기능들을 어느정도 구성이 되어있다.
-  - 프레임워크만으로는 실행되지 않으며, 필요한 기능을 추가 해야 되고, 
-  - 프레임워크에 의존하여 개발해야 되며 프레임워크가 정의한 규칙을 준수해야한다.
-  - **예시** : Django, AngularJS, Spring, Laravel 
-
+ - 원하는 기능 구현에만 집중하여 빠르게 개발 할 수 있도록 기본적으로 필요한 기능을 갖추고 있는 것이다. (라이브러리가 포함되어 있음)
+ - 필요한기능 : 코드의 품질, 필수적인 코드, 알고리즘, 암호화, 데이터베이스 연동 같은 기능들을 어느정도 구성이 되어있다.
+ - 프레임워크만으로는 실행되지 않으며, 필요한 기능을 추가 해야 되고, 
+ - 프레임워크에 의존하여 개발해야 되며 프레임워크가 정의한 규칙을 준수해야한다.
+ - **예시** : Django, AngularJS, Spring, Laravel 
 
 - **프레임워크와 라이브러리의 차이점**
 
-  라이브러리와 프레임워크의 차이는 **제어 흐름에 대한 주도성이 누구에게/어디에 있는가**에 있다.<br>즉, 어플리케이션의 **Flow(흐름)를 누가 쥐고 있느냐**에 달려 있다.
+ 라이브러리와 프레임워크의 차이는 **제어 흐름에 대한 주도성이 누구에게/어디에 있는가**에 있다.<br>즉, 어플리케이션의 **Flow(흐름)를 누가 쥐고 있느냐**에 달려 있다.
 
-  프레임워크는 전체적인 흐름을 스스로가 쥐고 있으며 사용자는 그 안에서 필요한 코드를 짜 넣으며 반면에,<br>라이브러리는 사용자가 전체적인 흐름을 만들며 라이브러리를 가져다 쓰는 것이라고 할 수 있다.
+ 프레임워크는 전체적인 흐름을 스스로가 쥐고 있으며 사용자는 그 안에서 필요한 코드를 짜 넣으며 반면에,<br>라이브러리는 사용자가 전체적인 흐름을 만들며 라이브러리를 가져다 쓰는 것이라고 할 수 있다.
 
-  다시 말해, 라이브러리는 라이브러리를 가져다가 사용하고 호출하는 측에 전적으로 주도성이 있으며 프레임워크는 그 틀안에 이미 제어 흐름에 대한 주도성이 내재(내포)되어 있다.
+ 다시 말해, 라이브러리는 라이브러리를 가져다가 사용하고 호출하는 측에 전적으로 주도성이 있으며 프레임워크는 그 틀안에 이미 제어 흐름에 대한 주도성이 내재(내포)되어 있다.
 
-  프레임워크는 가져다가 사용한다기보다는 거기에 들어가서 사용한다는 느낌/관점으로 접근할 수 있다.
+ 프레임워크는 가져다가 사용한다기보다는 거기에 들어가서 사용한다는 느낌/관점으로 접근할 수 있다.
 
-  ```
+```bash
   # 제어의 역전?
   제어의 역전이란 어떠한 일을 하도록 만들어진 프레임워크에 제어의 권한을 넘김으로써 클라이언트 코드가 신경 써야 할 것을 줄이는 전략입니다.
   이것을 제어가 역전 되었다 라고 합니다. 
@@ -89,13 +82,11 @@ share: true
     
   프레임워크는 인터페이스와 추상을 알고 있으므로 내가 하고자 하는 일련의 작업을 처리할 수 있습니다. 
   이는 객체를 프레임워크에 주입하는 것이고, 이를 의존을 주입 dependency injection 한다고 합니다.
-  ```
+```
 
-  보다 자세한 설명은 [여기](http://webclub.tistory.com/458) 나 [여기](http://blog.gaerae.com/2016/11/what-is-library-and-framework-and-architecture-and-platform.html) 를 참고하면 된다.
+ 보다 자세한 설명은 [여기](http://webclub.tistory.com/458) 나 [여기](http://blog.gaerae.com/2016/11/what-is-library-and-framework-and-architecture-and-platform.html) 를 참고하면 된다.
 
-  <br>
-
-
+ <br>
 
 ### Virtual DOM
 
@@ -113,8 +104,6 @@ Virtual DOM은 실제 DOM의 구조와 비슷한, React 객체의 트리다. <br
 
 보다 자세한 내용은 [React and the Virtual DOM](https://www.youtube.com/watch?v=BYbgopx44vo) 영상이나 NAVER D2에 올라온 [React 적용 가이드 - React 작동 방법](http://d2.naver.com/helloworld/9297403) 의 Virtual DOM 항목을 정독하자.
 
-
-
 ### ReactJS의 장점
 
 - 앞서 설명한 Virtual DOM을 통하여 실제 달라지는 부분만 렌더링에 반영되어 성능 유지에 도움을 준다.
@@ -127,11 +116,9 @@ Virtual DOM은 실제 DOM의 구조와 비슷한, React 객체의 트리다. <br
 
 - 단방향 Data Flow를 지향해서 단순하고 이해하기 쉬운 애플리케이션을 만들 수 있다. 데이터를 관리하는 모델 컴포넌트가 있고, 그 데이터를 UI컴포넌트에 전달해 이 데이터를 기반으로 UI를 그려주는 단순한 흐름이다.
 
-  > 과거엔 데이터가 변경되면 전체를 새로 그리는 간편하고 단순한 방법으로 애플리케이션을 구현했습니다. 현대에 들어 애플리케이션을 개발하는 방법이 많이 복잡해졌다고 생각합니다. Angular.js의 양방향 데이터 바인딩은 코드를 줄여주고 사용하기 편하지만, 규모가 커질수록 데이터의 흐름을 추적하기 힘듭니다. 
-  >
-  > React.js는 근원(根源)으로 돌아가는 개발 방법입니다. 그리고 그 과정에서 발생하는 비효율적인 부분, 예를 들어 DOM 전체를 갱신해야하는 문제를 VIRTUAL DOM과 비교(diff)로 해결했습니다. [출처](https://blog.coderifleman.com/2015/06/23/learning-react-1/)
-
-
+ > 과거엔 데이터가 변경되면 전체를 새로 그리는 간편하고 단순한 방법으로 애플리케이션을 구현했습니다. 현대에 들어 애플리케이션을 개발하는 방법이 많이 복잡해졌다고 생각합니다. Angular.js의 양방향 데이터 바인딩은 코드를 줄여주고 사용하기 편하지만, 규모가 커질수록 데이터의 흐름을 추적하기 힘듭니다. 
+ >
+ > React.js는 근원(根源)으로 돌아가는 개발 방법입니다. 그리고 그 과정에서 발생하는 비효율적인 부분, 예를 들어 DOM 전체를 갱신해야하는 문제를 VIRTUAL DOM과 비교(diff)로 해결했습니다. [출처](https://blog.coderifleman.com/2015/06/23/learning-react-1/)
 
 ### ReactJS의 단점
 
@@ -139,9 +126,7 @@ Virtual DOM은 실제 DOM의 구조와 비슷한, React 객체의 트리다. <br
 
 - UI만을 위한 라이브러리이다. (단점이 될 수도! 다른 기능은 다른 라이브러리, 프레임워크를 써야한다.)
 
-  <br>
-
-
+ <br>
 
 ## React의 구조
 
@@ -225,8 +210,6 @@ class Welcome extends React.Component {
 }
 ```
 
-
-
 하지만 ES6이 본격화 되었기 때문에, React.js의 `Component` 는 `Class` 로 정의하고 구성한다. 그리고 이 컴포넌트는 기본적으로 `React Component` 를 상속받는다. 기본적인 구조는 다음과 같고, 결과 화면도 다음과 같이 출력된다.
 
 ```jsx
@@ -281,8 +264,6 @@ ReactDOM.render(
 
 리액트는 render시에 사용자가 정의한 컴포넌트를 element로 전달한 것을 확인하게 된다면, 이 element 내의 JSX attribute들을(위의 예시에선 `name="shinye"` 부분) 하나의 객체로 만든다. 그리고 우리는 이것을 `props` 라고 부른다. (props에 대한 설명은 뒤에서 다시...)
 
-
-
 또한 모든 리액트의 컴포넌트에는 `render` 메소드가 존재한다. <br>이 render메소드는 해당 컴포넌트가 어떻게 생길지 정의해준다. 다시 말해, 컴포넌트를 통해 어떤 view를 보여줄 것인지 `JSX` 형태로 작성하여 return 해주면 된다. (JSX에 대한 자세한 설명은 후술할 것이다.) <br>또한, `render()` 는 하나의 컴포넌트만을 반환해야한다. 복수의 컴포넌트를 반환할 수 없다.
 
 ```jsx
@@ -305,10 +286,6 @@ render() {
 }
 ```
 
-
-
-
-
 **Class와 생성자 메소드**
 
 클래스에 대한 설명은 [여기](https://github.com/Shinye/TIL/blob/master/JavaScript/class.md)서 확인할 수 있다. 
@@ -320,8 +297,6 @@ render() {
 - 클래스 안에 변수를 사용하고 싶을 때는 생성자 메소드 안에서 initialize 하면 된다.
 - 함수선언과 클래스 선언의 차이점이라면, 함수와는 달리 클래스는 호이스팅이 일어나지 않는다는 점 정도이다.
 - `extends` 키워드를 통해 상속이 가능하고, `super` 키워드를 통해 상속 받은 parent 클래스의 생성자 함수를 호출 가능.
-
-
 
 ### JSX
 
@@ -335,9 +310,9 @@ render() {
 
 - 이러한 XML-Like syntax를 nativeJS로 변환해서 사용된다. 
 
-  - 사실 JSX로 작성된 element 또는 Component는 `React.createElement()`로 컴파일된다. React에서 일종의 sugar syntax를 제공하는 셈이다. <br>사실 JSX 없어도 React를 사용하는데 무리는 없지만 React 공식문서도 [Airbnb의 React코딩컨벤션](https://github.com/apple77y/javascript/tree/master/react) 도 JSX의 적극 활용을 권장한다.
+ - 사실 JSX로 작성된 element 또는 Component는 `React.createElement()`로 컴파일된다. React에서 일종의 sugar syntax를 제공하는 셈이다. <br>사실 JSX 없어도 React를 사용하는데 무리는 없지만 React 공식문서도 [Airbnb의 React코딩컨벤션](https://github.com/apple77y/javascript/tree/master/react) 도 JSX의 적극 활용을 권장한다.
 
-    ```jsx
+```jsx
     // JSX로 쓰여진 코드
     class Hello extends React.Component {
       render() {
@@ -349,9 +324,9 @@ render() {
       <Hello toWhat="World" />,
       document.getElementById('root')
     );
-    ```
+```
 
-    ```javascript
+```javascript
     // JSX 없이 쓰여진 코드
     class Hello extends React.Component {
       render() {
@@ -363,41 +338,39 @@ render() {
       React.createElement(Hello, {toWhat: 'World'}, null),
       document.getElementById('root')
     );
-    ```
+```
 
-    ​
+ ​
 
 - 위에서 컴포넌트 클래스의 `render()` 함수는 반드시 하나의 컴포넌트만을 반환해야한다고 했다. 아래의 예시와 같이 JSX는 반드시 감싸져 있는 코드여야 한다. 
 
-  ```html
+```html
   <div>
   	<h1>hello!</h1>
   </div>
-  ```
+```
 
-  - 반드시 루트 노드(Root Node)로 **하나의 노드를 지정**해야 한다는 것이다. ReactDOM은 오직 하나의 루트 노드만 렌더링하기 때문에 다음의 경우는 렌더링하지 못합니다.
+ - 반드시 루트 노드(Root Node)로 **하나의 노드를 지정**해야 한다는 것이다. ReactDOM은 오직 하나의 루트 노드만 렌더링하기 때문에 다음의 경우는 렌더링하지 못합니다.
 
-    ```html
+```html
     <h1>hi!</h1>
     <div>hello!</div>
-    ```
+```
 
-    ​
+ ​
 
 - JSX 안에서(render()함수의 return 내부) 자바스크립트 문법을 쓰고 싶다면 `{}` (bracket) 안에 넣어주면 된다.
 
 - JSX로 HTML 태그의 속성 값을 지정하고자 할 때는 `""`(double quote)를 사용하지 않는다. <br>사용하게 되면 JSX는 속성을 표현식이 아닌 문자열 리터럴로 인식하게 된다.<br> 다음의 `img`태그의 경우처럼 태그가 비어있으면 `/>`로 바로 닫아줘야 한다. 자식 컴포넌트가 없거나 한 줄로 element 작성이 끝나는 경우에는 닫힘 태그로 self-close를 해준다.
 
-  ```jsx
+```jsx
   let url = "api/get/someting";
   const element = (
           <img src={url} />
   );
-  ```
+```
 
 - JSX에서 주석처리를 할 때는 `{ /* .... */ }` 다음과 같이 container element 안에 주석이 작성되어야 한다.
-
-
 
 ### Component import 관련
 
@@ -414,10 +387,6 @@ import React from 'react';
 ```
 
 이 둘의 차이가 무엇인지 몰라 찾아보았고 [여기(When should I use curly braces for ES6 import?)](https://stackoverflow.com/questions/36795819/when-should-i-use-curly-braces-for-es6-import) 에 아주 잘 나와있다. 그리고 [나의 TIL](https://github.com/Shinye/TIL/blob/master/JavaScript/module.md#es6-%EB%AA%A8%EB%93%88-%ED%8F%AC%EB%A7%B7)에도…잘 나와 있었다…^^;……엉엉...
-
-
-
-
 
 ### 참고URL
 

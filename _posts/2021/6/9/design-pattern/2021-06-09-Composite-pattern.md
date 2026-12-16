@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[디자인패턴] Composite 패턴"
-description: " "
+title: "디자인패턴 Composite 패턴"
+description: "그릇과 내용물을 동일시해서 재귀적 구조를 만들기 위한 디자인 패턴. Composite 패턴은 그릇과 내용물을 동일시하는 패턴이지만, 복수와 단수 역시 동일시 한 다고 할 수 있다. 즉, 여러 개를 모아서 마치 하나인 것처럼 취급한다."
 date: 2021-06-09
 tags: [디자인패턴]
 comments: true
@@ -30,6 +30,8 @@ Composite 패턴
 -	예제
 
 ![Composite 패턴-예제](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzdzE2b0FmVHh4NmM)
+
+## 예제 코드
 
 ```java
 public class Main {
@@ -81,7 +83,6 @@ public abstract class Entry {
         return getName() + " (" + getSize() + ")";
     }
 }
-
 
 public class File extends Entry {
     private String name;

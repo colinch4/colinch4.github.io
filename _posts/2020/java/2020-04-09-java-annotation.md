@@ -8,10 +8,7 @@ comments: true
 share: true
 ---
 
-
 ## **1. 자바 어노테이션 기본 문법**
-
-  
 
 ## Annotation 이름
 
@@ -55,8 +52,6 @@ public class Vehicle {
 ```
 위에 말했다시피 @로 시작하고 이름은 Entity 야. Entity 어노테이션은 그냥 내가 만든 어노테이션이고 현재 별 의미 없어. :-)
 
-  
-
 아래 예는 모든 선언 위치에 어노테이션(주석)을 넣어봤어 함 봐바~
 
 (뭐 큰 역할을 하는건 아니지만 우리가 항상 사용하는 // 요런 주석으로써의 의미는 있다고 볼수있지 )
@@ -81,13 +76,12 @@ public class Vehicle {
 
 } 
 ```
-  
 
 ## 자바에서 기본적으로 제공되는 어노테이션
 
--   @Deprecated
--   @Override
--   @SuppressWarnings
+- @Deprecated
+- @Override
+- @SuppressWarnings
 
 ### @Deprecated
 
@@ -119,7 +113,6 @@ public class MySuperClass {
     }
 }
 
-
 public class MySubClass extends MySuperClass{
 
     @Override
@@ -129,11 +122,8 @@ public class MySubClass extends MySuperClass{
 }
 ```
 ### 물론 이 어노테이션을 사용하는게 강제는 아니지만 , 사용하는게 좋을꺼야. 만약 슈퍼클래스가  
-  
-변경되었는데 그걸 모르고 자식클래스에서 오버라이딩한 클래스를 그대로 냅두면, 의도가  
-  
-깨져버리고 우리는 그 사실도 모른채 퇴근을 하겠지~ 만약 @Override 를 선언해뒀다면  
-  
+변경되었는데 그걸 모르고 자식클래스에서 오버라이딩한 클래스를 그대로 냅두면, 의도가 
+깨져버리고 우리는 그 사실도 모른채 퇴근을 하겠지~ 만약 @Override 를 선언해뒀다면 
 바로 에러로 알려주고 네가 수정한후에 편한마음으로 컴백홈하게 도와줄꺼야
 
 ### @SuppressWarnings
@@ -147,14 +137,11 @@ public class MySubClass extends MySuperClass{
 @SuppressWarnings
 public void methodWithWarning() {
 
-
 }
 ```
 ##   
 
 ## 개인용 어노테이션 만들기
-
-  
 
 개인적으로 사용할 어노테이션을 만드는것이 가능하며 어노테이션은 클래스나 인터페이스처럼
 
@@ -169,13 +156,11 @@ public void methodWithWarning() {
 
 } 
 ```
-위의 어노테이션은  **4개의 요소**를 가지고있고 이름은 `MyAnnotation` 이다.
+위의 어노테이션은 **4개의 요소**를 가지고있고 이름은 `MyAnnotation` 이다.
 
-`**@interface**  키워드`를 주목하라 이것은 자바컴파일러에게 이놈이 어노테이션 정의라는걸 알려준다.
+`**@interface** 키워드`를 주목하라 이것은 자바컴파일러에게 이놈이 어노테이션 정의라는걸 알려준다.
 
 요소들은 인터페이스에서의 함수 정의와 유사하다. 자바 기본요소들을 모두 사용할수있고 , 배열도 사용가능하다. (복잡객체사용은 불가능)
-
-  
 
 위에서 정의한 어노테이션을 사용해 보자.
 ```java
@@ -187,14 +172,11 @@ public void methodWithWarning() {
 )
 public class MyClass {
 
-
 } 
 ```
 위에 보다시피 각각의 요소에 나만의 값을 지정했다. 후에 프레임워크에서 이 값을 파싱해서 필요한 정보를 알아낼것이다. 물론 님 스스로 리플렉션을 통해 저 어노테이션을 분석해서 사용할수도 있을테고~
 
 * 저런 주석을 달아놓으면 나중에 클래스별로 그루핑을 할때 사용하거나 어떤 클래스/함수는 어떤것(URL 따위들) 과 매핑 같은것에 사용할수 있을거라는 생각을 잠시 해보자. 함수이름이 달라져도 어노테이션만 같으면 자동 매핑해줄수있지 않겠는가
-
-  
 
 ### 요소(Element)디폴트 값
 
@@ -219,7 +201,6 @@ public class MyClass {
 )
 public class MyClass {
 
-
 }
 ```
 ###   
@@ -227,17 +208,13 @@ public class MyClass {
 
 얼마나 오랫동안 어노테이션 정보가 유지되는지 설정할수있다.
 
-  
-
 SOURCE : 어노테이션 정보가 컴파일시 사라짐, 바이트코드에서는 존재하지 않음.
 
 (example: @Override, @SuppressWarnings)
 
 CLASS : 클래스 파일에 존재하고 컴파일러에 의해 사용가능, 가상머신(런타임)에서는 사라짐.
 
-RUNTIME : 실행시 어노테이션 정보가 가상 머신에 의해서 참조 가능.  **자바리플렉션에 의해 사용**
-
-  
+RUNTIME : 실행시 어노테이션 정보가 가상 머신에 의해서 참조 가능. **자바리플렉션에 의해 사용**
 
 아래 예를 보자.
 ```java
@@ -252,7 +229,6 @@ import java.lang.annotation.RetentionPolicy;
 
 }
 ```
-  
 
 ### @Target
 
@@ -269,18 +245,18 @@ public @interface MyAnnotation {
 ```
 위처럼 만들면 메소드에서만 사용가능한 어노테이션을 정의할수있다.아래와 같이 타겟을 정할수있다.
 
--   ElementType.ANNOTATION_TYPE
--   ElementType.CONSTRUCTOR
--   ElementType.FIELD
--   ElementType.LOCAL_VARIABLE
--   ElementType.METHOD
--   ElementType.PACKAGE
--   ElementType.PARAMETER
--   ElementType.TYPE
+- ElementType.ANNOTATION_TYPE
+- ElementType.CONSTRUCTOR
+- ElementType.FIELD
+- ElementType.LOCAL_VARIABLE
+- ElementType.METHOD
+- ElementType.PACKAGE
+- ElementType.PARAMETER
+- ElementType.TYPE
 
 ### @Inherited
 
-The `@Inherited` 어노테이션은 이 어노테이션을 사용한 슈퍼클래스를 상속한 서브클래스에서도  
+The `@Inherited` 어노테이션은 이 어노테이션을 사용한 슈퍼클래스를 상속한 서브클래스에서도 
 해당 어노테이션을 갖도록 한다.
 ```java
 java.lang.annotation.Inherited
@@ -312,51 +288,36 @@ public @interface MyAnnotation {
 public class MySuperClass { ... }
 ```
 
-
 ## **2. 자바 어노테이션 이야기**
 
 ##   
 
 ## 2-1. 왜 어노테이션인가?
 
-  
-
 어노테이션은 J2SE 5 에 이미 소개되어졌고 , 중요한 탄생 이유는 프로그래머에게 그들의 코드에 대한 메타데이터를 자신의 코드에 직접적으로 기술할수있는것을 제공하기위함이다. 어노테이션이 만들어지기전에 프로그래머가 자신의 코드를 기술하는 방법은 transient 키워드를 사용한다던가, 주석(comments) 를 통하여, 인터페이스를 이용등등 중구난방이었다.그리고 여러타입의 어플리케이션에서 코드를 기술하는 메커니즘은 주로 XML 이 사용되어졌는데 이것은 그리 좋은 방법은 아닌게 코드와 XML (XML 은 코드가 아니다) 사이에 디커플링이 발생되고 이것은 어플리케이션을 유지보수하기 힘들게 한다.
-
-  
 
 자바 스펙에서 어노테이션은 다음에서 나타내 지고 있다 :
 
--   [JSR 175 A metadata facility for the Java programming Language](https://www.jcp.org/aboutJava/communityprocess/final/jsr175/index.html)
--   [JSR 250 Common Annotations for the Java Platform](https://jcp.org/en/jsr/detail?id=250)
+- [JSR 175 A metadata facility for the Java programming Language](https://www.jcp.org/aboutJava/communityprocess/final/jsr175/index.html)
+- [JSR 250 Common Annotations for the Java Platform](https://jcp.org/en/jsr/detail?id=250)
 
 ##   
 
 ## 2-2. 소개
 
-  
-
 어노테이션을 나타내는(설명해주는) 가장 좋은 단어는 메타데이터이다. (자신의 정보를 담고있는 데이타) .
 
 자바 어노테이션은 코드메타데이타이다.
 
-  
-
 그것은 코드 그 자신에 대한 정보를 담고있다.어노테이션은 패키지,클래스,메소드,변수,파라미터등에서 사용될수있으며 자바 8 부터는 코드의 거의모든 부분에서 사용될수있다. 이것은 타입 어노테이션으로 불려지는데 아래에 살펴보겠다.
 
-  
-
 어노테이션이 적용된 "코드" 는 직접적으로 그들의 "어노테이션" 으로부터 영향받아지지는 않고 단지 서드 시스템에 그것(주석) 에 대한 정보를 제공한다.
-
-  
 
 어노테이션은 런타임에 활용할수있기도하며, 단지 소스레벨에서만 사용가능하게도 만들수있다.
 
 ##   
 
 ## 2-3. Consumers (소비자)
-
-  
 
 어노테이션의 목적이 정확히 먼지, 어떻게 사용되는지 이해하는건 쉽지 않다, 그것들은 어떠한 기능적 로직을 가지고 있지 않으며 , 코드에 영향을 미치지 않는다. 어노테이션이 뭘 할까?
 
@@ -372,16 +333,14 @@ public class MySuperClass { ... }
 
 어노테이션은 다양한 목적으로 사용되는데 대표적으로는
 
--   **컴파일러를 위한 정보제공 :** Java 8 `@FunctionalInterface` , @supresswarnings
--   **자동 문서 작성 :** generate reports automatically like Jenkins, Jira or Teamcity.
--   **코드 자동 생성 :** A good example of this is the JAXB library.
--   **런타임 프로세싱 :** testing (Junit), dependency injection (Spring), logging (Log4J) ,data access (Hibernate) etc.
+- **컴파일러를 위한 정보제공 :** Java 8 `@FunctionalInterface` , @supresswarnings
+- **자동 문서 작성 :** generate reports automatically like Jenkins, Jira or Teamcity.
+- **코드 자동 생성 :** A good example of this is the JAXB library.
+- **런타임 프로세싱 :** testing (Junit), dependency injection (Spring), logging (Log4J) ,data access (Hibernate) etc.
 
 ##   
 
 ## 2-5. Java 8 에서 어노테이션
-
-  
 
 Java 8 은 여러가지 훌륭한 기능을 가지고 왔는데 어노테이션 프레임워크도 발전되었다.
 
@@ -467,7 +426,6 @@ public void methodAnnotated( @TypeAnnotated int parameter )
     System.out.println( "do nothing" );
 }
 
-
 All this was not possible until Java 8.
 
 @FunctionalInterface: this annotation indicates that the element annotated is going to be a functional interface. A functional interface is an interface that has just one abstract method (not a default one). The compiler will handle the annotated element as a functional interface and will produce an error if the element does not comply with the needed requirements. Here is an example of functional interface annotation:
@@ -506,13 +464,10 @@ This annotation can be applied to classes, interfaces, enums and annotations and
  @Target(value=TYPE)
 public @interface FunctionalInterface
 ```
-  
 
 ##   
 
 ## 2-6. Retrieving 어노테이션
-
-  
 
 자바 리플렉션 API 는 여러가지 메소드를 포함한다. 그 메소드들은 런타임에 클래스,메소드등으로부터
 
@@ -520,13 +475,11 @@ public @interface FunctionalInterface
 
 조작할수있게 된다.
 
-  
-
 저런 모든 메소드들을 포함한 인터페이스는 [AnnotatedElement](http://docs.oracle.com/javase/7/docs/api/java/lang/reflect/AnnotatedElement.html) 이며 대표적으로 다음과 같다.
 
--   `getAnnotations()`**:** 주어진 엘리먼트가 가지고있는 모든 어노테이션을 배열로 가져온다.
--   `isAnnotationPresent(annotation)`**:** 엘리먼트가 어노테이션을 가지고있는지 체크한다.
--   `getAnnotation(class)`**:** 파라미터로 넘겨진 엘리먼트에 대한 단일 어노테이션을 가져온다.
+- `getAnnotations()`**:** 주어진 엘리먼트가 가지고있는 모든 어노테이션을 배열로 가져온다.
+- `isAnnotationPresent(annotation)`**:** 엘리먼트가 어노테이션을 가지고있는지 체크한다.
+- `getAnnotation(class)`**:** 파라미터로 넘겨진 엘리먼트에 대한 단일 어노테이션을 가져온다.
 
 This class is implementing by `java.lang.Class`, `java.lang.reflect.Method` and `java.lang.reflect.Field` among others, so can be used basically with any kind of Java element.
 
@@ -574,10 +527,7 @@ The output of this program would be:
 
 In the program above we can see the usage of the method `getAnnotations()` in order to retrieve all annotations for a given object (a method or a class). We also showed how to check if an specific annotation is present and to retrieve it in positive case using the methods `isAnnotationPresent()` and `getAnnotation()`.
 
-
 ## 3. 자바 리플렉션으로 어노테이션 다루기
-
-  
 
 **자바 리플렉션을 사용함으로서 런타임에 자바클래스에 정의되있는 어노테이션 정보에 접근할수있다.**
 
@@ -585,7 +535,6 @@ In the program above we can see the usage of the method `getAnnotations()` in or
 
 ## 클래스 어노테이션
 
-  
 ```java
 Class aClass = TheClass.class;
 Annotation[] annotations = aClass.getAnnotations();
@@ -613,7 +562,6 @@ if(annotation instanceof MyAnnotation){
 
 ## Method 어노테이션
 
-  
 ```java
 public class TheClass {
   @MyAnnotation(name="someName",  value = "Hello World")
@@ -648,7 +596,6 @@ if(annotation instanceof MyAnnotation){
 
 ## Parameter 어노테이션
 
-  
 ```java
 public class TheClass {
   public static void doSomethingElse(
@@ -680,11 +627,8 @@ for(Annotation[] annotations : parameterAnnotations){
 
 그것은 메소드파라미터 각각의 어노테이션 배열을 포함한다.
 
-  
-
 ## Field 어노테이션
 
-  
 ```java
 public class TheClass {
 
@@ -716,39 +660,23 @@ if(annotation instanceof MyAnnotation){
     System.out.println("value: " + myAnnotation.value());
 }
 ```
-  
-
-  
-
-  
 
 ----------
 
-  
-
 **Annotation & Reflection 예제**
-
-  
 
 * 메타 annotation type
 
-  
-1.@documented : 이 어노테이션을 자바독이나 유사한 도구로 문서화되어져야하는데 사용  
-  
+1.@documented : 이 어노테이션을 자바독이나 유사한 도구로 문서화되어져야하는데 사용 
 
-하는 엘리먼트를 지칭  
-  
+하는 엘리먼트를 지칭 
 
-2.@Target : 어노테이션 타입이 수용할 수 있는 많은 프로그램 엘리먼트를 지칭  
-  
+2.@Target : 어노테이션 타입이 수용할 수 있는 많은 프로그램 엘리먼트를 지칭 
 
-3.@Inherited : 자동으로 상속받는 어노테이션 타입을 지칭  
-  
+3.@Inherited : 자동으로 상속받는 어노테이션 타입을 지칭 
 
-4.@Retention : 어노테이션된 타입이 얼마나 지속되는가를 지칭  
-  
-  
-[메소드에 지정할 어노테이션 정보들을 정의해놓은 인터페이스]  
+4.@Retention : 어노테이션된 타입이 얼마나 지속되는가를 지칭 
+[메소드에 지정할 어노테이션 정보들을 정의해놓은 인터페이스] 
 
 ```java
 package com.journaldev.annotations;  
@@ -772,8 +700,7 @@ public @interface MethodInfo {
  String comments();  
 }  
 ```
-  
-[어노테이션을 적용한 메소드들이 정의되어 있는 클래스 예]  
+[어노테이션을 적용한 메소드들이 정의되어 있는 클래스 예] 
 
 ```java
 package com.journaldev.annotations;  
@@ -812,23 +739,17 @@ public class AnnotationExample {
  }  
 }  
 ```
-  
-[Reflection을 사용하여 어노테이션 정보를 분석하는 클래스 :  
-  
+[Reflection을 사용하여 어노테이션 정보를 분석하는 클래스 : 
 
-테스트 클래스로 클래스의 모든 메소드를 로드하고, 그 메소드 중에 어노테이션 인터페이스  
-  
+테스트 클래스로 클래스의 모든 메소드를 로드하고, 그 메소드 중에 어노테이션 인터페이스 
 
-에 정의된 어노테이션을 마킹한 각 메소드에 한해서만 이하 작업을 수행.]  
-  
+에 정의된 어노테이션을 마킹한 각 메소드에 한해서만 이하 작업을 수행.] 
 
-1.해당 메소드의 모든 어노테이션을 출력.  
-  
+1.해당 메소드의 모든 어노테이션을 출력. 
 
-2.해당 메소드의 어노테이션 정보를 새 어노테이션 인터페이스 변수에 담고  
-  
+2.해당 메소드의 어노테이션 정보를 새 어노테이션 인터페이스 변수에 담고 
 
-그 변수에서 어노테이션 값이 사용자가 지정한 값을 가지고 있다면 해당메소드 출력.  
+그 변수에서 어노테이션 값이 사용자가 지정한 값을 가지고 있다면 해당메소드 출력. 
 
 ```java
 package com.journaldev.annotations;  
@@ -867,10 +788,7 @@ public class AnnotationParsing {
 }  
 ```
 
-
 ## 4. 스프링 설정 : 어노테이션 vs XML
-
-  
 
 MyBean.java 가 XML/어노테이션/자바 컨피그레이션을 통해 어떻게 객체로 만들어지는지 살펴보도록하자.
 
@@ -992,10 +910,10 @@ AnotherBean [myBean=MyBean [name=xmlBean]]
 ## **( 2 ) 어노테이션 기반 설정**
 
 **Beans + Annotation:**
--   **MyBean.java**
+- **MyBean.java**
 
--   **@Component**(value=“myBean2″) : this will enable Spring to detect this bean when scanning and instantiate a bean named “**myBean2**“
--   **@Value**(value=“AnnotationBean”) : this equivalent to mybean2.setName(“AnnotationBean”);
+- **@Component**(value=“myBean2″) : this will enable Spring to detect this bean when scanning and instantiate a bean named “**myBean2**“
+- **@Value**(value=“AnnotationBean”) : this equivalent to mybean2.setName(“AnnotationBean”);
 
 ```java
 package com.hmkcode.spring.beans;
@@ -1035,12 +953,10 @@ return "MyBean [name=" + name + "]";
 }
 ```
 
+- **AnotherBean.java**
 
--   **AnotherBean.java**
-
--   **@Component**(value=“anotherBean”) : this will enable Spring to detect this bean when scanning and instantiate a bean named “anotherBean”
--   **@Autowired**  **@Qalifier**(“myBean2″): this equivalent to anotherBean.setMyBean(mybean2)
-
+- **@Component**(value=“anotherBean”) : this will enable Spring to detect this bean when scanning and instantiate a bean named “anotherBean”
+- **@Autowired** **@Qalifier**(“myBean2″): this equivalent to anotherBean.setMyBean(mybean2)
 
 ```java
 
@@ -1089,7 +1005,7 @@ return "AnotherBean [myBean=" + myBean + "]";
 
 _단지 어노테이션을 활성화 하기위해 XML 이 필요하다. XML 안에 따로 <bean> 같은 태그를 사용하지 않았다._
 
--   **XMLConfig-Annotation.xml**
+- **XMLConfig-Annotation.xml**
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -1157,8 +1073,7 @@ AnotherBean [myBean=MyBean [name=AnnotationBean]]
 
 **Beans:**
 
--   **MyBean.java**
-  
+- **MyBean.java**
 ```java
 
 package com.hmkcode.spring.beans;
@@ -1326,13 +1241,11 @@ ApplicationContext ctx=new **AnnotationConfigApplicationContext**(AnnotatedHello
 AnnotatedHello  hello =ctx.getBean("annotatedHello", AnnotatedHello .class);
 
 ```
-위의 코드는 @Configuration 으로 <beans> 를 대신하고  
+위의 코드는 @Configuration 으로 <beans> 를 대신하고 
 @bean 으로 자바코드에 의한 빈등록을 하게 해주는 예이다.
 
-AnnotationConfigApplicationContext 을 이용하여 설정 클래스를 입력받은후에  
+AnnotationConfigApplicationContext 을 이용하여 설정 클래스를 입력받은후에 
 getBean 메소드를 통하여 내부의 특정 객체를 가져오는 소스이다.
-
-  
 
 **Reference**
 

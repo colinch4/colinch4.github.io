@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[디자인패턴] Builder 패턴"
-description: " "
+title: "디자인패턴 Builder 패턴"
+description: "구조를 가진 인스턴스를 쌓아 올리는 패턴 Main 클래스는 Builder 클래스의 메소드를 모른다. Main 클래스는 Director 클래스의 construct 메소드만을 호출한다. Director 클래스는 자신이 실제로 이용하고 있는 클래스가 사실은 무엇인지 모른다."
 date: 2021-06-09
 tags: [디자인패턴]
 comments: true
@@ -20,7 +20,7 @@ Builder 패턴
 	-	Builder(건축자)의 역할
 		-	Builder 역할은 인스턴스를 생성하기 위한 인터페이스(API)를 결정한다.
 	-	ConcreteBuilder(구체적인 건축자)의 역할
-		-	ConcreteBuilder역할은 Builder 역할의 인터페이스를(API)를 구현하고 있는 클래스이다. 실제의 인스턴스가 작성으로 호출되는 메소드가 여기에 정의된다.  
+		-	ConcreteBuilder역할은 Builder 역할의 인터페이스를(API)를 구현하고 있는 클래스이다. 실제의 인스턴스가 작성으로 호출되는 메소드가 여기에 정의된다. 
 	-	Director(감독자)의 역할
 		-	Director 역할은 Builder 역할의 인터페이스(API)를 사용해서 인스턴스를 생성한다. ConcreteBuilder 역할에 의존한 프로그래밍을 수행하지 않는다.
 	-	Client(의뢰인)의 역할
@@ -33,6 +33,8 @@ Builder 패턴
 -	예제
 
 ![Builder 패턴-예제](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzMGo1bVVmWVdIRUU)
+
+## 예제 코드
 
 ```java
 public class Main {

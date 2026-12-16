@@ -1,11 +1,12 @@
 ---
 layout: post
-title: "[server] 서버의 현재상황 모니터링하기"
-description: " "
+title: "server 서버의 현재상황 모니터링하기"
+description: "리눅스 서버가 너무 느려서, 혹시 트래픽이 문제가 있나 싶어서 트래픽을 확인하고 싶었다. iftop를 이용하여 간단히 확인할 수 있었다. How to display network traffic in the terminal?"
 date: 2021-06-17
 tags: [web]
 comments: true
 share: true
+noindex: true
 ---
 
 ## 서버의 현재상황 모니터링하기

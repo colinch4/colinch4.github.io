@@ -1,16 +1,14 @@
 ---
 layout: post
-title: "[java] Java Apache CXF와 예외 처리(Exception Handling)"
-description: " "
+title: "Java Apache CXF와 예외 처리(Exception Handling)"
+description: "Apache CXF는 Java에서 웹 서비스를 개발하기 위한 프레임워크입니다. 이 프레임워크를 사용하면 다양한 프로토콜과 데이터 형식을 지원하는 웹 서비스를 구현할 수 있습니다. 그러나 웹 서비스에서 발생할 수 있는 예외 상황에 대한 처리는 중요한 부분입니다."
 date: 2023-11-28
 tags: [java]
 comments: true
 share: true
 ---
 
-## 소개
-
-Apache CXF는 Java에서 웹 서비스를 개발하기 위한 강력한 프레임워크입니다. 이 프레임워크를 사용하면 다양한 프로토콜과 데이터 형식을 지원하는 웹 서비스를 구현할 수 있습니다. 그러나 웹 서비스에서 발생할 수 있는 예외 상황에 대한 처리는 중요한 부분입니다.
+Apache CXF는 Java에서 웹 서비스를 개발하기 위한 프레임워크입니다. 이 프레임워크를 사용하면 다양한 프로토콜과 데이터 형식을 지원하는 웹 서비스를 구현할 수 있습니다. 그러나 웹 서비스에서 발생할 수 있는 예외 상황에 대한 처리는 중요한 부분입니다.
 
 ## 예외 처리 방법
 

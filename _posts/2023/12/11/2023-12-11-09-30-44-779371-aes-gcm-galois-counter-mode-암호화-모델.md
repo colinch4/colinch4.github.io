@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] AES-GCM (Galois Counter Mode) 암호화 모델"
-description: " "
+title: "Java AES-GCM (Galois Counter Mode) 암호화 모델"
+description: "AES-GCM (Galois Counter Mode)은 대칭 키를 사용하여 데이터를 암호화하는 고급 암호화 표준입니다. 이 모델은 안전하고 효율적인 인증 및 암호화를 제공하여 널리 사용되고 있습니다."
 date: 2023-12-11
 tags: [java]
 comments: true

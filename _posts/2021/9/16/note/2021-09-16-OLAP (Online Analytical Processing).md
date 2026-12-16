@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[용어정리] OLAP (Online Analytical Processing)"
-description: " "
+title: "개발 용어 OLAP (Online Analytical Processing)"
+description: "최종 사용자가 다차원 정보에 직접 접근하여 대화식으로 정보를 분석하고 의사결정에 활용하는 과정을 OLAP라고 한다. MOLAP(Multimensinal OLAP) 다차원 데이터베이스에 기반한 OLAP 아키텍처, 타 아키텍처에 비해 네트워크 상의 데이터 이동이 최소화되있다."
 date: 2021-09-16
 tags: [개발]
 comments: true
 share: true
 ---
-
 
 ## OLAP (Online Analytical Processing)
 
@@ -31,15 +30,11 @@ share: true
 
 다차원 데이터의 저장 공간으로 다차원 데이터베이스와 관계형 데이터 베이스가 함께 사용될 수 있다. 일반적으로 요약된 데이터나 관계식에 의해 새로 계사된 데이터는 다차원 데이터베이스에 저장되며, 상세 데이터는 관계형 데이터베이스에 저장된다.
 
-
-
 ## OLAP 와 OLTP 의 차이점
 
 OLTP : 현재 업무의 효율적인 처리에만 관심이 있음.
 
 OLAP : 의사결정에 도움되는 데이터 분석에 관심이 있음.
-
-
 
 ## OLAP 의 주요  기능
 
@@ -72,4 +67,3 @@ Dimension)을 서로 바꾸는 기능
 실행 중에 간단히 리포트의 형태와 조건을 바꾸는 것으로 마우스를 이용하여 새로운 장표나 조건을 리포트 위로 끌어서 놓으면 (Drag&Drop) 그 새로운 장표나 조건에 의해 리포트가 다시 실행 된다.
 
 이 기능을 이용하게 되면 현재 리포트에보여지고 있는 정보를 간단한 대화식조작을 통하여 어떠한 형태의 리포트도 나타낼 수 있게 해준다.
-

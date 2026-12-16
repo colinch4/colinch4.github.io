@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)의 물리 시뮬레이션 시간 관리"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)의 물리 시뮬레이션 시간 관리"
+description: "ODE (Open Dynamics Engine)는 오픈 소스의 3D 물리 엔진으로, 실시간 시뮬레이션 또는 게임에서 강력한 물리적 시뮬레이션을 구현하기 위해 사용됩니다. ODE는 물체의 운동, 충돌, 탄성, 연결, 제동 등을 시뮬레이션 할 수 있는 주요 기능을 제공합니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
 ---
 
-ODE (Open Dynamics Engine)는 오픈 소스의 3D 물리 엔진으로, 실시간 시뮬레이션 또는 게임에서 강력한 물리적 시뮬레이션을 구현하기 위해 사용됩니다. ODE는 물체의 운동, 충돌, 탄성, 연결, 제동 등을 시뮬레이션 할 수 있는 강력한 기능을 제공합니다. 이 물리 시뮬레이션 엔진을 사용하여 시간 관리를 어떻게 할 수 있는지 알아보겠습니다.
+ODE (Open Dynamics Engine)는 오픈 소스의 3D 물리 엔진으로, 실시간 시뮬레이션 또는 게임에서 강력한 물리적 시뮬레이션을 구현하기 위해 사용됩니다. ODE는 물체의 운동, 충돌, 탄성, 연결, 제동 등을 시뮬레이션 할 수 있는 주요 기능을 제공합니다. 이 물리 시뮬레이션 엔진을 사용하여 시간 관리를 어떻게 할 수 있는지 정리합니다.
 
 ## ODE 시뮬레이션 시간 설정
 
@@ -39,10 +39,6 @@ dWorldSetStepIslandsSpacing(world, newTimeStep);
 
 ODE를 사용하는 개발자는 시뮬레이션 시간을 조절하여 원하는 정밀도와 성능을 달성할 수 있습니다.
 
-## 결론
+## 참고 자료
 
-ODE (Open Dynamics Engine)를 사용하여 물리 시뮬레이션을 구현할 때, 시간 관리는 중요한 요소입니다. 적절한 시간 간격을 선택하고 시뮬레이션의 정확성과 성능을 조정함으로써 효율적인 물리 시뮬레이션을 구현할 수 있습니다.
-
-ODE 물리 시뮬레이션의 시간 관리에 대한 더 자세한 내용은 ODE 공식 문서를 참조하시기 바랍니다.
-
-[ODE 공식 문서](https://www.ode.org/)
+- [ODE 공식 문서](https://www.ode.org/)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[server] 리눅스 서버에 파이썬 cgi 환경설정하기"
-description: " "
+title: "server 리눅스 서버에 파이썬 cgi 환경설정하기"
+description: "Apache와 Python 연동하기: cgi를 이용한 방식으로 진행 사용자별 웹디렉토리 - 아파치 2.4 공식문서 Configuring Apache2 to run Python Scripts 아파치에 cgi 모듈을 추가해줘야 한다."
 date: 2021-06-17
 tags: [web]
 comments: true

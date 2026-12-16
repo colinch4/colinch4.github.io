@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "[코틀린] MultipleArray"
-description: " "
+title: "Kotlin MultipleArray"
+description: "kotlin에서는 자바처럼 int[][] array = new int[5][5]형식으로 간단하게 만들 수 없고 상대적으로 어렵다(뭔가 보편적으론 코틀린이 더 간단한데) 우선 kotlin에서는 기본적으로 초기 값을 가지는 원하는 크기의 array는 다음과 같이 사용할."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
 share: true
 ---
-
-
 
 kotlin에서는 자바처럼 int[][] array = new int[5][5]형식으로 간단하게 만들 수 없고 상대적으로 어렵다(뭔가 보편적으론 코틀린이 더 간단한데)
 
@@ -42,8 +40,7 @@ val array = Array(5){Array(5){i -> i * 2}}
 ```
 로 코드가 조금 더 깔끔해졌다.
 
-
-#### Array (in kotlin)
+## Array (in kotlin)
 
 코틀린에서 정의된 Array는 다음과 같다 
 
@@ -66,18 +63,26 @@ public class Array<T> {
     /**
      * Returns the array element at the specified [index]. This method can be called using the
      * index operator:
-     * ```
-     * value = arr[index]
-     * ```
+     * 
+
+```
+ * value = arr[index]
+ * 
+
+```kotlin
      */
     public operator fun get(index: Int): T
 
     /**
      * Sets the array element at the specified [index] to the specified [value]. This method can
      * be called using the index operator:
-     * ```
-     * arr[index] = value
-     * ```
+     * 
+
+```
+ * arr[index] = value
+ * 
+
+```kotlin
      */
     public operator fun set(index: Int, value: T): Unit
 

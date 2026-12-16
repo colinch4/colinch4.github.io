@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)와 컴퓨터 비전과의 통합"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)와 컴퓨터 비전과의 통합"
+description: "ODE (Open Dynamics Engine)는 물리 시뮬레이션과 관련된 프로젝트에서 주로 사용되는 오픈 소스 물리 엔진입니다. 이것은 주로 게임 개발이나 로봇 제어와 같은 분야에서 사용됩니다."
 date: 2023-12-26
 tags: [c++]
 comments: true

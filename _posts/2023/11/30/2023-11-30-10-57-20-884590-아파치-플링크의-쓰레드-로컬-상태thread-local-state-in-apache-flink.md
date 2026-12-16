@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] 아파치 플링크의 쓰레드 로컬 상태(Thread-local state in Apache Flink)"
-description: " "
+title: "Java 아파치 플링크의 쓰레드 로컬 상태(Thread-local state in Apache Flink)"
+description: "아파치 플링크(Apache Flink)는 대규모 데이터 처리 및 분석을 위한 오픈 소스 분산 처리 프레임워크입니다. 이러한 프레임워크는 많은 작업을 병렬로 실행하기 위해 다수의 쓰레드를 사용합니다."
 date: 2023-11-30
 tags: [java]
 comments: true
@@ -58,8 +58,6 @@ public class MyMapper extends RichMapFunction<Integer, String> {
 
 위의 코드에서는 `RichMapFunction`을 상속하는 `MyMapper` 클래스에서 쓰레드 로컬 상태를 활용합니다. `open()` 메서드에서 `localState` 변수를 초기화하여 현재 쓰레드의 맵 상태에 접근할 수 있습니다. `map()` 메서드에서는 중간 결과를 쓰레드 로컬 상태에 저장하고, 해당 값을 조작하여 반환합니다.
 
-## 결론
+## 참고 자료
 
-아파치 플링크의 쓰레드 로컬 상태는 병렬 처리를 위해 사용되는 쓰레드 간의 값 공유 문제를 효과적으로 해결하는 도구입니다. 중간 결과의 저장이나 상태 유지 등 다양한 상황에서 활용할 수 있으며, Java의 예시 코드를 통해 쓰레드 로컬 상태의 사용 방법을 살펴보았습니다.
-
-> 참고 문서: [Apache Flink - Managing State](https://ci.apache.org/projects/flink/flink-docs-release-1.14/docs/concepts/stateful-stream-processing/#managing-state)
+- [Apache Flink - Managing State](https://ci.apache.org/projects/flink/flink-docs-release-1.14/docs/concepts/stateful-stream-processing/#managing-state)

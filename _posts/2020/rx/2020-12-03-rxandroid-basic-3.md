@@ -1,19 +1,16 @@
 ---
 layout: post
-title: "[RxAndroid] RxAndroid Basic: Part3"
-description: " "
+title: "RxAndroid Basic: Part3"
+description: "Part1, 2는 몇 가지 예제를 따라가면서 RxJava의 주요 컨셉과 요소들에 대해 알아봄 Part3에서는 추가로 유용한 Observable과 Operator들에 대해 소개함 안드로이드 위젯들을 위한 Observable이 구현되어 있는 RxBinding을 사용하면."
 date: 2020-12-03
 tags: [android]
 comments: true
 share: true
 ---
 
-
 Part1, 2는 몇 가지 예제를 따라가면서 RxJava의 주요 컨셉과 요소들에 대해 알아봄
 
 Part3에서는 추가로 유용한 Observable과 Operator들에 대해 소개함
-
-
 
 ## 클릭의 추상화
 
@@ -23,9 +20,7 @@ Part3에서는 추가로 유용한 Observable과 Operator들에 대해 소개함
 
 - RxJava binding APIs for Android's UI widgets
 
-
-
-```
+```text
 compile 'com.jakewharton.rxbinding:rxbinding:0.3.0'
 ```
 
@@ -37,8 +32,6 @@ compile 'com.jakewharton.rxbinding:rxbinding:0.3.0'
 - OnClickListener에 전달된 이벤트를 Observable 형태로 wrapping함
 
 대부분의 안드로이드 위젯들이 View 타입을 상속하기 때문에 이 정적 메서드를 사용하면 간단하게 클릭 이벤트를 처리할 수 있음
-
-
 
 ```java
 RxView
@@ -57,11 +50,7 @@ RxView
     });
 ```
 
-
-
 ## Merge
-
-
 
 ![Observable Merger](https://realm.io/assets/img/news/lk-rx3-merge.png)
 
@@ -102,10 +91,6 @@ together
 });
 
 ```
-
-
-
-
 
 ## Combine - 여러 이벤트를 한 번에
 
@@ -150,8 +135,8 @@ textValidation1.subscribe(new Action1<Boolean>() {
 
 ```
 
-1.  RxCompoundButton.checkedChanges를 이용해서 체크박스 이벤트를 처리할 수 있는 Observable 생성
+1. RxCompoundButton.checkedChanges를 이용해서 체크박스 이벤트를 처리할 수 있는 Observable 생성
 2. xTextView.textChanges를 이용해서 텍스트에디터의 텍스트 변경 여부를 확인할 수 있는 Observable 생성
 3. map으로 텍스트 길이를 확인하여 텍스트에디터가 비었는지를 확인하는 Observable 생성
 4. combinLatest에 두 가지 Observables을 넣어서 둘 중 하나라도 변경되면 두 조건 값을 확인할 수 있는 Observable을 생성
-5. combinLastest가 생성한  Observable을 구독해서 두 가지 조건이 모두 만족될 때 submit button이 활성화 되도록 함
+5. combinLastest가 생성한 Observable을 구독해서 두 가지 조건이 모두 만족될 때 submit button이 활성화 되도록 함

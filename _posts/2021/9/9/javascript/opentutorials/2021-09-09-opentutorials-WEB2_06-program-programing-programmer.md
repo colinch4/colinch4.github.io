@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[JavaScript] 프로그램, 프로그래밍, 프로그래머"
-description: " "
+title: "JavaScript 프로그램, 프로그래밍, 프로그래머"
+description: "프로그램 : 어원을 찾아보면, 음악회같은 곳에서 시간의 흐름에 따라 음악이 연주되는 순서를 프로그램이라고 불렀다. 프로그래밍 : 순서를 만드는 행위 프로그래머 : 순서를 만드는 사람 HTML은 웹페이지를 묘사하기 위한 목적의 언어이기 때문에 시간의 순서에 따라 무언가."
 date: 2021-09-09
 tags: [javascript]
 comments: true

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)를 이용한 로봇 그리퍼 디자인"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)를 이용한 로봇 그리퍼 디자인"
+description: "로봇 그리퍼 디자인은 산업 자동화 및 로봇공학 분야에서 중요한 주제입니다. 이러한 디자인을 개발하기 위해서는 물리 엔진이 필요한데, 여기에서는 Open Dynamics Engine(ODE)를 사용하여 로봇 그리퍼 시뮬레이션을 만드는 방법을 공유하겠습니다."
 date: 2023-12-26
 tags: [c++]
 comments: true

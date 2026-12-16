@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "[c++] Relaxed restrictions on constexpr functions"
-description: " "
+lang: en
+title: "C++ Relaxed restrictions on constexpr functions"
+description: "In C++20, the restrictions on constexpr functions have been relaxed, allowing for more flexibility and power in defining compile-time computable."
 date: 2023-12-11
 tags: [c++]
 comments: true

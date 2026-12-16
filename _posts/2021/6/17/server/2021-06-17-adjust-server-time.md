@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[server] 서버 시간 조정하기"
-description: " "
+title: "server 서버 시간 조정하기"
+description: "보통 서버시간은 고칠 일이 거의 없는데, 오늘 작업 중 7-8분 정도 시간이 어긋나 있는 것을 확인했다. 시간 입력은 직접 입력하면, 몇 초라도 오차가 발생하기 마련이고, 시간정보를 제공해주는 서버와 동기화를 해주는 것이 가장 일반적인 해결법이다."
 date: 2021-06-17
 tags: [web]
 comments: true

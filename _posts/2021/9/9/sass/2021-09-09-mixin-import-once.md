@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[Sass] import-once 믹스인으로 스타일 유출 방지하기"
-description: " "
+title: "Sass import-once 믹스인으로 스타일 유출 방지하기"
+description: "mixin과 incloud를 통해 한번 호출된 스타일이 여러번 호출 되거나 복제되는 것을 방지합니다. 콤포넌트의 캡슐화와 독립 실행을 위해 Sass파일들의 의존성을 선언할 수 있어 깔끔합니다."
 date: 2021-09-09
 tags: [web]
 comments: true
 share: true
 ---
-
 
 ## import-once 믹스인으로 스타일 유출 방지하기
 
@@ -49,4 +48,3 @@ $imported-modules: () !default;
 ## 📖 Reference
 
 [sass-import-once](https://github.com/wilsonpage/sass-import-once)
-

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[sql] 가중 이동평균(WEIGHTED MOVING AVERAGE) 함수"
-description: " "
+title: "SQL 가중 이동평균(WEIGHTED MOVING AVERAGE) 함수"
+description: "가중 이동평균(Weighted Moving Average)은 일련의 수치 데이터에서 특정 기간의 평균을 계산하는 방법 중 하나로, 각 관측치에 가중치를 부여하여 평균을 계산합니다."
 date: 2023-12-26
 tags: [sql]
 comments: true
@@ -37,5 +37,3 @@ FROM your_table
 
 ## 참고 자료
 - [Microsoft Docs - T-SQL Window Functions](https://docs.microsoft.com/en-us/sql/t-sql/functions/window-functions)
-
-이상으로 SQL에서 가중 이동평균을 계산하는 방법에 대해 알아보았습니다.

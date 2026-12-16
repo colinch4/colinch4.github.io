@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)의 끊임없는 동일성 검증"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)의 끊임없는 동일성 검증"
+description: "더 효율적이고 안정적인 시뮬레이션을 위해 물리 엔진을 개발하고 있는 개발자들에게 ODE (Open Dynamics Engine)는 유용한 선택지입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true

@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[nodejs] 마이크로서비스 아키텍처에서의 이벤트 소싱과 CQRS (Command Query Responsibility Segregation) 패턴 적용"
-description: " "
+title: "Node.js 마이크로서비스 아키텍처에서의 이벤트 소싱과 CQRS (Command Query Responsibility"
+description: "마이크로서비스 아키텍처에서 이벤트 소싱과 CQRS 패턴을 적용하는 것은 서비스 간의 결합도를 줄이고 확장성과 유연성을 높일 수 있는 중요한 요소입니다. js 기반의 마이크로서비스 아키텍처에서 이벤트 소싱과 CQRS 패턴의 적용 방법에 대해 확인합니다."
 date: 2023-12-20
 tags: [nodejs]
 comments: true
 share: true
 ---
 
-마이크로서비스 아키텍처에서 이벤트 소싱과 CQRS 패턴을 적용하는 것은 서비스 간의 결합도를 줄이고 확장성과 유연성을 높일 수 있는 중요한 요소입니다. 이번 글에서는 Node.js 기반의 마이크로서비스 아키텍처에서 이벤트 소싱과 CQRS 패턴의 적용 방법에 대해 살펴보겠습니다.
+마이크로서비스 아키텍처에서 이벤트 소싱과 CQRS 패턴을 적용하는 것은 서비스 간의 결합도를 줄이고 확장성과 유연성을 높일 수 있는 중요한 요소입니다. js 기반의 마이크로서비스 아키텍처에서 이벤트 소싱과 CQRS 패턴의 적용 방법에 대해 확인합니다.
 
 ## 이벤트 소싱 (Event Sourcing)
 
@@ -45,10 +45,6 @@ app.get('/orders', async (req, res) => {
 });
 ```
 
-## 마무리
+## 참고 자료
 
-Node.js를 사용한 마이크로서비스 아키텍처에서 이벤트 소싱과 CQRS 패턴을 적용하는 것은 서비스 간의 결합도를 낮추고 확장성을 높일 수 있는 중요한 기술적 선택입니다. 이러한 패턴을 적절히 활용하여 안정적이고 확장 가능한 서비스를 구축할 수 있습니다.
-
-참고: [Martin Fowler의 CQRS 패턴 소개](https://martinfowler.com/bliki/CQRS.html)
-
-이상으로 마이크로서비스 아키텍처에서의 이벤트 소싱과 CQRS 패턴 적용에 대해 알아보았습니다. 어떠한 피드백이라도 환영합니다!
+- [Martin Fowler의 CQRS 패턴 소개](https://martinfowler.com/bliki/CQRS.html)

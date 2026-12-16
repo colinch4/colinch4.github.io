@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[css] aspect ratio image"
-description: " "
+title: "CSS aspect ratio image"
+description: "이미지를 특정 비율로 만드는 방법. padding과 margin property는 % 값이 containing block의 width에 의해서 계산된다."
 date: 2021-05-14
 tags: [css]
 comments: true
@@ -11,7 +11,7 @@ share: true
 ## aspect ratio image
 이미지를 특정 비율로 만드는 방법.
 
-padding과 margin property는 `%` 값이  containing block의 `width`에 의해서 계산된다.
+padding과 margin property는 `%` 값이 containing block의 `width`에 의해서 계산된다.
 
 즉,
 block 속성의 element에 padding-bottom을 60%라고 명시를 하는 경우, width의 40% 크기의 height를 가지게 됨.
@@ -23,7 +23,6 @@ height: 0; 으로 추가적으로 설정하면 컨텐츠의 영역은 없고 해
  
 </div>
 ```
-
 
 ```css
 .container {
@@ -42,9 +41,7 @@ height: 0; 으로 추가적으로 설정하면 컨텐츠의 영역은 없고 해
 }
 ```
 
-
 카드를 만들때, 썸네일 영역을 만들고 싶을때 이러한 방식을 사용할 수 있다.
-
 
 ```css
 .card {
@@ -57,6 +54,5 @@ height: 0; 으로 추가적으로 설정하면 컨텐츠의 영역은 없고 해
 }
 
 ```
-
 
 #CSS

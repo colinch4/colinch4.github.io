@@ -1,20 +1,20 @@
 ---
 layout: post
-title: "[안드로이드] Ripple Effect"
-description: " "
+title: "Android Ripple Effect"
+description: "안드로이드에서 버튼을 클릭 및 터치 시에 파동처럼 퍼져나가는 이펙트를 Ripple Effect라고 한다. 이러한 리플 이펙트도 커스텀이 가능한데 총 2가지 방법이 있다. . 아래의 내용을 이벤트를 주고자하는 view xml에 넣는다. ."
 date: 2020-12-03
 tags: [android]
 comments: true
 share: true
 ---
 
-
-
 안드로이드에서 버튼을 클릭 및 터치 시에 파동처럼 퍼져나가는 이펙트를 Ripple Effect라고 한다.
 
 이러한 리플 이펙트도 커스텀이 가능한데 총 2가지 방법이 있다.
  
 1 . 아래의 내용을 이벤트를 주고자하는 view xml에 넣는다.
+
+## 예제 코드
 
 ```java
 android:clickable="true"
@@ -24,7 +24,6 @@ android:background="?attr/selectableItemBackground"
 2 . 다음과 같이 drawble forder 내에 ripple_effect.xml 파일을 만들어(이름은 마음대로 작명) effect 효과를 커스텀 하여 넣는 것이다.
 
 ripple_effect.xml 예제 소스는 다음과 같다
-
 
 ```XML
 <?xml version="1.0" encoding="utf-8"?>
@@ -45,7 +44,6 @@ ripple_effect.xml 예제 소스는 다음과 같다
 ```java
 android:background="@drawable/ripple_effect"
 ```
-
 
 백그라운드 값을 커스텀한 값으로 변경해주면 완성!
 

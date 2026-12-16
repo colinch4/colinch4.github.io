@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Overloading & Overriding"
-description: " "
+title: "Java Overloading & Overriding"
+description: "외부에서 제공되는 다양한 데이터로 객체를 생성하고 활용하기 위해 매소드 혹은 생성자를 중복정의 하는 것 - 외부에서 받아오는 데이터에 따라 생성자를 호출할 수 있도록 하는 것 - 생성자를 여러 개 선언하여 사용 - 다른 생성자를 호출하기 위해 this() 를 사용."
 date: 2021-06-07
 tags: [java]
 comments: true
@@ -19,9 +19,9 @@ share: true
 <br>
 
 - **생성자 오버로딩**
-  > - 외부에서 받아오는 데이터에 따라 생성자를 호출할 수 있도록 하는 것
-  > - 생성자를 여러 개 선언하여 사용
-  > - 다른 생성자를 호출하기 위해 **this()** 를 사용
+ > - 외부에서 받아오는 데이터에 따라 생성자를 호출할 수 있도록 하는 것
+ > - 생성자를 여러 개 선언하여 사용
+ > - 다른 생성자를 호출하기 위해 **this()** 를 사용
 
 ```java
 public class Car{
@@ -38,7 +38,6 @@ public class Car{
     String model;
     String Color;
     int maxSpeed;
-
 
     Car(){ ... }
     Car(String model){
@@ -62,8 +61,8 @@ public class Car{
 <br >
 
 - **매소드 오버로딩**
-  > - 클래스 내에 같은 매소드를 여러개 정의하여 파라미터에 따라 다른 결과값을 리턴하도록 하는 것
-  > - 같은 기능, 같은 매소드이름 사용 가능 (일관성 유지)
+ > - 클래스 내에 같은 매소드를 여러개 정의하여 파라미터에 따라 다른 결과값을 리턴하도록 하는 것
+ > - 같은 기능, 같은 매소드이름 사용 가능 (일관성 유지)
 
 ```java
 
@@ -98,10 +97,10 @@ public class Overload{
 
 1. 부모 매소드와 동일한 시그니처 (리턴타입, 메소드이름, 매개변수목록)을 가져야함.
 2. 접근 제한을 더 강하게 재정의 ❌
-   예) 부모매소드가 public인데 자식매소드는 dafualt나 private으로 할 수는 없음
-   <=> 반대는 가능 (부모 : default , 자식: public ⭕️)
+ 예) 부모매소드가 public인데 자식매소드는 dafualt나 private으로 할 수는 없음
+ <=> 반대는 가능 (부모 : default , 자식: public ⭕️)
 
-   <br />
+ <br />
 
 - 부모클래스 매소드
 

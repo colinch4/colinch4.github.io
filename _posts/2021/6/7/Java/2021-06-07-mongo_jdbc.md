@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] MongoDB로 JDBC 사용하기"
-description: " "
+title: "Java MongoDB로 JDBC 사용하기"
+description: "- MongoDB java Driver 다운받고 의존성 설정해주기 - MongoDB Java Driver API doc <--Click - 데이터베이스 연결을 위해서는 사용할 데이터베이스 이름을 명시해줘야 함 - getDatabase(db명) : 명시된 db가."
 date: 2021-06-07
 tags: [java]
 comments: true
@@ -150,12 +150,10 @@ Document document1 = new Document("title", "MongoDB")
 .append("url", "http://www.tutorialspoint.com/mongodb/")
 .append("by", "tutorials point");
 
-
 Document document2 = new Document("title", "RethinkDB")
 .append("description", "database")
 .append("likes", 200)
 .append("url", "http://www.tutorialspoint.com/rethinkdb/") .append("by", "tutorials point");
-
 
 //리스트 생성 후 하나씩 넣어주기
 List<Document> list = new ArrayList<Document>();
@@ -165,7 +163,6 @@ list.add(document2);
 
 //리스트 전체를 Collection에 넣어주기
 collection.insertMany(list);
-
 
 ```
 
@@ -193,7 +190,6 @@ for (Document document : resultList) {
 
 Document query = new Document("userid", "mongo");
 collection.find(query).into(resultList);
-
 
 ```
 
@@ -229,7 +225,6 @@ collection.deleteOne(query2);
 <br>
 
 ### 8. Collection 드롭하기 : drop()
-
 
 ```java
 

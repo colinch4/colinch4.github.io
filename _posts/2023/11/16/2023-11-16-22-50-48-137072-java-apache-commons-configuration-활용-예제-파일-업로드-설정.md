@@ -1,18 +1,18 @@
 ---
 layout: post
-title: "[java] Java Apache Commons Configuration 활용 예제: 파일 업로드 설정"
-description: " "
+title: "Java Apache Commons Configuration 활용 예제: 파일 업로드 설정"
+description: "이번 예제에서는 Java 언어로 Apache Commons Configuration 라이브러리를 사용하여 파일 업로드 설정을 구현하는 방법을 확인합니다."
 date: 2023-11-16
 tags: [java]
 comments: true
 share: true
 ---
 
-이번 예제에서는 Java 언어로 Apache Commons Configuration 라이브러리를 사용하여 파일 업로드 설정을 구현하는 방법을 살펴보겠습니다.
+이번 예제에서는 Java 언어로 Apache Commons Configuration 라이브러리를 사용하여 파일 업로드 설정을 구현하는 방법을 확인합니다.
 
 ## Apache Commons Configuration 이란?
 
-Apache Commons Configuration은 Apache 기반의 설정 라이브러리로, 프로퍼티 파일, XML 파일, INI 파일 등 다양한 형식의 설정 파일을 읽고 쓰는 기능을 제공합니다. 이를 통해 설정 값을 손쉽게 관리할 수 있습니다.
+Apache Commons Configuration은 Apache 기반의 설정 라이브러리로, 프로퍼티 파일, XML 파일, INI 파일 등 다양한 형식의 설정 파일을 읽고 쓰는 기능을 제공합니다. 이를 통해 설정 값을 간단히 관리할 수 있습니다.
 
 ## 파일 업로드 설정 구현 예제
 
@@ -62,7 +62,7 @@ public class FileUploadConfigExample {
 
 ## 설정 파일 예제(fileupload.properties)
 
-```
+```java
 fileupload.maxfilesize = 10485760
 fileupload.allowedextensions = jpg,png,gif
 ```
@@ -71,16 +71,12 @@ fileupload.allowedextensions = jpg,png,gif
 
 이제 위의 예제 코드를 실행하면 설정 파일에서 값을 읽어와서 콘솔에 출력하게 됩니다. 예제의 출력 결과는 다음과 같을 것입니다:
 
-```
+```java
 Max File Size: 10485760
 Allowed Extensions: [jpg, png, gif]
 ```
 
-위의 예제를 기반으로 파일 업로드 설정을 손쉽게 관리할 수 있습니다.
-
-## 결론
-
-이번 포스트에서는 Java 언어에서 Apache Commons Configuration을 활용하여 파일 업로드 설정을 구현하는 방법을 알아보았습니다. Apache Commons Configuration을 사용하면 다양한 형식의 설정 파일을 쉽게 읽고 쓸 수 있으므로, 설정 관리를 효율적으로 할 수 있습니다. Apache Commons Configuration은 다양한 설정 관리 시나리오에 유용하게 사용될 수 있습니다.
+위의 예제를 기반으로 파일 업로드 설정을 간단히 관리할 수 있습니다.
 
 ## 참고 자료
 

@@ -1,17 +1,14 @@
 ---
 layout: post
-title: "[자료구조] Array vs LinkedList"
-description: " "
+title: "자료구조 Array vs LinkedList"
+description: "잘 알고 있다고 생각했는데 막상 말로 설명하려니 두서없이 말했던 게 생각나서 기록합니다. Array와 LinkedList 모두 연속해 있는 선형자료구조로 데이터를 나열한다는 공통점을 가지고 있지만, 그 특징에 있어서는 차이가 있기 때문에 데이터를 저장한 후 어떻게."
 date: 2021-01-14
 tags: [cs]
 comments: true
 share: true
 ---
 
-
 잘 알고 있다고 생각했는데 막상 말로 설명하려니 두서없이 말했던 게 생각나서 기록합니다.<br>Array와 LinkedList 모두 연속해 있는 선형자료구조로 데이터를 나열한다는 공통점을 가지고 있지만, 그 특징에 있어서는 차이가 있기 때문에 데이터를 저장한 후 어떻게 사용할 것인지에 따라 다릅니다.
-
-
 
 ## Array
 
@@ -25,9 +22,7 @@ share: true
 
 - 또한, 크기가 고정되어 있어 예상한 크기를 초과할 시에는 배열의 크기를 재정의 해야하는(Resizing) 번거로움이 존재한다.
 
-  ​
-
-
+ ​
 
 ## LinkedList
 
@@ -37,10 +32,6 @@ share: true
 - 하지만 데이터를 원하는 위치에 추가하거나 데이터를 삭제하는 것에는 강점을 가지고 있다. 원소가 가리키고 있는 포인터의 위치만 조정해주면 되기 때문이다. `Big-O(1)` 의 시간복잡도를 가진다.
 - Array와는 다르게 배열의 크기가 제한적이지 않아 Resizing의 번거로움이 없다.
 
-
-
-
-
 ## 추가) Dynamic Array
 
 현업에서는 데이터의 lookup, 삽입, 삭제 모두 빈번히 일어나기 때문에 자료구조의 Array와 Linked List를 둘 다 쓰지 않는다고 한다. (라고 모 기업 입사설명회에서 CTO님이 하시는 말씀을 들은 바가 있다. 자바의 ArrayList를 주로 쓰신다고...)
@@ -49,11 +40,8 @@ share: true
 
 (엄밀히 말하면 이러한 동적 배열 역시도 자료구조의 Array를 기반으로 하는 것은 맞지만, 언어 내부적으로 이 Array의 크기를 일정 크기로 자연스럽게 늘려주는 것이다.)
 
-
-
 ### 참고 URL
 
 [Array vs LinkedList](https://github.com/JaeYeopHan/Interview_Question_for_Beginner/tree/master/DataStructure#array-vs-linkedlist)
 
 [파이썬 컬렉션:리스트](http://pythonstudy.xyz/python/article/12-%EC%BB%AC%EB%A0%89%EC%85%98--List)
-

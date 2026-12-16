@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 커스텀 컬렉션"
-description: " "
+title: "Java Apache Commons Collections의 커스텀 컬렉션"
+description: "Apache Commons Collections 라이브러리는 자바에서 유용한 컬렉션 유틸리티를 제공하는 데 사용됩니다. 이 라이브러리를 사용하여 커스텀 컬렉션을 만들 수 있습니다."
 date: 2023-12-26
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Collections 라이브러리는 자바에서 유용한 컬렉션 유틸리티를 제공하는 데 사용됩니다. 이 라이브러리를 사용하여 커스텀 컬렉션을 만들 수 있습니다. 이 글에서는 Apache Commons Collections를 사용하여 커스텀 컬렉션을 만드는 방법을 안내하겠습니다.
+Apache Commons Collections 라이브러리는 자바에서 유용한 컬렉션 유틸리티를 제공하는 데 사용됩니다. 이 라이브러리를 사용하여 커스텀 컬렉션을 만들 수 있습니다. 
 
 ## Apache Commons Collections
 
@@ -46,8 +46,6 @@ public class CustomCollection<E> extends AbstractCollectionDecorator<E> {
 
 ## 결론
 
-Apache Commons Collections를 사용하여 커스텀 컬렉션을 만들 수 있습니다. 이를 통해 기존의 컬렉션 유틸리티에 추가적인 기능을 구현할 수 있고, 손쉽게 컬렉션을 다룰 수 있게 됩니다.
+Apache Commons Collections를 사용하여 커스텀 컬렉션을 만들 수 있습니다. 이를 통해 기존의 컬렉션 유틸리티에 추가적인 기능을 구현할 수 있고, 간단히 컬렉션을 다룰 수 있게 됩니다.
 
 Apache Commons Collections 홈페이지에서 더 많은 정보를 확인할 수 있습니다: [Apache Commons Collections](https://commons.apache.org/proper/commons-collections/)
-
-위 내용이 도움이 되셨기를 바랍니다. 감사합니다.

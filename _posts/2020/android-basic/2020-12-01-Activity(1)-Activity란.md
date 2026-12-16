@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[안드로이드 기초] Activity란"
-description: " "
+title: "안드로이드 기초 Activity란"
+description: "안드로이드에서 가장 많이 쓰이는 Component로 주로 하는 일은 하나의 화면을 표현하는 것이다. 즉, 앱의 UI를 표현하는 역할을 한다. 액티비티에는 Window가 있고, 그 Window에 텍스트나 이미지를 표시해 사용자 조작에 반응할 수 있도록 만들어졌다."
 date: 2020-12-01
 tags: [android]
 comments: true
 share: true
 ---
-
 
 ## Activity란?
 
@@ -15,7 +14,7 @@ share: true
 
 안드로이드 앱을 개발할 때 주로 사용하는 Activity Class에는 **Activity, FragmentActivity, AppCompatActivity**가 있다.
 
-![](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/android-basic/images/Screen_Shot_2019-07-10_at_5-355fe374-873d-4ae0-a4db-1c154fcca8c7.36.01_PM.png?raw=true)
+![Screen Shot 2019 07 10 at 5 355fe374 873d 4ae0 a4db 1c154fcca8c7.36.01 PM](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/android-basic/images/Screen_Shot_2019-07-10_at_5-355fe374-873d-4ae0-a4db-1c154fcca8c7.36.01_PM.png?raw=true)
 
 **Activity Class** - 안드로이드 버전의 기본 라이브러리 액티비티 클래스이며, 모든 다른 액티비티 클래스는 해당 클래스의 서브 클래스가 된다.
 
@@ -52,7 +51,6 @@ class MainActivity : AppCompatActivity() {
     }
 }
 ```
-    
 
 ## Activity 시작
 

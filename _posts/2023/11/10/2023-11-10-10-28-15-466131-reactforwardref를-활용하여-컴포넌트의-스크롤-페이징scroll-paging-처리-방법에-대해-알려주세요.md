@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "React.forwardRef()를 활용하여 컴포넌트의 스크롤 페이징(Scroll Paging) 처리 방법에 대해 알려주세요."
-description: " "
+description: "React는 컴포넌트 기반의 JavaScript 라이브러리로, 사용자 인터페이스를 구축하기 위한 많은 기능을 제공합니다. 이 중 하나는 스크롤 페이징(Scroll Paging)입니다."
 date: 2023-11-10
 tags: [reactjs]
 comments: true
@@ -13,6 +13,8 @@ React는 컴포넌트 기반의 JavaScript 라이브러리로, 사용자 인터�
 React에서 스크롤 페이징을 구현하기 위해서는 `React.forwardRef()`를 활용할 수 있습니다. `React.forwardRef()` 메소드는 렌더링할 컴포넌트를 반환하는 함수 컴포넌트를 생성할 때 사용됩니다. 이를 통해 부모 컴포넌트에서 자식 컴포넌트에 접근할 수 있게 됩니다.
 
 아래는 `React.forwardRef()`를 사용하여 스크롤 페이징을 처리하는 예시 코드입니다.
+
+## 예제 코드
 
 ```javascript
 {% raw %}

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)와 유체 역학 시뮬레이션"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)와 유체 역학 시뮬레이션"
+description: "Open Dynamics Engine (ODE)는 훌륭한 엔진 시스템 동역학을 시뮬레이션하고 시각화하는 오픈 소스 라이브러리입니다. ODE는 다양한 동역학 시스템을 시뮬레이션하기 위한 풍부한 기능을 제공합니다. 그 중 하나가 유체 역학 시뮬레이션입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true

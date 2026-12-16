@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 맵과 셋"
-description: " "
+title: "Java Apache Commons Collections의 맵과 셋"
+description: "Apache Commons Collections은 자바 언어로 개발된 유용한 라이브러리입니다. 이 라이브러리에는 맵과 셋을 다루는 유용한 기능들이 포함되어 있습니다."
 date: 2023-12-26
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Collections은 자바 언어로 개발된 유용한 라이브러리입니다. 이 라이브러리에는 맵과 셋을 다루는 유용한 기능들이 포함되어 있습니다. 이번 글에서는 Apache Commons Collections 라이브러리를 사용하여 맵과 셋을 다루는 방법에 대해 알아보겠습니다.
+Apache Commons Collections은 자바 언어로 개발된 유용한 라이브러리입니다. 이 라이브러리에는 맵과 셋을 다루는 유용한 기능들이 포함되어 있습니다. 
 
 ## 맵 처리
 
@@ -37,11 +37,7 @@ Set<String> intersectionSet = SetUtils.intersection(set1, set2);
 
 Apache Commons Collections를 사용하여 맵과 셋을 다루면 더 편리하고 효율적으로 다양한 작업을 수행할 수 있습니다.
 
-## 결론
+## 참고 자료
 
-Apache Commons Collections를 사용하여 맵과 셋을 다루는 방법에 대해 살펴봤습니다. 이 라이브러리는 다양한 유틸리티 메서드를 제공하여 맵과 셋을 처리하는 작업을 보다 간편하고 효율적으로 수행할 수 있도록 도와줍니다.
-
----
-참고 문헌:
 - [Apache Commons Collections](https://commons.apache.org/proper/commons-collections/)
 - [Apache Commons Collections Javadoc](https://commons.apache.org/proper/commons-collections/javadocs/api-release/index.html)

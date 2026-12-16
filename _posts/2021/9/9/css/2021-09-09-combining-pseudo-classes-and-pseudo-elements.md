@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[css] 가상 클래스와 가상 요소 클래스 조합하여 사용하기"
-description: " "
+title: "CSS 가상 클래스와 가상 요소 클래스 조합하여 사용하기"
+description: "기존에 잘 보이던 팝업 메뉴의 흰색 화살표가 회색 화살표로 변경됨 (::before, ::after 가상 요소 CSS 로 스타일링 된 화살표) 팝업 메뉴 리스트에 의문의 검은 사각형이 생기는 문제 ::before 에 들어간 클래스 때문에 검은 사각형이 발생하는 것."
 date: 2021-09-09
 tags: [css]
 comments: true
@@ -28,7 +28,7 @@ share: true
 
  반면 가상 요소 클래스는 HTML이 포함하지 않는 요소를 만들거나, 존재하는 요소의 일부분만 선택하는 키워드이다. 주로 `::before`, `::after` 를 많이 사용한다.
 
-  W3C 문서 스펙에 따르면, 가상 클래스는 선택자의 모든 위치에서 사용할 수 있지만, 가상 요소 클래스는 선택자의 마지막에 위치해야 한다고 정의 된 내용을 확인했다.
+ W3C 문서 스펙에 따르면, 가상 클래스는 선택자의 모든 위치에서 사용할 수 있지만, 가상 요소 클래스는 선택자의 마지막에 위치해야 한다고 정의 된 내용을 확인했다.
 
 > Pseudo-classes are allowed anywhere in selectors while pseudo-elements may only be appended after the last simple selector of the selector.
 

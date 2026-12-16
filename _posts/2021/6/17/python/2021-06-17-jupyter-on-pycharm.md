@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[파이썬] PyCharm를 이용해서 Jupyter 노트북 만들기"
-description: " "
+title: "Python PyCharm를 이용해서 Jupyter 노트북 만들기"
+description: "현재로서는 PyCharm를 이용하는 것보다는 VS Code를 이용하는 것이 나아보인다. PyCharm에서 IPython 노트북을 지원하고 있다. 하지만 몇가지 설정 상의 문제가 보인다."
 date: 2021-06-17
 tags: [python]
 comments: true
 share: true
 ---
-
 
 ## PyCharm를 이용해서 Jupyter 노트북 만들기
 
@@ -25,8 +24,8 @@ share: true
 ## Trouble Shooting
 
 - 터미널에서 잘 작동하는 jupyter 서버가 Pycharm 안에서는 커널 아이디를 찾지 못하는 문제
-  - IPython 버젼 문제라는 글도 있는데, 내 경우에는 해당하지 않았음
-  - 가상환경에 진입한 후, 터미널에서 다음과 같이 실행 후 해결 (ipykernel도 pip를 통해서 설치)
+ - IPython 버젼 문제라는 글도 있는데, 내 경우에는 해당하지 않았음
+ - 가상환경에 진입한 후, 터미널에서 다음과 같이 실행 후 해결 (ipykernel도 pip를 통해서 설치)
 
 ```bash
 python -m ipykernel install --user

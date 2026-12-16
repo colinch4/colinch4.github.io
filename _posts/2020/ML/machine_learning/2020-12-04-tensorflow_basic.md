@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[머신러닝] Tensorflow"
-description: " "
+title: "머신러닝 Tensorflow"
+description: "제일 먼저 Tensorflow를 이용한 Linear Regression 구현에 목표를 둔다. Tensorflow는 graph를 그려주는 library로 이해 할 수 있다. 이 graph는 다음과 같이 구성되어 있다."
 date: 2020-12-04
 tags: [머신러닝]
 comments: true
@@ -10,19 +10,15 @@ share: true
 
 ## Tensorflow 기초
 
-> 제일 먼저 Tensorflow를 이용한 **Linear Regression** 구현에 목표를 둔다.  
+> 제일 먼저 Tensorflow를 이용한 **Linear Regression** 구현에 목표를 둔다. 
 >
 > Tensorflow는 graph를 그려주는 library로 이해 할 수 있다. 이 graph는 다음과 같이 구성되어 있다.
 
 * Tensor : 다차원 배열(데이터)
-* node : 수식연산(+, -,  x, /) , 데이터의 입출력
+* node : 수식연산(+, -, x, /) , 데이터의 입출력
 * Edge : node 와 node를 연결하는 선이다. 이 edge를 따라서 Tensor가 이동한다.
 
 ![image-20201001222542600](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201001222542600.png?raw=true)
-
-
-
-
 
 ## Tensorflow의 설치
 
@@ -32,11 +28,7 @@ share: true
 (data_env) C:\Users\User>pip install tensorflow==1.15
 ```
 
-tensorflow를 설치할 때  `tensorflow==1.15`와 같이 버전을 함께 입력해준다.
-
-
-
-
+tensorflow를 설치할 때 `tensorflow==1.15`와 같이 버전을 함께 입력해준다.
 
 ## Tensorflow의 실행
 
@@ -71,10 +63,6 @@ print(sess.run(node3))
 ## 30.0
 ```
 
-
-
-
-
 ## placeholder 사용
 
 > scalar 형태의 값 1개를 실수로 받아들일 수 있는 공간이다. 위와 같이 10+20 덧셈 연산 예제를 통해 살펴본다.
@@ -92,13 +80,9 @@ print(sess.run(node3, feed_dict={node1:10, node2:20}))
 ## 30.0
 ```
 
-
-
 ## Tensorflow 함수
 
 > Tensorflow의 함수들에 대해서 알아본다.
-
-
 
 #### 1. reduce_mean
 
@@ -119,8 +103,6 @@ print(sess.run(tf.reduce_mean(node, 0))) # [3.  3.5]
 print(sess.run(tf.reduce_mean(node, 1))) # [2.5 4. ]
 ```
 
-
-
 #### 2. square
 
 > 성분들을 각각 제곱 해준다.
@@ -135,8 +117,6 @@ sess = tf.Session()
 print(sess.run(node2))
 ## [ 1  4  9 16]
 ```
-
-
 
 #### 3. matmul
 
@@ -155,4 +135,3 @@ print(sess.run(C))
 ## [[ 3  3  3]
 ##  [ 9 12 15]]
 ```
-

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[git] Git Submodule"
-description: " "
+title: "Git Submodule"
+description: "Git 저장소에 다른 저장소를 추가하는 도구다. 예를들어, 라이브러리를 가져다 쓸 때 소스코드를 프로젝트로 직접 복사해 사용할 수 있지만 이 경우 라이브러리를 프로젝트에 맞게 수정해서 사용하고 배포하기 어렵다. 이러한 문제를 해결할 수 있는 도구이다."
 date: 2021-09-09
 tags: [git]
 comments: true

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[git] Git에서 Untracked 상태인 파일 삭제하기"
-description: " "
+title: "Git에서 Untracked 상태인 파일 삭제하기"
+description: "프로젝트를 진행하다보면 워킹 디렉토리에 Git에서 관리하지 않을 파일들이 생성된다. 저장소에 넣고 버전 관리 할 필요가 없는 build된 CSS파일이나(내가 진행하는 프로젝트는 배포시에 최종 빌드된 CSS만 버전을 관리하기 때문에), 테스트용 이미지등이 생긴다."
 date: 2021-09-09
 tags: [git]
 comments: true

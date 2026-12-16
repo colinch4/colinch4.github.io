@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[numpy] 집계함수"
-description: " "
+title: "numpy 집계함수"
+description: "Numpy에서 제공해주는 집계함수와 이를 사용할때 필요한 axis에 대하여 서술한다. axis는 수학에서 말하는 축을 의미한다. axis의 개수는 dimension 의 수와 일치한다."
 date: 2020-12-04
 tags: [numpy]
 comments: true
@@ -11,8 +11,6 @@ share: true
 ## 집계함수
 
 > Numpy에서 제공해주는 집계함수와 이를 사용할때 필요한 axis에 대하여 서술한다.
-
-
 
 ## axis란?
 
@@ -27,19 +25,15 @@ share: true
 
 * 2-dimension : axis = 0, 1 : row방향, col 방향
 
-* 3-dimension : axis = 0, 1, 2  : depth방향, row방향, col방향
+* 3-dimension : axis = 0, 1, 2 : depth방향, row방향, col방향
 
 * 설명을 위해 밑의 예제를 사용하도록 한다.
 
-  ```python
+```python
   import numpy as np
   
   arr = np.arange(1,10).reshape(3,3).copy()
-  ```
-
-
-
-
+```
 
 ## 1. numpy.sum
 
@@ -55,8 +49,6 @@ print(np.sum(arr))         # 45
 print(np.sum(arr, axis=0)) # [12 15 18]
 print(np.sum(arr, axis=1)) # [ 6 15 24]
 ```
-
-
 
 ## 2. numpy.cumsum
 
@@ -78,8 +70,6 @@ print(np.cumsum(arr, axis=1))
 ##  [ 7 15 24]]
 ```
 
-
-
 ## 3. numpy.mean, numpy.std
 
 > `ndarray`의 평균과 표준편차를 계산한다.
@@ -92,8 +82,6 @@ print(arr)
 print(np.mean(arr))    # 5.0
 print(np.std(arr))     # 2.581988897471611
 ```
-
-
 
 ## 4. numpy.max, numpy.min
 
@@ -109,8 +97,6 @@ print(np.max(arr, axis=0))  # [7 8 9]
 print(np.max(arr, axis=1))  # [3 6 9]
 ```
 
-
-
 ## 5. numpy.argmax, numpy.argmin
 
 > `ndarray`의 최댓값과 최솟값의 index를 찾아준다. `numpy.argmax`에 대한 예제에 대해서만 언급한다.
@@ -125,13 +111,9 @@ print(np.argmax(arr, axis=0)) # [2 2 2]
 print(np.argmax(arr, axis=1)) # [2 2 2]
 ```
 
-
-
 ## 6. numpy.exp, numpy.log, numpy.log10
 
-> `ndarray` 에 대하여`exp(arr)`, `ln(arr)`(자연로그),  `log(arr)`(상용로그) 값을 계산한다.
-
-
+> `ndarray` 에 대하여`exp(arr)`, `ln(arr)`(자연로그), `log(arr)`(상용로그) 값을 계산한다.
 
 ## 7 . numpy.unique
 
@@ -145,4 +127,3 @@ print(arr)
 ##  [8 0 5 3]]
 print(np.unique(arr))  # [0 3 5 8 9]
 ```
-

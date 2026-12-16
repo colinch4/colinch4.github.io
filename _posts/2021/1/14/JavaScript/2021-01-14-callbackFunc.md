@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[javascript] Callback Function 정리"
-description: " "
+title: "JavaScript Callback Function 정리"
+description: "Node.js를 쓰며 가장 많이 접하는 개념이 바로 callback 함수 이다. 자바스크립트의 함수는 다른 Array, Number, String 등과 같이 일급객체(Object 타입)이다."
 date: 2021-01-14
 tags: [javascript]
 comments: true
@@ -16,8 +16,6 @@ Node.js를 쓰며 가장 많이 접하는 개념이 바로 `callback 함수` 이
 
 콜백 함수 역시 위의 일급객체의 특성에 의해 가능한 것인데, **콜백 함수는 특정 함수에 매개 변수로서 전달된 함수를 지칭한다.** 그리고 그 호출된 콜백 함수는 이 함수를 전달 받은 함수 안에서 호출되게 된다.
 
-
-
 예시로 jQuery의 onClick() 함수를 살펴보자.
 
 ```javascript
@@ -30,9 +28,6 @@ $("#btn_1").click(function() {
 
 클릭 이벤트가 발생할 시, click함수의 매개변수에 있는 익명함수가 실행되어 'Btn 1 Clicked' 라는 메세지가 담긴 alert가 출력될 것이다. 여기서 이 alert를 발생시키는 익명함수가 콜백함수가 된다.
 
-
-
 ### 참조 URL
 
 [Node.JS 강좌 06편: Callback Function 개념](https://velopert.com/255)<br>[콜백(callback) 함수](https://opentutorials.org/course/2136/11861)
-

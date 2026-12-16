@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "[java] Apache Commons Codec를 이용한 RSA 암호화 예제"
-description: " "
+title: "Java Apache Commons Codec를 이용한 RSA 암호화 예제"
+description: "RSA 암호화는 공개키 암호화 방식 중 하나로, 안전한 데이터 통신 및 데이터 보호를 위해 널리 사용됩니다. 이번 예제에서는 Apache Commons Codec 라이브러리를 사용하여 RSA 암호화를 구현하는 방법을 정리합니다."
 date: 2023-11-16
 tags: [java]
 comments: true
 share: true
 ---
 
-RSA 암호화는 공개키 암호화 방식 중 하나로, 안전한 데이터 통신 및 데이터 보호를 위해 널리 사용됩니다. 이번 예제에서는 Apache Commons Codec 라이브러리를 사용하여 RSA 암호화를 구현하는 방법을 알아보겠습니다.
+RSA 암호화는 공개키 암호화 방식 중 하나로, 안전한 데이터 통신 및 데이터 보호를 위해 널리 사용됩니다. 이번 예제에서는 Apache Commons Codec 라이브러리를 사용하여 RSA 암호화를 구현하는 방법을 정리합니다.
 
-### 1. Maven Dependency 추가
+## 1. Maven Dependency 추가
 
 먼저, 프로젝트의 Maven POM 파일에 아래와 같이 Apache Commons Codec 의존성을 추가합니다.
 
@@ -24,7 +24,7 @@ RSA 암호화는 공개키 암호화 방식 중 하나로, 안전한 데이터 �
 </dependencies>
 ```
 
-### 2. RSA 키 생성
+## 2. RSA 키 생성
 
 RSA 암호화를 위해 공개키와 개인키를 생성해야 합니다. 아래 코드는 2048비트의 RSA 공개키와 개인키를 생성하는 방법을 보여줍니다.
 
@@ -51,7 +51,7 @@ public class RSAExample {
 }
 ```
 
-### 3. 데이터 암호화 및 복호화
+## 3. 데이터 암호화 및 복호화
 
 RSA 키를 생성한 후에는 이를 사용하여 데이터를 암호화하고 복호화할 수 있습니다. 아래 코드는 문자열을 RSA로 암호화한 후 다시 복호화하는 예제입니다.
 

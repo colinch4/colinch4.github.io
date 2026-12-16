@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[코틀린] Static Methods"
-description: " "
+title: "Kotlin Static Methods"
+description: "Java 와 Kotlin 혼합사용시 Utils 형태의 Static Methods 를 바꿀때. 사용하는 방법에 대한 정리입니다. 실제 .class 코드가 복잡하지 않도록 Utils 클래스 TUtils 과 해당 클래스를 사용하는 TUse 가 있습니다."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
@@ -152,7 +152,7 @@ class TUse {
 
 이로써, 자바 파일의 변화없이 Kotlin 스럽게 Convert 했습니다.
 
-``` @file:JvmName(name: String)```  을 사용함으로써 원하는 형태로 이름이 생성되었습니다.
+` @file:JvmName(name: String)` 을 사용함으로써 원하는 형태로 이름이 생성되었습니다.
 
 최종 형태의 Kotlin 코드를 Kotlin Byte -> Decompile 했을때 아래처럼 됩니다.
 
@@ -187,4 +187,3 @@ public final class TUtils {
 Android 혹은 Java와 함께 Kotlin 사용시 Java와의 호환은 필수적인 부분이지만, Java를 위한 Kotlin 코드를 작성하는지 생각해볼 필요가 있을것 같습니다.
 
 이번 어프로치는 Kotlin 스럽게 작성하고 특정 Annotation 들만 제거하는 진행방식이 Kotlin-Java 혼합코드에서 Kotlin 100% 코드로 갔을때 에러를 줄일 수 있는 방법이 아닐까 생각해서 해본 방법입니다.
-

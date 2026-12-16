@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[flutter] Firebase_core를 사용하여 플러터 앱에서 Firebase Firestore 쓰기/읽기 구현하기"
-description: " "
+title: "Firebase_core를 사용하여 플러터 앱에서 Firebase Firestore 쓰기/읽기 구현하기"
+description: "이번에는 Flutter 앱에서 Firebase Firestore를 사용하여 데이터를 쓰고 읽는 방법에 대해 소개하겠습니다. Firebase Firestore는 실시간 데이터 동기화를 제공하는 NoSQL 데이터베이스입니다."
 date: 2023-11-30
 tags: [flutter]
 comments: true
@@ -87,7 +87,6 @@ void readData() {
 
 위의 코드에서 `doc('1')`에서 '1'은 문서의 이름을 나타냅니다. 필요에 따라 동적으로 문서 이름을 변경할 수 있습니다.
 
-## 마무리
-이제 Firebase Firestore를 사용하여 플러터 앱에서 데이터를 쓰고 읽을 수 있습니다. Firestore의 다양한 기능을 활용하여 앱에 맞게 데이터를 구성하고 활용해 보세요.
+## 참고 자료
 
-더 많은 자세한 내용은 [Firebase 공식 문서](https://firebase.flutter.dev/)를 참조하세요.
+- [Firebase 공식 문서](https://firebase.flutter.dev/)

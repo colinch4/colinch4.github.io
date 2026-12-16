@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "[c++] Generalized lambda capture"
-description: " "
+lang: en
+title: "C++ Generalized lambda capture"
+description: "In C++, lambda expressions provide a convenient way to define anonymous functions."
 date: 2023-12-11
 tags: [c++]
 comments: true

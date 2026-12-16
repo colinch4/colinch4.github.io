@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[Fluent Python] 6장 일급 함수 디자인 패턴"
-description: " "
+title: "Fluent Python 6장 일급 함수 디자인 패턴"
+description: "파이썬 3.4부터는 abc.ABC 클래스를 상속해서 간단히 추상 베이스 클래스(ABC)를 선언할 수 있다. 라는 데코레이션을 이용한다. 고전적인 방법에서 추상 클래스는 만들어서 공통된 인터페이스를 제공했지만, 파이썬에서는 인자로 함수를 넘겨줌으로써 간단히 구현할 수 있다."
 date: 2021-06-17
 tags: [book]
 comments: true

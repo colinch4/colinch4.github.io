@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "npm 을 활용한 컴퓨터 비전 모델 배포 (Computer vision model deployment with npm)"
-description: " "
+description: "컴퓨터 비전 모델은 이미지나 비디오 데이터를 사용하여 다양한 작업을 수행하는데 사용됩니다. 이러한 모델을 배포하여 다른 개발자들이 사용할 수 있게 만들고 싶다면, npm (Node Package Manager) 을 활용할 수 있습니다."
 date: 2023-11-10
 tags: [npm]
 comments: true
@@ -65,9 +65,3 @@ const computerVision = require('computer-vision-model');
 const result = computerVision.detectObjects(image);
 console.log(result);
 ```
-
-## 요약
-
-이상으로, npm을 활용하여 컴퓨터 비전 모델을 배포하는 방법을 알아보았습니다. npm을 사용하면 모델을 다른 개발자들과 쉽게 공유하고, 애플리케이션에 통합할 수 있습니다. 이를 통해 모델을 지속적으로 업데이트하고 개선하는 것 또한 가능합니다. 자신의 컴퓨터 비전 모델을 npm을 통해 배포해보세요!
-
-**#npm #컴퓨터비전**

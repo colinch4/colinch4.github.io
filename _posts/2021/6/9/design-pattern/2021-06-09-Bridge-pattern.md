@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[디자인패턴] Bridge 패턴"
-description: " "
+title: "디자인패턴 Bridge 패턴"
+description: "기능의 클래스 계층과 구현의 클래스 계층 사이에 다리를 놓는 패턴. 기능의 클래스 계층 : 새로운 기능을 추가하고 싶은 경우 클래스 계층안에서 자신의 목적과 가까운 클래스 를 찾아내 그 하위 클래스 를 만들어, 목적한 기능을 추가한 새로운 클래스를 만든다는 것."
 date: 2021-06-09
 tags: [디자인패턴]
 comments: true
@@ -37,6 +37,8 @@ Bridge 패턴
 -	예제
 
 ![Bridge 패턴-예제](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzbk5nWTV3OXNjaTg)
+
+## 예제 코드
 
 ```java
 public class Main {

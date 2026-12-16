@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[lib] FlexLayout란?"
-description: " "
+title: "lib FlexLayout란?"
+description: "AutoLayout을 사용하지 않고 레이아웃을 만들 수 있는 flex yoga 관련 프레임워크 ios의 UI 종류에는 Xib, StoryBoard, Autolayout, StackView, SwiftUI등이 있다."
 date: 2021-05-14
 tags: [swift]
 comments: true
@@ -12,7 +12,7 @@ share: true
 - AutoLayout을 사용하지 않고 레이아웃을 만들 수 있는 flex yoga 관련 프레임워크
 
 ## 사용해야하는 이유
-- ios의 UI 종류에는 Xib, StoryBoard, Autolayout, StackView, SwiftUI등이 있다.  이 중에 AutoLayout은 뷰 렌더링시 계산이 많을 수 밖에 없는 구조고 상대적으로 느리고 협업이 어려우며 유지 보수, 코드 리뷰에 어려움이 있다. 또한 SwiftUI도 아직까지 오류가 있어 레이아웃을 짤 때 어려움이 있다.
+- ios의 UI 종류에는 Xib, StoryBoard, Autolayout, StackView, SwiftUI등이 있다. 이 중에 AutoLayout은 뷰 렌더링시 계산이 많을 수 밖에 없는 구조고 상대적으로 느리고 협업이 어려우며 유지 보수, 코드 리뷰에 어려움이 있다. 또한 SwiftUI도 아직까지 오류가 있어 레이아웃을 짤 때 어려움이 있다.
 
 ## FlexLayout의 특징
 - Flexbox 레이아웃은 간단하고 강력하며 빠르다.
@@ -29,10 +29,10 @@ share: true
 
 ## 사용법
 ### Creation, modification and definition of flexbox items      
-**1. addItem(:UIView)**    
+**1. addItem(:UIView)** 
 - Applies to: flex containers
 - Returns: FlexLayout interface of the newly added flex item.
-**Method:**    
+**Method:** 
 - addItem(_: UIView) -> Flex
 **Example:**
 
@@ -40,10 +40,10 @@ share: true
   view.flex.addItem(imageView).width(100).aspectRatio(1)
 ```
 
-**2. addItem()**    
+**2. addItem()** 
 - Applies to: flex containers
 - Returns: FlexLayout interface of the newly created flex item.
-**Method:**    
+**Method:** 
 - addItem() -> Flex
 **Example:**
 
@@ -54,7 +54,7 @@ share: true
 **3. define()**
 - Applies to: flex containers
 - Parameter: Closure of type (flex: Flex) -> Void
-**Method:**    
+**Method:** 
 - define(_ closure: (_ flex: Flex) -> Void)
 **Example:**
 
@@ -84,8 +84,8 @@ The same results can also be obtained without using the define() method, but the
 
 **4. layout()**
 - Applies to: flex containers
--  Values: fitContainer / adjustWidth / adjustHeight
--  Default value: fitContainer
+- Values: fitContainer / adjustWidth / adjustHeight
+- Default value: fitContainer
 **Method:**
 - layout(mode: LayoutMode = . fitContainer)
 - The method will layout the flex container's children.
@@ -193,4 +193,3 @@ Using start or end properties, you can position views without having to think ab
 <img width="207" alt="스크린샷 2021-05-14 오전 10 21 11" src="https://user-images.githubusercontent.com/45002556/118206748-1c720900-b49e-11eb-9cfb-8b23c28de32e.png">
 
 https://github.com/layoutBox/FlexLayout
-

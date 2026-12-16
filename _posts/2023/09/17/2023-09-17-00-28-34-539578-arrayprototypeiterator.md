@@ -1,7 +1,8 @@
 ---
 layout: post
+lang: en
 title: "Array.prototype[@@iterator]()"
-description: " "
+description: "Consider the following example: In the above code snippet, we create an array fruits containing three elements."
 date: 2023-09-17
 tags: [javascript]
 comments: true
@@ -28,5 +29,3 @@ In the above code snippet, we create an array `fruits` containing three elements
 ## Conclusion
 
 The `Array.prototype[@@iterator]()` method is a powerful tool for iterating over the elements of an array. It provides a convenient way to loop through the array without having to rely on traditional `for` or `while` loops. By using this method, you can easily access and manipulate the values stored in an array, enhancing the functionality and versatility of your JavaScript code.
-
-#JavaScript #Array #Iterator

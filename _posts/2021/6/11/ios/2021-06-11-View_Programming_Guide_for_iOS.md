@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[ios] View Programming Guide for iOS 번역"
-description: " "
+title: "View Programming Guide for iOS 번역"
+description: "뷰는 UIView 클래스 ( 혹은 이것의 서브클래스 중 하나 ) 의 인스턴스이고 그리고 당신의 앱 창(window) 안에서 사각형 구역을 담당한다. 뷰들은 내용을 그리고, 다수의 터치 이벤트를 다루고, 어떠한 서브 뷰의 레이아웃을 관리하는 것에 책임이 있습니다."
 date: 2021-06-11
 tags: [ios]
 comments: true
@@ -21,7 +21,7 @@ share: true
 하위 뷰를 동적으로 수정하는 기능을 통해 인터페이스 rotations 및 animations와 같은 변화하는 조건에 맞게 당신의 뷰를 조정할 수 있습니다.
 
 뷰는 당신이 사용자 인터페이스를 구성하는 데 사용하는 빌딩 블록(building block)으로 생각할 수 있습니다. 
-하나의 뷰를 사용하여 모든 컨텐츠를 표시하는 대신 여러 뷰를 사용하여 뷰 계층 구조(view hierarchy)를 작성하는 경우가 많습니다.  계층 구조의 각각의 뷰는 당신의 user interface의 특정한 부분을 나타내고 그리고 이것은 일반적으로 콘텐츠의 특정한 타입을 위해 최적화 되어 있습니다. (계층 구조라... 애매하다 다시 한번 확인해보자)
+하나의 뷰를 사용하여 모든 컨텐츠를 표시하는 대신 여러 뷰를 사용하여 뷰 계층 구조(view hierarchy)를 작성하는 경우가 많습니다. 계층 구조의 각각의 뷰는 당신의 user interface의 특정한 부분을 나타내고 그리고 이것은 일반적으로 콘텐츠의 특정한 타입을 위해 최적화 되어 있습니다. (계층 구조라... 애매하다 다시 한번 확인해보자)
 예를 들어, UIKit는 이미지, 또는 텍스트, 혹은 콘텐츠의 기타 타입을 나타내기 위한 뷰들을 가지고 있습니다.
 
 ## 창은 당신의 뷰들이 보여지는 것을 조정한다. 
@@ -47,9 +47,7 @@ Interface Builder는 응용 프로그램의 window와 view를 그래픽적으로
 (nib 파일은 iOS 및 Mac 앱의 사용자 인터페이스를 저장하는 데 사용하는 특수 유형의 리소스 파일입니다. nib 파일은 Interface Builder 문서입니다 from apple document)
 <br> 당신이 nib file을 런타임 시간에 로드할 때, nib file 안의 객체들은 코드로 프로그래밍적으로 조작할 수 있는 실제적인 객체로 재구성되어 집니다. 
 
-
-interface builder는 당신이 당신의 앱의 user inferface을 만드는데 해야 하는 당신의 일들을 매우 단순화 합니다. 왜냐하면 interface Builder 편집기와 nib 파일을 위한 지원이 ios를 통틀어서 통합되어 있기 때문에, 당신의 앱 디자인 안에 nib file들을 통합하는데 적은 노력만이 요구되어 집니다.   
-
+interface builder는 당신이 당신의 앱의 user inferface을 만드는데 해야 하는 당신의 일들을 매우 단순화 합니다. 왜냐하면 interface Builder 편집기와 nib 파일을 위한 지원이 ios를 통틀어서 통합되어 있기 때문에, 당신의 앱 디자인 안에 nib file들을 통합하는데 적은 노력만이 요구되어 집니다. 
 
 ## View and Window Architecture
  
@@ -64,7 +62,7 @@ interface builder는 당신이 당신의 앱의 user inferface을 만드는데 �
 UIView 클래스는 뷰 간 이러한 관계를 관리하는 작업을 대부분 수행하지만 필요에 따라 기본 동작을 사용자 정의(customizing) 할 수도 있습니다.
 
 뷰는 Core Animation layers와 함께 작동하여 뷰 컨텐츠의 렌더링 및 애니메이션을 처리합니다.
-UIKit 안의 모든 뷰는 레이어 객체(일반적으로 CALayer 클래스의 인스턴스)에 의해 지원됩니다, 레이어 객체란 뷰의 백업 저장소를 관리하고 뷰와 관련된 애니메이션들을 처리하는(다루는) 녀석입니다.   
+UIKit 안의 모든 뷰는 레이어 객체(일반적으로 CALayer 클래스의 인스턴스)에 의해 지원됩니다, 레이어 객체란 뷰의 백업 저장소를 관리하고 뷰와 관련된 애니메이션들을 처리하는(다루는) 녀석입니다. 
 뷰와 관련되어 수행하는 대부분의 작업들은 UIView 인터페이스를 통해 수행되어야 합니다. 
 하지만, 뷰의 애니메이션 또는 랜더링과 관련되어 더 많은 control이 필요한 상황에서, 당신은 뷰의 레이어를 대신 작업들을 수행할 수 있습니다. 
 
@@ -217,4 +215,3 @@ Although you can change the frame, bounds, and center properties independent of 
 * When you set the size of the bounds property, the size value in the frame property changes to match the new size of the bounds rectangle.
 
 By default, a view’s frame is not clipped to its superview’s frame. Thus, any subviews that lie outside of their superview’s frame are rendered in their entirety. You can change this behavior, though, by setting the superview’s clipsToBounds property to YES. Regardless of whether or not subviews are clipped visually, touch events always respect the bounds rectangle of the target view’s superview. In other words, touch events occurring in a part of a view that lies outside of its superview’s bounds rectangle are not delivered to that view.
-

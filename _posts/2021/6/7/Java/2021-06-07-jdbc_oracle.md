@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] JDBC 오라클 연동하기"
-description: " "
+title: "Java JDBC 오라클 연동하기"
+description: "자바로 데이터베이스에 접근할 수 있게 해주는 프로그래밍 API => oracle 홈페이지에서 다운로드 사용하고자하는 프로젝트에 jar 붙여넣고서 오른쪽 버튼 클릭 => Build Path => Configure build path => Library => add."
 date: 2021-06-07
 tags: [java]
 comments: true
@@ -18,17 +18,17 @@ share: true
 
 ### JDBC 사용하기
 
-    1. ojdbc.jar 다운받기
-     => oracle 홈페이지에서 다운로드
+ 1. ojdbc.jar 다운받기
+ => oracle 홈페이지에서 다운로드
 
-    2. 사용하고자하는 프로젝트에 jar 붙여넣고서 오른쪽 버튼 클릭
-        => Build Path => Configure build path => Library => add jar
+ 2. 사용하고자하는 프로젝트에 jar 붙여넣고서 오른쪽 버튼 클릭
+ => Build Path => Configure build path => Library => add jar
 
-    3. 리스트 확인하기 (아래 그림처럼 나오면 성공)
+ 3. 리스트 확인하기 (아래 그림처럼 나오면 성공)
 
 [연결 완료 이미지]
 
-![리스트](./imgs/list.png)
+![리스트](/assets/images/legacy/6b13bd5a-list.png)
 
 <br>
 
@@ -145,7 +145,6 @@ try {
 catch (SQLException e) {
     e.printStackTrace(); }
 
-
 ```
 
 <br>
@@ -168,7 +167,6 @@ catch (SQLException e) {
 ```java
 public class StringBuilderTest {
 	public static void main(String[] args) {
-
 
 	StringBuilder builder = new StringBuilder();
 	builder.append("select EMPLOYEE_ID, FIRST_NAME, HIRE_DATE, DEPARTMENT_NAME")

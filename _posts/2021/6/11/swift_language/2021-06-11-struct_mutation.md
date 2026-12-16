@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[swift] Structs and mutation in Swift"
-description: " "
+title: "Structs and mutation in Swift"
+description: "값 타입은 변수가 복사 될 때마다 값에 대한 참조가 아니라 값 자체가 복사됨을 의미합니다. 예를 들어, 거의 모든 프로그래밍 언어에서 스칼라 타입은 값 타입입니다. 즉, 값이 새 변수에 할당 될 때마다 참조로 전달되지 않고 복사됩니다."
 date: 2021-06-11
 tags: [swift]
 comments: true
@@ -13,7 +13,6 @@ share: true
 > 번역본 입니다. 
 
 출처 : <https://chris.eidhof.nl/post/structs-and-mutation-in-swift/>
-
 
 값 타입은 변수가 복사 될 때마다 값에 대한 참조가 아니라 값 자체가 복사됨을 의미합니다.
 예를 들어, 거의 모든 프로그래밍 언어에서 스칼라 타입은 값 타입입니다. 즉, 값이 새 변수에 할당 될 때마다 참조로 전달되지 않고 복사됩니다.
@@ -66,7 +65,6 @@ var otherPoint = Point(x: 0, y: 0)
 otherPoint.x += 10
 otherPoint
 ```
-
 
 var를 사용하여 변수를 만들면 변수를 변경할 수 있습니다.
 **그러나 객체와 달리 모든 구조체 변수는 고유합니다.(unlike with objects, every struct variable is unique. )**

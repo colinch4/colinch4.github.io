@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 시간 관리"
-description: " "
+title: "Java Apache Commons Collections의 데이터 시간 관리"
+description: "Apache Commons Collections는 Java 프로그래머가 자주 사용하는 라이브러리 중 하나입니다. 이 라이브러리는 다양한 유형의 데이터 구조, 컬렉션, 맵, 리스트 등을 제공하여 데이터 관리를 용이하게 해줍니다."
 date: 2023-12-26
 tags: [java]
 comments: true
@@ -10,7 +10,7 @@ share: true
 
 Apache Commons Collections는 Java 프로그래머가 자주 사용하는 라이브러리 중 하나입니다. 이 라이브러리는 다양한 유형의 데이터 구조, 컬렉션, 맵, 리스트 등을 제공하여 데이터 관리를 용이하게 해줍니다.
 
-이번에는 Apache Commons Collections 라이브러리를 사용하여 데이터의 시간을 효과적으로 관리하는 방법에 대해 살펴보겠습니다.
+이번에는 Apache Commons Collections 라이브러리를 사용하여 데이터의 시간을 효과적으로 관리하는 방법에 대해 확인합니다.
 
 ## 1. 데이터 시간 관리를 위한 Apache Commons Collections 사용
 
@@ -41,7 +41,7 @@ public class DataTimeManagement {
 
 ## 2. Apache Commons Collections의 장점
 
-Apache Commons Collections의 `FifoBuffer`와 같은 클래스를 사용하면 데이터가 시간 순서대로 저장되고 접근되어야 하는 상황에서 매우 유용합니다. 이를 통해 시간 관련 데이터를 보다 쉽게 관리할 수 있으며, 코드를 간결하게 유지할 수 있습니다.
+Apache Commons Collections의 `FifoBuffer`와 같은 클래스를 사용하면 데이터가 시간 순서대로 저장되고 접근되어야 하는 상황에서 유용합니다. 이를 통해 시간 관련 데이터를 보다 쉽게 관리할 수 있으며, 코드를 간결하게 유지할 수 있습니다.
 
 ## 3. 마무리
 

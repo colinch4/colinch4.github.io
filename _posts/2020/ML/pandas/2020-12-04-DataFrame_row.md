@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[pandas] DataFrame row"
-description: " "
+title: "pandas DataFrame row"
+description: "Dataframe의 row와 column 처리 방법에는 어느정도 차이가 존재한다. 대부분의 예제로 다음의 data를 사용한다. 단일 row indexing : 지원하지 않는다. slicing : row에 관해서 가능하다. fancy indexing : 지원하지 않는다."
 date: 2020-12-04
 tags: [pandas]
 comments: true
@@ -41,8 +41,6 @@ print(df['one'])   # Error
 print(df[0])	   # Error
 ```
 
-
-
 * slicing : `row`에 관해서 가능하다.
 
 ```python
@@ -62,4 +60,3 @@ display(df[0:3])   # 위와 동일한 값을 추출한다.(column에 대해서 �
 ```python
 display(df[[0,2]])   # Error
 ```
-

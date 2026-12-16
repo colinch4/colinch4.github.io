@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[코틀린] inline function"
-description: " "
+title: "Kotlin inline function"
+description: "Kotlin inline function 구현 예제와 주요 동작을 정리한다. 오, 역시 inline은 호출부에 직접 코드를 생성해주므로, 비어있는 인라인 함수는 생성 코드에 영향을 미치지 않는다."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
 share: true
 ---
-
 
 #### 구현 유무 그리고 인라인 여부에 따른 함수의 동작 확인
 

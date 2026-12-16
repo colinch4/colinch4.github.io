@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[파이썬] Sphinx를 이용하여 파이썬 코드 문서화하기"
-description: " "
+title: "Sphinx를 이용하여 파이썬 코드 문서화하기"
+description: "이 링크를 참조하자. 스핑크스의 간단한 사용법과 함께 깃헙 페이지 셋팅하는 방법도 같이 기술되어 있다. (2020.01.14) 문서 업데이트. 참조했던 링크를 최신링크로 수정하고, gh-pages로 푸시하는 방식을 vuepress에서 사용한 방식을 옮겨놓았다."
 date: 2021-06-17
 tags: [python]
 comments: true

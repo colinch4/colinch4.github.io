@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[리눅스] 프로세스에 대하여"
-description: " "
+title: "Linux 프로세스에 대하여"
+description: "mkdir, tm, top 등의 각 명령어들은 각각 하나의 프로그램이다. 이들은 /bin, /sbin 디렉토리에 파일의 형태로, 하드디스크에 저장된다."
 date: 2021-01-14
 tags: [linux]
 comments: true
@@ -26,7 +26,6 @@ share: true
 3. 이 적재된 프로그램은 `CPU(Proccessor)`에 의해 처리되고 이것을 `프로세스` 라고 한다.
 
 --
-
 
 ### 명령어 ps
 - 명령어 ps는 현재 실행 중인 process들의 목록을 보여준다.<br>

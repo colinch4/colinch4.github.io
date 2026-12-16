@@ -1,15 +1,14 @@
 ---
 layout: post
-title: "[안드로이드 기초] Android Lifecycle & State"
-description: " "
+title: "안드로이드 기초 Android Lifecycle & State"
+description: "Activity에는 세 가지 상태가 있고, 상태를 변경할 때마다 콜백이 안드로이드 프레임워크에서 호출된다. Activity가 포그라운드에 있고 사용자 포커스를 갖고 있다."
 date: 2020-12-01
 tags: [android]
 comments: true
 share: true
 ---
 
-
-![](https://developer.android.com/guide/components/images/activity_lifecycle.png?hl=ko)
+![activity lifecycle](https://developer.android.com/guide/components/images/activity_lifecycle.png?hl=ko)
 
 Activity에는 세 가지 상태가 있고, 상태를 변경할 때마다 콜백이 안드로이드 프레임워크에서 호출된다.
 
@@ -72,14 +71,13 @@ public class ExampleActivity extends Activity {
     }
 }
 ```
-    
 ## Activity 상태 저장
 
-![](https://developer.android.com/images/fundamentals/restore_instance.png?hl=ko)
+![restore instance](https://developer.android.com/images/fundamentals/restore_instance.png?hl=ko)
 
 시스템이 메모리를 복구하기 위해 액티비티를 소멸시키는 경우에는 Activity 객체가 소멸되므로 시스템이 액티비티의 상태를 온전히 유지한 채로 간단하게 재개할 수 없게 된다. 대신, 사용자가 다시 이 Activity로 이동해 오면 시스템이 Activity 객체를 다시 생성해야 한다. 이런 경우는 **사용자가 앱을 백그라운드에 두고 장시간 다른 일을 하다 다시 앱을 사용하기 시작했을 때나 화면 회전을 했을 때, 키보드 가용성 및 언어를 변경했을 때** 발생한다. 이런 상황에서는 Activity 상태에 관한 정보를 저장할 수 있는 추가 콜백 메서드 **onSaveInstanceState()를 구현하여 Activity 상태에 관한 중요한 정보를 보존**해야 한다. 시스템이 애플리케이션 프로세스를 종료하고 사용자가 Activity로 다시 돌아오면, 시스템이 Activity를 다시 생성하고 **Bundle을 onCreate()와 onRestoreInstanceState()에게 전달**한다. 이들 메서드 중 하나를 사용하여 **Bundle에서 저장된 상태를 추출하고 Activity 상태 를 복원**할 수 있다. 복구할 상태 정보가 없는 경우, 전달되는 Bundle은 null이다. onSaveInstanceState()의 기본 구현이 UI 상태를 저장하는 데 도움이 되기 때문에, 추가 상태 정보를 저장하기 위해 이 메서드를 재정의하려면 작업을 하기 전에 항상 onSaveInstanceState()의 슈퍼클래스 구현을 호출해야 한다. 이와 마찬가지로 onRestoreInstanceState()를 재정의하는 경우, 이것의 슈퍼클래스 구현도 호출해야 한다. 이렇게 해야 기본 구현이 뷰 상태를 복구할 수 있다.
 
-설정할 수 있는 자료형은 int, float 등의 자바 기본형과 문자열 또는 리스트와 Parcelable 형을 구현한 인스턴스이다. Pacelable은 '작은 화물'이라는 의미에 '가능하다' 라는 접미사를 붙여 '짐으로서 운반할 수 있는 것'이 된다.  onSaveInstanceState() / onRestoreInstanceState()에서는 시스템의 임시 영역을 활용하고, 프로세스 간 통신으로 데이터를 주고 받는다. 프로세스 간 통신에서는 서로의 자료형을 어떻게 주고받을지 정해 둘 필요가 있는데, 그 전달 방법이 Pacelable 인터페이스로 정의돼 있다고 이해하면 된다.
+설정할 수 있는 자료형은 int, float 등의 자바 기본형과 문자열 또는 리스트와 Parcelable 형을 구현한 인스턴스이다. Pacelable은 '작은 화물'이라는 의미에 '가능하다' 라는 접미사를 붙여 '짐으로서 운반할 수 있는 것'이 된다. onSaveInstanceState() / onRestoreInstanceState()에서는 시스템의 임시 영역을 활용하고, 프로세스 간 통신으로 데이터를 주고 받는다. 프로세스 간 통신에서는 서로의 자료형을 어떻게 주고받을지 정해 둘 필요가 있는데, 그 전달 방법이 Pacelable 인터페이스로 정의돼 있다고 이해하면 된다.
 
 onSaveInstanceState()의 호출이 보장되지 않으므로 이것은 Activity의 일시적 상태(UI의 상태 )를 기록하는 데에만 사용하고, 영구 데이터를 보관하는 데 사용해서는 안 된다.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[파이썬] VS Code에서 Jupyter 돌리기"
-description: " "
+title: "Python VS Code에서 Jupyter 돌리기"
+description: "데이터 과학이라는 이름 하에 엑셀을 탈피해서 python 환경으로 넘어 오려는 시도를 하고 있다. RStudio와 유사한 환경이 필요한데, 썩 마음에 드는 조합이 없다. Jupyter 프로젝트가 딱 원하는 형태이나, 웹 브라우저에서 작업을 하다보니, 반응도 느리고, 무엇보다"
 date: 2021-06-17
 tags: [python]
 comments: true
@@ -24,10 +24,10 @@ JetBrains사의 Pycharm이 가장 좋은 선택일 것이라고 생각했으나,
 설치 방법은 간단하다.
 
 * Anaconda 배포판
-  * 설치시 Program Files 아래에 설치되지 않도록 하자, 경로에 스페이스 포함된 것 때문에 피곤하다.
+ * 설치시 Program Files 아래에 설치되지 않도록 하자, 경로에 스페이스 포함된 것 때문에 피곤하다.
 * VS Code의 Extensions: Jypyter, Python (Don Jayamanne), MagicPython
 * VS Code 상에서 설정 메뉴에 들어가서, python 경로를 잡아줘야 한다.
-  * 예시: `"python.pythonPath": "c:/Anaconda3/python.exe"`
+ * 예시: `"python.pythonPath": "c:/Anaconda3/python.exe"`
 
 ## 장점과 한계
 

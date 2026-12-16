@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 인코딩"
-description: " "
+title: "Java Apache Commons Collections의 데이터 인코딩"
+description: "Apache Commons Collections는 자바 언어용 유용한 라이브러리 중 하나입니다. 이 라이브러리는 유용한 컬렉션 처리 유틸리티 및 데이터 구조를 제공합니다."
 date: 2023-12-26
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Collections는 자바 언어용 유용한 라이브러리 중 하나입니다. 이 라이브러리는 유용한 컬렉션 처리 유틸리티 및 데이터 구조를 제공합니다. 이번 블로그 포스트에서는 Apache Commons Collections를 사용하여 데이터를 인코딩하는 방법을 살펴보겠습니다.
+Apache Commons Collections는 자바 언어용 유용한 라이브러리 중 하나입니다. 이 라이브러리는 유용한 컬렉션 처리 유틸리티 및 데이터 구조를 제공합니다. 
 
 ## 1. Apache Commons Collections란?
 

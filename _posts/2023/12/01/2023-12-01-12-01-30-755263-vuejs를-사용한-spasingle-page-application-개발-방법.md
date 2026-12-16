@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[javascript] Vue.js를 사용한 SPA(Single Page Application) 개발 방법"
-description: " "
+title: "Vue.js를 사용한 SPA(Single Page Application) 개발 방법"
+description: "이 문서에서는 Vue.js를 사용하여 SPA(Single Page Application)를 개발하는 방법에 대해 정리합니다. Vue.js는 웹 애플리케이션의 사용자 인터페이스를 구축하기 위한 프로그레시브 프레임워크입니다."
 date: 2023-12-01
 tags: [javascript]
 comments: true
 share: true
 ---
 
-이 문서에서는 Vue.js를 사용하여 SPA(Single Page Application)를 개발하는 방법에 대해 알아보겠습니다.
+이 문서에서는 Vue.js를 사용하여 SPA(Single Page Application)를 개발하는 방법에 대해 정리합니다.
 
 ## 1. Vue.js란 무엇인가요?
 Vue.js는 웹 애플리케이션의 사용자 인터페이스를 구축하기 위한 프로그레시브 프레임워크입니다. Vue.js는 반응적이고 유연한 데이터 바인딩, 컴포넌트 기반 아키텍처, 가상 DOM 등의 특징을 가지고 있어 개발자들이 웹 애플리케이션을 쉽고 빠르게 개발할 수 있습니다.

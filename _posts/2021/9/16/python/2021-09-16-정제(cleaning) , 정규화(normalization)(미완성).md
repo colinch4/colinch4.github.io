@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[파이썬] 정제(cleaning) , 정규화(normalization)"
-description: " "
+title: "Python 정제(cleaning), 정규화(normalization)"
+description: "토큰화 작업 전후에서 함께 이루어지며 텍스트 용도에 맞게 정제, 정규화를 함 정제(cleaning) : 갖고 있는 코퍼스로부터 노이즈 데이터를 제거한다"
 date: 2021-09-16
 tags: [python]
 comments: true
 share: true
 ---
-
 
 ## 정제(cleaning) , 정규화(normalization)
 
@@ -49,7 +48,7 @@ share: true
 
 ### 1) 등장 빈도가 적은 단어
 
-말 그대로 데이터에서 너무, 엄청 적게 등장하는 단어들을 의미함, ex) 100,000개의 메일에서 5개의  메일만 나오는 경우 5개의 의미는 없을 것이다.
+말 그대로 데이터에서 너무, 엄청 적게 등장하는 단어들을 의미함, ex) 100,000개의 메일에서 5개의 메일만 나오는 경우 5개의 의미는 없을 것이다.
 
 ### 2) 길이가 짧은 단어 
 

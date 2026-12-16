@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[js] 프로토타입"
-description: " "
+title: "JavaScript 프로토타입"
+description: "JavaScript 프로토타입 구현 예제와 주요 동작을 정리한다. prototype property는 아래와 같은 특성을 가진다."
 date: 2021-05-14
 tags: [javascript]
 comments: true
@@ -12,7 +12,7 @@ share: true
 
 ## 프로토타입
 
-```
+```javascript
 Contructor   prototype 
     | new    / 
     |       /
@@ -29,9 +29,8 @@ prototype property는 아래와 같은 특성을 가진다.
 
 모든 `함수`는 prototype이라는 특수한 프로퍼티를 가진다.
 
-
 ##  프로토타입 가져오기.
-- `getPrototypeOf`  : 스펙상 공식적인 방법.
+- `getPrototypeOf` : 스펙상 공식적인 방법.
 - `__proto__` : 비표준으로, 웹 브라우저가 지원. 현재 deprecated.
 
 ```javascript
@@ -56,7 +55,6 @@ Object.getPrototypeOf(pius) === pius.__proto__
 
 ## 프로토타입 설정하기
 new Operation을 사용하면, 생성자 함수의 `prototype property`를 인스턴스의 `__proto__` 가 가리킨다.
-
 
 ```javascript
 // new operation
@@ -105,7 +103,6 @@ console.log(
 );
 >>> pius js
 ```
-
 
 ```javascript
 const person = { 
@@ -296,7 +293,6 @@ console.log(Person.constructor === ?);
 // Person.constructor는 이를 가리키는 것.
 ```
 
-
 ### 프로토타입 상속
 
 ```javascript
@@ -320,7 +316,5 @@ person1.getAge();
 person2.setOlder();
 person2.getAge();
 ```
-
-
 
 #javascript/객체#

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[swift] Swift에서 ObjectMapper를 사용해 JSON 키-값 쌍을 객체의 속성에 매핑하는 방법"
-description: " "
+title: "Swift에서 ObjectMapper를 사용해 JSON 키-값 쌍을 객체의 속성에 매핑하는 방법"
+description: "JSON 데이터를 Swift 객체의 속성에 매핑하는 작업은 매우 일반적입니다. 이를 위해 Swift에서 ObjectMapper라는 라이브러리를 사용할 수 있습니다. ObjectMapper는 JSON과 Swift 객체 사이의 매핑을 쉽게 처리해주는 유용한 도구입니다."
 date: 2023-11-17
 tags: [swift]
 comments: true
@@ -14,7 +14,7 @@ JSON 데이터를 Swift 객체의 속성에 매핑하는 작업은 매우 일반
 
 먼저, 프로젝트에 ObjectMapper를 설치해야 합니다. Swift 패키지 매니저를 사용하면 간단하게 설치할 수 있습니다. 다음 명령을 터미널에서 실행하세요:
 
-```
+```bash
 $ swift package init --type=executable
 
 $ vim Package.swift
@@ -28,7 +28,7 @@ Package.swift 파일을 열고 `dependencies` 배열에 다음 코드를 추가�
 
 파일을 저장한 후 다음 명령을 실행하여 패키지를 업데이트하세요:
 
-```
+```bash
 $ swift package update
 ```
 
@@ -89,7 +89,3 @@ ObjectMapper는 여러 가지 매핑 방법을 제공합니다. 위의 예시에
 - `mapArrayNested` 메소드: 중첩된 JSON 배열을 Swift 객체 배열로 매핑합니다.
 
 ObjectMapper의 다양한 매핑 방법에 대한 자세한 내용은 [ObjectMapper의 공식 문서](https://github.com/tristanhimmelman/ObjectMapper)를 참고하세요.
-
-## 결론
-
-Swift에서 ObjectMapper를 사용하여 JSON 데이터를 Swift 객체로 매핑하는 작업은 간단하고 편리합니다. ObjectMapper의 다양한 매핑 메소드를 활용하여 효율적으로 JSON 데이터를 처리할 수 있습니다.

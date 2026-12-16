@@ -1,21 +1,18 @@
 ---
 layout: post
-title: "[알고리즘] 띄어쓰기로 구분된 문자열을 입력받아, 띄어쓰기 기준의 단어들을 하나씩 배열 안에 넣고 싶을"
-description: " "
+title: "알고리즘 띄어쓰기로 구분된 문자열을 입력받아, 띄어쓰기 기준의 단어들을 하나씩 배열 안에 넣고 싶을"
+description: "띄어쓰기로 구분된 문자열을 입력받아, 띄어쓰기 기준의 단어들을 하나씩 배열 안에 넣고 싶을 때 ex) \"abc def ghi jkl\" 을 입력받은 후, abc/def/ghi/jkl 을 배열에 넣음 Get line from string into string."
 date: 2021-01-14
 tags: [c++]
 comments: true
 share: true
 ---
 
-
 ### 문제상황
 
 [https://github.com/Shinye/Algorithm-Study/blob/master/test_vowel.cpp](https://github.com/Shinye/Algorithm-Study/blob/master/test_vowel.cpp)
 
 띄어쓰기로 구분된 문자열을 입력받아, 띄어쓰기 기준의 단어들을 하나씩 배열 안에 넣고 싶을 때<br>ex) "abc def ghi jkl" 을 입력받은 후, abc/def/ghi/jkl 을 배열에 넣음
-
-
 
 ## I/O 관련
 
@@ -31,8 +28,6 @@ istream& getline (istream& is, string& str);
 - 입력 과정에서 띄어쓰기 포함된 한 줄 다 입력받고 싶을 때 쓸 수 있다.
 - 주로 쓰는 `scanf("%s",s)` 나 `cin >> s` 은 띄어쓰기가 포함된 입력을 받을 수 없다. (띄어쓰기 전까지 잘림..)
 - 따라서 C++의 경우 `getline(cin,s)` 를 쓰면 한 줄을 모두 입력받을 수 있다.
-
-
 
 그렇다면 입력 받은 후 문자열 토큰들을 배열(혹은 벡터) 형태로 반환받고 싶을 땐 어떻게 해야할까?
 
@@ -67,22 +62,17 @@ while(getline(foo, token, ' ')){ // eof까지 while문을 돌린다.
 
   ![https://68.media.tumblr.com/bf4de5713745a247c2be11e35f5ecf1b/tumblr_oq8sl3Cntt1w8w3y8o1_540.png](https://68.media.tumblr.com/bf4de5713745a247c2be11e35f5ecf1b/tumblr_oq8sl3Cntt1w8w3y8o1_540.png)
 
-  ​
-
+ ​
 
 * delim이 있을 때
 
   ![https://68.media.tumblr.com/6eb6e981d2cda29b530804752a52dec9/tumblr_oq8sl3Cntt1w8w3y8o2_540.png](https://68.media.tumblr.com/6eb6e981d2cda29b530804752a52dec9/tumblr_oq8sl3Cntt1w8w3y8o2_540.png)
 
-  > delim이란? **구분문자**. 일반 텍스트 및 데이터 스트림에서 별도의 독립적 영역 사이의 경계를 지정하는 데에 쓰임.
-
-
+ > delim이란? **구분문자**. 일반 텍스트 및 데이터 스트림에서 별도의 독립적 영역 사이의 경계를 지정하는 데에 쓰임.
 
 ### stream
 
 그렇다면 스트림이 정확하게 뭘까? 스트림에 대하여…~~~
-
-
 
 ## 그 외
 
@@ -101,8 +91,6 @@ if(str1.find("world!") != string::npos){
 
 find 메소드를 실행 후, 탐색에 실패한 경우는 `string::npos` 를 리턴한다. 
 
-
-
 ### 벡터를 리턴하는 함수도 만들 수 있다..!!
 
 ```c++
@@ -112,10 +100,6 @@ vector<string> foo(){
   return bar; // vector을 리턴
 }
 ```
-
-
-
-
 
 ### 참고 URL
 

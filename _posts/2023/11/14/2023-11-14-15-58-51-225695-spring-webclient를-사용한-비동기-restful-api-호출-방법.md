@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Spring WebClient를 사용한 비동기 RESTful API 호출 방법"
-description: " "
+title: "Java Spring WebClient를 사용한 비동기 RESTful API 호출 방법"
+description: "Spring WebClient는 Spring 5부터 도입된 비동기 HTTP 클라이언트입니다. WebClient는 기존의 RestTemplate보다 더 유연하고 효율적인 방식으로 RESTful API를 호출할 수 있습니다."
 date: 2023-11-14
 tags: [java]
 comments: true
 share: true
 ---
 
-Spring WebClient는 Spring 5부터 도입된 비동기 HTTP 클라이언트입니다. WebClient는 기존의 RestTemplate보다 더 유연하고 효율적인 방식으로 RESTful API를 호출할 수 있습니다. 이번 블로그 포스트에서는 Spring WebClient를 사용하여 비동기 방식으로 RESTful API를 호출하는 방법에 대해 알아보겠습니다.
+Spring WebClient는 Spring 5부터 도입된 비동기 HTTP 클라이언트입니다. WebClient는 기존의 RestTemplate보다 더 유연하고 효율적인 방식으로 RESTful API를 호출할 수 있습니다. 
 
 ## WebClient 의존성 추가하기
 WebClient를 사용하기 위해서는 먼저 해당 의존성을 프로젝트에 추가해야 합니다. Maven 기준으로는 다음과 같이 의존성을 추가할 수 있습니다.
@@ -73,11 +73,7 @@ public void handleApiCall() {
 
 위의 코드에서는 `subscribe` 메소드를 사용하여 Mono의 결과를 처리합니다. 응답이 성공인 경우 `getStatusCode` 메소드를 사용하여 상태 코드를 확인하고, `getBody` 메소드를 사용하여 데이터를 받아옵니다. 이후 데이터 처리 또는 에러 처리 로직을 구현할 수 있습니다.
 
-## 결론
-Spring WebClient를 사용하여 비동기 방식으로 RESTful API를 호출하는 방법에 대해 알아보았습니다. WebClient는 기존의 RestTemplate보다 더 유연하고 효율적인 방식으로 API를 호출할 수 있으며, Reactor에서 제공하는 Mono와 Flux와 함께 사용하면 비동기 API 호출을 보다 효과적으로 처리할 수 있습니다.
+## 참고 자료
 
----
-
-**참고 자료:**
 - [Spring WebClient Reference Documentation](https://docs.spring.io/spring-framework/docs/current/reference/html/web-reactive.html#webflux-client)
 - [Baeldung - Introduction to Spring WebClient](https://www.baeldung.com/spring-5-webclient)

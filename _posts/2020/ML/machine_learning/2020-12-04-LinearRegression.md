@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[머신러닝] Linear Regression 1"
-description: " "
+title: "머신러닝 Linear Regression 1"
+description: "간단한 예제를 통해 Linear Regression 을 알아본다. ML에 입력으로 사용될 데이터를 Numpy의 ndarray 형태로 준비한다. y = Wx + b 와 같이 Linear regression model( Hypothesis )을 정의한다."
 date: 2020-12-04
 tags: [머신러닝]
 comments: true
@@ -12,11 +12,9 @@ share: true
 
 > 간단한 예제를 통해 Linear Regression 을 알아본다.
 
-
-
 ## 1. Training Data Set
 
-> ML에 입력으로 사용될 데이터를 `Numpy`의  `ndarray` 형태로 준비한다.
+> ML에 입력으로 사용될 데이터를 `Numpy`의 `ndarray` 형태로 준비한다.
 
 ```python
 import numpy as np
@@ -31,8 +29,6 @@ plt.show()
 
 ![image-20200925011317985](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20200925011317985.png?raw=true)
 
-
-
 ## 2. Linear Regression model 정의
 
 > **y = Wx + b** 와 같이 Linear regression model( **Hypothesis** )을 정의한다. 여기서 **W**는 weight이고 **b**는 bias를 의미한다. 이 예제에서는 랜덤값을 사용한다. 
@@ -44,8 +40,6 @@ b = np.random.rand(1)
 
 H = np.dot(x_data, W) + b
 ```
-
-
 
 ## 3. loss function 정의
 
@@ -59,8 +53,6 @@ def loss_func(x, t):
 
 ```
 
-
-
 ## 4. Learning rate 정의
 
 > learning rate를 정의한다. 일반적으로 초기에는 `1e-4` 정도로 설정하고 loss 값을 확인하고 수치를 조절한다.
@@ -68,8 +60,6 @@ def loss_func(x, t):
 ```python
 learning_rate = 1e-4
 ```
-
-
 
 ## 5.  학습 진행
 
@@ -99,8 +89,6 @@ W : [[3.3921748]], b : [13.4631553], loss : 92.11918627268237
 W : [[3.35999087]], b : [14.06633772], loss : 90.89931670632278
 ```
 
-
-
 ## 6. 예측
 
 > 학습을 통해 얻어낸 `W` 와 `b`를 가지고 예측을 할 수 있다. 
@@ -113,10 +101,6 @@ def predict(x):
 print(predict(30))
 ## [[114.53841039]]
 ```
-
-
-
-
 
 ## 7. 그래프로 확인
 

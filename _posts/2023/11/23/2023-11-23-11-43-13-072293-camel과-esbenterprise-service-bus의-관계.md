@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "[java] Camel과 ESB(Enterprise Service Bus)의 관계"
-description: " "
+title: "Java Camel과 ESB(Enterprise Service Bus)의 관계"
+description: "Apache Camel은 강력한 통합 프레임워크로, 다양한 프로토콜, 데이터 포맷, 서비스를 통해 애플리케이션들이 통합될 수 있도록 지원합니다. ESB(Enterprise Service Bus)는 기업 수준의 서비스 통합을 위한 아키텍처 및 기술의 모음입니다."
 date: 2023-11-23
 tags: [java]
 comments: true
 share: true
 ---
-
-## 소개
 
 Apache Camel은 강력한 통합 프레임워크로, 다양한 프로토콜, 데이터 포맷, 서비스를 통해 애플리케이션들이 통합될 수 있도록 지원합니다. ESB(Enterprise Service Bus)는 기업 수준의 서비스 통합을 위한 아키텍처 및 기술의 모음입니다. Camel은 ESB를 구현하는 데 필요한 핵심 요소 중 하나이며, ESB를 사용할 때 Camel은 매우 강력한 역할을 합니다.
 

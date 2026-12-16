@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[알고리즘] 이진검색"
-description: " "
+title: "알고리즘 이진검색"
+description: "칸아카데미 알고리즘 강좌 를 보고 공부하고 있습니다. 선형검색이 인덱스를 처음부터 원하는 값을 찾을 때 까지 하나하나 살펴보는 방법이라면, 이진검색은 배열에서 찾고자 하는 값을 찾을 때까지, 즉 후보 범위를 하나로 좁힐 때 까지, 찾고자 하는 값을 포함하는 리스트를."
 date: 2021-01-14
 tags: [c++]
 comments: true
 share: true
 ---
-
 
 [칸아카데미 알고리즘 강좌](https://ko.khanacademy.org/computing/computer-science/algorithms) 를 보고 공부하고 있습니다.
 
@@ -24,8 +23,6 @@ share: true
 
 ![https://68.media.tumblr.com/7c5e97cc99a4dc835af84a5cee1e13ee/tumblr_oopdzkgro81w8w3y8o1_1280.png](https://68.media.tumblr.com/7c5e97cc99a4dc835af84a5cee1e13ee/tumblr_oopdzkgro81w8w3y8o1_1280.png)
 
-
-
 이진검색 과정을 글로 써본다면 다음과 같다.
 
 - 배열의 크기를 알아낸다.
@@ -35,9 +32,9 @@ share: true
 - else if 추측값 > 정답 : max = 추측값-1
 - else (추측값 < 정답) : min = 추측값+1
 
-
-
 코드로 작성하면 다음과 같다.
+
+## 예제 코드
 
 ```c++
 #include <iostream>

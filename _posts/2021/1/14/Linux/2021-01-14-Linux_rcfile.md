@@ -1,15 +1,16 @@
 ---
 layout: post
-title: "[리눅스] RCfile이란?"
-description: " "
+title: "Linux RCfile이란?"
+description: "리눅스/유닉스 환경에서 작업을 하다 보면 .bashrc 혹은 .zshrc 에 무언가를 작성 후 저장하라는 튜토리얼을 많이 보곤 한다. 여기서 파일명 뒤에 붙는 rc가 무엇인지 궁금해서 찾아보았다. 에 달린 답변에 의하면 다음과 같다."
 date: 2021-01-14
 tags: [linux]
 comments: true
 share: true
 ---
 
-
 리눅스/유닉스 환경에서 작업을 하다 보면 `.bashrc` 혹은 `.zshrc` 에 무언가를 작성 후 저장하라는 튜토리얼을 많이 보곤 한다. 여기서 파일명 뒤에 붙는 rc가 무엇인지 궁금해서 찾아보았다.
+
+## 핵심 정리
 
 [http://unix.stackexchange.com/questions/3467/what-does-rc-in-bashrc-stand-for](http://unix.stackexchange.com/questions/3467/what-does-rc-in-bashrc-stand-for) 에 달린 답변에 의하면 다음과 같다.
 
@@ -21,7 +22,7 @@ share: true
 
 하지만 이런 의견도 달렸다.
 
-> I tend to see it as more of a historical name than meaningful at this point. Many uses of "rc" aren't really "run commands" anymore, unless you want to be pedantic and call assignment a command; often, a program's rc file is just config parameter values. Completely correct answer though :) 
+> I tend to see it as more of a historical name than meaningful at this point. Many uses of "rc" aren't really "run commands" anymore, unless you want to be pedantic and call assignment a command; often, a program's rc file is just config parameter values. Completely correct answer though :)
 
 현재 rc파일의 사용은 명령어의 집합이라기 보다는 해당 프로그램에 필요한 변수와 그 값들의 집합이라고 보는 것이 맞다는 말이였다. 그래서 내 .zshrc파일을 까보았다.
 

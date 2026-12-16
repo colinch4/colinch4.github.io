@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[안드로이드] Droidknights Android"
-description: " "
+title: "Droidknights Android"
+description: "테스트를 시작하는건 기획서나 usecase가 될 수 있음. Red,Green, Refactor로 나뉘어서 3가지만 기억하면됨 테스트는 UnitsTest,IntegreationTests, e2eTests UnitsTest는 클래스나 메서드들을 테스트하고, 이건 앱의."
 date: 2020-12-03
 tags: [android]
 comments: true
@@ -10,11 +10,7 @@ share: true
 
 ## 2019_Droidknights Android
 
-
 ### Android TDD 적용기
-
-
-
 
 ##### TDD & AndroidTest 알아보기
 
@@ -45,7 +41,6 @@ Testable은 응용프로그램의 부분을 분리와 개발을 유지관리할 
 흠.. 외부에서 주입받아서 해야지 인터페이스를 뷰인터페이스랑 레포지터리 인터페이스
 
 뷰에서 인터페이스 작업은 어떻게 성공을하는거지 흠.......
-
 
 ##### TDD만들어보기
 
@@ -84,19 +79,13 @@ fun test_fail(){
 
 이렇게 테스트 코드가 완료가 되면, 해당 테스트 코드를 목기능만 빼주면 실제 코드로 만들 수 있지. 개꿀띠?
 
-
-
 ### Android Mutli Module
 
 Android Module이나 Libarary은 같은 구조를 가지고 있다
 
 Android App Mudule, Android Library -> APK , Java Library -> JAR
 
-
-
-
 ### Android CleanAchitecture
-
 
 엉클밥의 문서와 세션을 기반으로 함..
 
@@ -124,8 +113,6 @@ entity = Business Object 근데 이건 DB나 이런것드를 반드시 참조해
 
 https://github.com/sunghyunzz/android-clean-architecture-example
 
-
-
 개념적인 프로그램 =View
 플랫폼과 독립적이고, 
 
@@ -136,8 +123,6 @@ Clean이 꺠끗한게 아니라 엉클밥의 패턴이라고 볼 수 있음ㅋ�
 CleanArchitecture가 modern 하지 않은 정신은 아니다.. 모던한지 아닌지 상관없음.
 CleanArchitecture는 DDD와 비슷하다. 입장은 비슷하지만, DDD의 다양한 개념들을 사용하진 않음
 
-
-
 #### 지난 오해들
 
 InterfaceAdapters가 반드시 필요함
@@ -147,11 +132,6 @@ Entity
 Domain은 클린아키텍쳐
 Repository는 사용하지 않음, Entity GateWay패턴을 쓰는게 낫다. 
 Presentation 로직
-
-
-
-
-
 
 ### 라지스케일 앱에서의 모든 아키텍쳐 
 
@@ -197,12 +177,9 @@ redux fux패턴에서 변형 구현체중 가장 효율적이라고 알려짐.
 
 Flux/redux 현재와 미래
 
-
 rekotlin, rxRedux가 있으나 직접 구현이 좋음
 
 Rx보단 coroutine이 훨씬 깔끔해서 이렇게 넘어감..
-
-
 
 #### 2019 MutliModule!
 
@@ -214,10 +191,7 @@ compile -> implementation
 컴파일은 손자모듈이 바뀔 때 할아버진 안해도됨
 impli는 할아버짂지 안해도됨
 
-
 모듈을 어떻게 나누나, Presentation.Domain,dataLayer
-
-
 
 2018 google io cleanArchite ture domainLayer의 usecase 
 
@@ -225,11 +199,8 @@ mvvm 구조
 
 2917 droidkaigi 2019
 
-
-
 ### Window 마스터
 layout 디스펙터
-
 
 ##### kitkat 
 
@@ -238,7 +209,6 @@ layout 디스펙터
 Lollipop - 시스템바 백그라운드가 우리 윈도우 안에 위치하는 것을 말함
 
 반투명 시스템바가 모든 커스텀 컬러보다 우선시함.
-
 
 ##### Window fit 방식
 
@@ -258,7 +228,6 @@ WTF를 자동으로 설정해서 시스템 UI뒷편으로 드로우가 가능하
 
 WTF는 풀스크린!
 
-
 Window fit 방식 - 매뉴얼한 방식
 
 하지말아야할 짓
@@ -266,7 +235,6 @@ Window fit 방식 - 매뉴얼한 방식
 status바의 높이를 임의로 지정하지 않기.보통은 24dp라고 알려졌는데 이걸 고정ㅇ로 paidding을 넣지 않기..
 
 statusbar에 지정된 높이를 지정해서 가져올 수 있는데, 리소스 네임을 변경하게 된다면 
-
 
 해야할 방법
 
@@ -277,7 +245,6 @@ windowsinsets를 사용하면됨.
 view에 listsner를 달면됨, ViewCompat이 있음. 
 
 windowsInsets은 consume될때까지 전달한다. 각 차일드뷰에 순서대로 넘어간다. 
-
 
 ### display cutout (노치)
 
@@ -290,7 +257,6 @@ windowsInsets은 consume될때까지 전달한다. 각 차일드뷰에 순서대
  sshortedges - 가로모드던 아니던 확장가능, 
  
  getboundingRects는 노치가운데 부분의 영역을 찾아보는건.
-
 
 ### Dagger vs Koin
 
@@ -308,7 +274,6 @@ Dagger 2(google) : annotation, 리플렉션안함, proguard안해도됨, 읽기 
 @componnent : 연결해주는 제공자
 @inject : 주입받는 소비자
 
-
 ##### koin
 
 코인은 순수 코틀린으로 만들어져있고, 
@@ -322,23 +287,3 @@ koin : module, factory, single(bean) , bind, get, scope
 refied function = 클래스처럼 타입파라미터로 접근할 수 있도록.
 
 inline함수에서만 사용가능
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

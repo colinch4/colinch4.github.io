@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[android] 안드로이드 Continuous Integration의 프로세스"
-description: " "
+title: "안드로이드 Continuous Integration의 프로세스"
+description: "안드로이드 앱을 개발할 때는 코드의 품질을 유지하고 지속적으로 통합하는 것이 중요합니다. 이를 위해 Continuous Integration (CI) 프로세스를 도입하여 개발과정에서 발생할 수 있는 문제를 조기에 발견하고 해결할 수 있습니다."
 date: 2023-12-20
 tags: [android]
 comments: true
 share: true
 ---
 
-안드로이드 앱을 개발할 때는 코드의 품질을 유지하고 지속적으로 통합하는 것이 매우 중요합니다. 이를 위해 Continuous Integration (CI) 프로세스를 도입하여 개발과정에서 발생할 수 있는 문제를 조기에 발견하고 해결할 수 있습니다. 안드로이드 앱의 CI 프로세스를 구축하는 방법을 살펴보겠습니다.
+안드로이드 앱을 개발할 때는 코드의 품질을 유지하고 지속적으로 통합하는 것이 중요합니다. 이를 위해 Continuous Integration (CI) 프로세스를 도입하여 개발과정에서 발생할 수 있는 문제를 조기에 발견하고 해결할 수 있습니다. 안드로이드 앱의 CI 프로세스를 구축하는 방법을 확인합니다.
 
 ### 1. **버전 관리 시스템 설정**
 앱의 모든 소스 코드를 효과적으로 관리하기 위해 Git 또는 SVN과 같은 버전 관리 시스템을 설정합니다. 변경 이력을 관리하여 협업 및 이슈 해결에 도움이 되며, CI 프로세스 구축에 필수적인 단계입니다.

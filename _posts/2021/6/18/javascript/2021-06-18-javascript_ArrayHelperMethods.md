@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[javascript] Array Helper Methods"
-description: " "
+title: "JavaScript Array Helper Methods"
+description: "- map(), forEach(), filter() - 인자로 함수 자체가 와야함. MDN JavaScript 문서"
 date: 2021-06-18
 tags: [javascript]
 comments: true
@@ -11,10 +11,8 @@ share: true
 ## Array Helper Methods
 
 > - map(), forEach(), filter()
->   - 인자로 함수 자체가 와야함.
+> - 인자로 함수 자체가 와야함.
 > - 콜백함수 개념
-
-
 
 ## :one: Map()
 
@@ -40,8 +38,6 @@ share: true
     console.log(newNumbers2)
 ```
 
-
-
 ## :two: forEach()
 
 ```js
@@ -60,8 +56,6 @@ share: true
     console.log(sum)
 ```
 
-
-
 ## :three: filter()
 
 ```js
@@ -73,4 +67,3 @@ share: true
     })
     console.log(adds)
 ```
-

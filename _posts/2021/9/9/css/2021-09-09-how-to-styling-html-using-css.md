@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[css] CSS를 사용해 HTML을 스타일링 하는 방법"
-description: " "
+title: "CSS를 사용해 HTML을 스타일링 하는 방법"
+description: "사내 스터디를 위한 CSS 기초 지식을 정리 해본다. 그저 당연하게 사용하는것들에 대해 다시 곱씹어보는 계기가 되는것 같다"
 date: 2021-09-09
 tags: [css]
 comments: true
@@ -74,9 +74,6 @@ color: blue;
 </html>
 ```
 
-
-
 📖 참고 자료
 
 * [How CSS works](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_works#CSS를_HTML에_적용하는_방법)
-

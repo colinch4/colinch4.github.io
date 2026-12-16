@@ -1,18 +1,20 @@
 ---
 layout: post
-title: "[python] 파이썬 PyTorch에서 데이터 증강(Data Augmentation)을 수행하는 방법은?"
-description: " "
+title: "파이썬 PyTorch에서 데이터 증강(Data Augmentation)을 수행하는 방법은?"
+description: "PyTorch는 딥러닝 프레임워크 중 하나로, 데이터 증강(Data Augmentation)은 모델의 성능을 향상시키기 위해 중요한 기술입니다. PyTorch에서 데이터 증강을 수행하는 방법을 정리합니다."
 date: 2023-11-22
 tags: [python]
 comments: true
 share: true
 ---
 
-PyTorch는 딥러닝 프레임워크 중 하나로, 데이터 증강(Data Augmentation)은 모델의 성능을 향상시키기 위해 매우 중요한 기술입니다. PyTorch에서 데이터 증강을 수행하는 방법을 알아보겠습니다.
+PyTorch는 딥러닝 프레임워크 중 하나로, 데이터 증강(Data Augmentation)은 모델의 성능을 향상시키기 위해 중요한 기술입니다. PyTorch에서 데이터 증강을 수행하는 방법을 정리합니다.
 
 먼저, `torchvision.transforms` 모듈을 사용하여 데이터 증강을 수행할 수 있습니다. 이 모듈은 이미지 변환에 많이 사용되며, 다양한 데이터 증강 기법을 제공합니다. 예를 들어, 이미지를 무작위로 자르기, 좌우 뒤집기, 회전 등을 할 수 있습니다.
 
 다음은 PyTorch를 사용하여 이미지를 수행하는 간단한 예제 코드입니다.
+
+## 예제 코드
 
 ```python
 import torch

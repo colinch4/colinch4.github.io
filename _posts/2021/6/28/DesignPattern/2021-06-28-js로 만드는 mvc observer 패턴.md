@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[디자인패턴] js로 만드는 mvc+observer 패턴"
-description: " "
+title: "디자인패턴 js로 만드는 mvc+observer 패턴"
+description: "기존 mvc 패턴은 view를 통해 컨트롤러로 들어온 Action에 따라 모델이 변경되고 이 변경된 모델은 컨트롤러를 통해 뷰를 변경시킨다. MVC 모델은 layered style 이고 layered style에서는 아래 레이어는 상위 레이어를 사용하는 것을 권장하지 않는다."
 date: 2021-06-28
 tags: [디자인패턴]
 comments: true
@@ -26,17 +26,17 @@ a계층이 b계층을 사용하면 a계층은 b계층에 종속되고 b계층이
 
 이 같이 모델에서 관심있는 객체들의 참조를 갖고 옵저버 인터페이스를 적용한 뷰 인스턴스들을 관리하는 방식은 인스턴스의 참조들만 가짐으로써 기존 mvc 모델에서 모델과 뷰의 결합도(coupling) 문제를 피해갈 수 있는 패턴이다.
 
-<img src="https://miro.medium.com/max/906/1*m4GC21LL7em3t9jnbAlWgw.png">
+<img alt="js로 만드는 mvc+observer 패턴" src="https://miro.medium.com/max/906/1*m4GC21LL7em3t9jnbAlWgw.png">
 
 모델에는 observable 인터페이스를 적용하고, 뷰에는 observer 인터페이스를 적용해야한다. 두 인터페이스는 DOM API를 통해 적용된 EventListener 인터페이스와는 달리 직접 추상화를 해야한다. 이 과정에서 만들어지는 메소드는 JAVA에서 정의된 인터페이스를 따르는 것이 유지보수의 관점에서 더 좋을 것이다.
 
-<img src="https://miro.medium.com/max/854/1*mmTHcQFfbad820Dz75hHgQ.png">
+<img alt="js로 만드는 mvc+observer 패턴" src="https://miro.medium.com/max/854/1*mmTHcQFfbad820Dz75hHgQ.png">
 
 모델 클래스에 `notifyAll` 메소드, 뷰 클래스에는 `update` 메소드를 추가한다. 그리고 모델클래스에는 `registerObserver` 메소드와 이 메소드를 통해 추가 될 `observer`의 참조들을 저장할 `observers`라는 배열을 하나 만들어준다.
 
 그리고 모델과 뷰가 인스턴스화 될 때 우리는 `registerObserver` 메소드를 통해 뷰를 모델에 등록하고 이를 통해 컨트롤러가 모델을 변경할 때 `notifyAll` 메소드를 통해 변경 상태를 알릴 수 있게 된다. 그리고 이는 `update`메소드와 함께 `observers` 전체를 호출하게 된다.
 
-```
+```text
 function Model(){
   var self = this;
   this.heading = "Hello";
@@ -55,7 +55,7 @@ function Model(){
 }
 ```
 
-```
+```javascript
 function View(controller){
     this.controller = controller;
     this.heading = document.getElementById(‘heading’);
@@ -67,7 +67,7 @@ function View(controller){
 }
 ```
 
-```
+```javascript
 function Controller(model){
     var self = this;
     this.model = model;
@@ -95,7 +95,7 @@ function Controller(model){
 }
 ```
 
-```
+```text
 참조:
 https://medium.com/@patrickackerman/the-observer-pattern-with-vanilla-javascript-8f85ea05eaa8
 https://www.hanbit.co.kr/media/channel/view.html?cms_code=CMS2276009419&cate_cd=

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[ios] In-App Receipt Fields"
-description: " "
+title: "iOS In-App Receipt Fields"
+description: ": 구매한 item의 개수. : 이 값은 transaction의 payment 프로퍼티에 저장된 SKPayment 객체의 quantity 프로퍼티와 값이 일치한다. : 구매한 아이템의 product identifier."
 date: 2021-06-11
 tags: [ios]
 comments: true
@@ -47,7 +47,7 @@ JSON Field Name: transaction_id
 JSON Field Value: string
 ```
 
-:  이 값은 tranction의 transactionIdentifer 프로퍼티와 일치한다. 
+: 이 값은 tranction의 transactionIdentifer 프로퍼티와 일치한다. 
 
 : 이전의 transaction을 복구한 transaction의 경우에는, 이 값은 original purchase transaction 의 transaction identifier 와 값이 다르다. 자동 갱신 구독 영수증의 경우에는, transaction identifier 의 새 값이 구독이 새로 갱신되거나 새로운 디바이스에서 복원됐을 때 매번 생성(generated) 된다. 
 
@@ -124,7 +124,7 @@ JSON Field Value: string, interpreted as an integer
 ```
 
 "1" - 고객이 구독을 취소한 경우 
-"2" -  청구 오류, 예를 들어, 고객의 payment가 더이상 유효하지 않는 경우
+"2" - 청구 오류, 예를 들어, 고객의 payment가 더이상 유효하지 않는 경우
 
 "3" - 고객이 최근의 가격 인상에 대해 동의하지 않는 경우
 
@@ -164,7 +164,7 @@ JSON Field Value: string
 
 : 이 키는 오직 자동 갱신 구독 영수증에만 보입니다. 이 키에 대한 value는 고객의 구독이 여전이 free trial 기간인 경우 true이고, 그렇지 않으면 false 입니다.
 
-> 주의:  영수증의 이전 구독 기간이 `is_trial_period` 또는 `is_in_intro_offer_period` 키에 대해 "true"값을 갖는 경우 사용자는 해당 구독 그룹 내에서 **무료 평가판 또는 할인 가격을 받을 수 없습니다.**(왜냐하면 무료 시험판은 단 1번밖에 할 수 없기 때문이다.)
+> 주의: 영수증의 이전 구독 기간이 `is_trial_period` 또는 `is_in_intro_offer_period` 키에 대해 "true"값을 갖는 경우 사용자는 해당 구독 그룹 내에서 **무료 평가판 또는 할인 가격을 받을 수 없습니다.**(왜냐하면 무료 시험판은 단 1번밖에 할 수 없기 때문이다.)
 
 ## Subscription Introductory Price Period
 
@@ -209,7 +209,7 @@ JSON Field Name: cancellation_reason
 JSON Field Value: string, interpreted as an Integer
 ```
 
-"1":  우리 앱의 실제적인 또는 인지된 이슈 때문에 고객이 취소한 경우
+"1": 우리 앱의 실제적인 또는 인지된 이슈 때문에 고객이 취소한 경우
 
 "0": 거래가 다른 이유 때문에 취소된 경우. 예를 들어, 고객이 **실수로** 앱을 구입한 경우
 
@@ -224,7 +224,7 @@ JSON Field Name: app_item_id
 JSON Field Value: string
 ```
 
-: 만약 너의 서버가 여러개의 어플을 서포트할 때, 너는  그들 사이에 구별하기 위해 이 값을 사용하세요.
+: 만약 너의 서버가 여러개의 어플을 서포트할 때, 너는 그들 사이에 구별하기 위해 이 값을 사용하세요.
 
 : 앱에는 프로덕션 환경에서만 식별자가 할당되므로, 테스트 환경에서 생성된 영수증에는 이 키가 없습니다.
 
@@ -268,10 +268,10 @@ JSON Field Name: auto_renew_status
 JSON Field Value: string, interpreted as an integer
 ```
 
-"1":  현재의 구독 기간 끝에 갱신이 될 것이라는 상태
+"1": 현재의 구독 기간 끝에 갱신이 될 것이라는 상태
 "0": 고객이 구독에 대한 자동 갱신을 끈(turned off) 상태
 
-:  이 키는 활성 또는 만료된 구독에 대한 자동 갱신 구독 영수증에만 존재합니다. 
+: 이 키는 활성 또는 만료된 구독에 대한 자동 갱신 구독 영수증에만 존재합니다. 
 
 이 키의 값은 고객의 구독 상태로 해석 되어서는 안됩니다. 이 값을 사용하여 앱에 대체 구독 제품 (예 : 고객이 현재 계획에서 다운 그레이드 할 수있는 하위 레벨 구독 계획)을 표시 할 수 있습니다.
 

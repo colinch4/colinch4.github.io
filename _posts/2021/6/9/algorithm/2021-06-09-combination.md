@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[알고리즘] Combination(조합)"
-description: " "
+title: "알고리즘 Combination(조합)"
+description: "조합이란 n 개의 숫자 중에서 r 개의 수를 순서 없이 뽑는 경우를 말함 ex) [1,2,3]일 때 크기가 3인 배열에서 2개를 뽑았을 때 [1, 2] [1, 3] [2, 3] 3가지의 경우가 나온다."
 date: 2021-06-09
 tags: [java]
 comments: true
@@ -16,8 +16,6 @@ share: true
 >
 > [2, 1] [3, 1] [3, 2]는 중복이라서 제거됨
 
-
-
 ## visited 이용한 조합
 
 ### 1. 백트래킹 이용하여 구현
@@ -26,8 +24,6 @@ share: true
 * start 인덱스를 기준으로 start 보다 작으면 뽑을 후보에서 제외, start보다 크면 뽑을 후보가 됨
 * visited[i]는 true가 되면 뽑음, 안 뽑으면 false
 * 다음 for 문에서는 무조건 i + 1로 시작
-
-
 
 ```java
 // 백트래킹 사용
@@ -60,16 +56,12 @@ static void combination(int[] arr, boolean[] visited, int start, int n, int r) {
 2 3 4
 ```
 
-
-
 ### 2. 재귀 이용하여 구현
 
 * depth 변수를 사용함
 * depth 변수는 현재 인덱스라고 생각하면 됨
 * 현재 인덱스를 뽑는다면 visited[depth] = true, 뽑지 않는다면 visited[depth] = false
 * depth == n 되면 모든 인덱스를 다 보았으므로 재귀 종료
-
-
 
 ```java
 // 재귀 사용
@@ -96,8 +88,6 @@ static void comb(int[] arr, boolean[] visited, int depth, int n, int r) {
 1 3 4
 2 3 4
 ```
-
-
 
 ## 리스트에 담은 조합
 
@@ -130,8 +120,6 @@ static void comb(int[] arr, boolean[] visited, int depth, int n, int r) {
 1 3 4 
 2 3 4 
 ```
-
-
 
 ### 중복 있는 조합
 
@@ -178,19 +166,10 @@ public static void combination_repetition(ArrayList<Integer> arrList, int n, int
 4 4 4 
 ```
 
-
-
-
-
-
-
 ### 문제
 
 [백준 2309](https://www.acmicpc.net/problem/2309)
 
-
-
 ### 정리된 코드
 
 [Combination Last](https://github.com/kyun9/PracticeAlgorithm/blob/master/src/Alone/Combination_Last.java)
-

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Ehcache와 Apache ActiveMQ의 연동 방법에 대해 설명해주세요."
-description: " "
+title: "Java Ehcache와 Apache ActiveMQ의 연동 방법에 대해 설명해주세요."
+description: "Ehcache는 오픈 소스 자바 기반의 인메모리 캐싱 라이브러리입니다. Apache ActiveMQ는 오픈 소스 메시징 브로커로, 분산 메시지 큐 및 토픽 기능을 제공합니다. 이 두 가지 기술을 함께 사용하여 애플리케이션의 성능과 확장성을 향상시킬 수 있습니다."
 date: 2023-11-30
 tags: [java]
 comments: true

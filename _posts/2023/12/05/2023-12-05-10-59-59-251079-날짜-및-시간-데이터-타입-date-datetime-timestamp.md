@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[sql] 날짜 및 시간 데이터 타입 (date, datetime, timestamp)"
-description: " "
+title: "SQL 날짜 및 시간 데이터 타입 (date, datetime, timestamp)"
+description: "데이터베이스에서는 날짜와 시간을 다룰 수 있는 여러 데이터 타입을 제공합니다. 이러한 데이터 타입은 날짜 및 시간 정보를 저장하고 처리하는 데 사용됩니다. 흔히 사용되는 세 가지 데이터 타입은 DATE, DATETIME, TIMESTAMP입니다."
 date: 2023-12-05
 tags: [sql]
 comments: true
@@ -31,8 +31,6 @@ share: true
 - TIMESTAMP 타입은 날짜와 시간 정보가 필요하지만, 특정 시간대에 대한 정보는 필요하지 않은 경우 사용됩니다. 또는 시간대 정보를 저장하지 않고 상대적인 시간 정보를 저장해야 할 때 유용합니다.
 
 데이터베이스 시스템에 따라 데이터 타입의 세부 사항이 다를 수 있으므로, 해당 데이터베이스의 문서를 참조하여 사용하는 것이 좋습니다.
-
-더 자세한 내용은 아래 참고 자료를 참조하시기 바랍니다.
 
 ## 참고 자료
 - [MySQL Reference Manual - Date and Time Types](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-types.html)

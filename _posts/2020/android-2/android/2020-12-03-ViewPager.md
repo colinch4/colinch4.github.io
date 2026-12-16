@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[안드로이드] ViewPager"
-description: " "
+title: "Android ViewPager"
+description: "안드로이드의 뷰 페이저는 실제로 여러 화면을 그리고 있는게 아니라, 하나의 긴 화면을 유지하고 있는 것이다. 가로 사이즈를 계산한 다음 offScreenPageLimit의값 x 가로사이즈 만큼의 뷰를 그린다."
 date: 2020-12-03
 tags: [android]
 comments: true
@@ -15,8 +15,6 @@ share: true
 가로 사이즈를 계산한 다음 offScreenPageLimit의값 x 가로사이즈 만큼의 뷰를 그린다.
 
 스크롤해서 이동할 때는 한번에 가로사이즈 만큼을 움직이게 되는데, 이 부분은 ViewPager의 ScrollToItem을 보면 destX가 가로사이즈만큼 움직인 다는 것을 알 수 있다.
-
-
 
 ### 로직순서
 
@@ -33,14 +31,12 @@ share: true
 	4. 스크롤로(터치) 이동 시에는 smoothScroll이 true이고 아닌 경우(탭레이아웃 등으로 인한 프로그래밍적인 움직임) false이다.
 3. 아이템 추가 및 삭제되는 순서
 	1. 왼쪽 스크롤 시에
-    	1. 왼쪽 아이템 추가 (FragmentTransaction에 Fragment add)
-    	2. 오른쪽 아이템 삭제 (FragmentTransaction에 Fragment Dettatch)
+ 	1. 왼쪽 아이템 추가 (FragmentTransaction에 Fragment add)
+ 	2. 오른쪽 아이템 삭제 (FragmentTransaction에 Fragment Dettatch)
 	2. 오른쪽 스크롤 시에
-   		1. 왼쪽 아이템 삭제(FragmentTransaction에 Fragment Dettatch)
-   		2. 오른쪽 아이템 추가(FragmentTransaction에 Fragment add)
+ 		1. 왼쪽 아이템 삭제(FragmentTransaction에 Fragment Dettatch)
+ 		2. 오른쪽 아이템 추가(FragmentTransaction에 Fragment add)
 
-
-   		
 ### 다음앱의 AppViewPager & FragmentPagerAdapter의 문제
 
 1. 프리로드 되는 아이템의 개수가 보여지는 Tab의 개수보다 많은 경우
@@ -48,5 +44,3 @@ share: true
 3. 이 때 Fragment는 TAG기반으로 운영되므로, 해당 태그가 존재한다면 새로 만들지 않고, 기존의 애를 Attatch해준다.
 4. 기존의 Fragment는 해당 좌표가 옛날 좌표임에 비해 보여주는 페이지는 새로운 좌표(오른쪽 혹은 왼쪽 끝부문)이므로 화면에 노출되지 않는다
 5. 단 아이템의 보여짐이나 정보는 정상적으로 나오게 된다.
- 
-

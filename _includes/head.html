@@ -8,14 +8,59 @@
   {%- if summary == '' or summary == nil -%}
     {%- assign summary = page.excerpt | strip_html | normalize_whitespace | truncate: 155 -%}
   {%- endif %}
+  {%- assign post_url = page.url | absolute_url -%}
+  {%- assign post_author = site.copyright.name | default: 'Colin' -%}
+  {%- assign post_lang = page.lang | default: 'ko' -%}
+  {%- assign post_modified = page.lastmod | default: page.date -%}
+  {%- assign post_image = page.image | default: '/assets/images/ms-icon-310x310.png' | absolute_url -%}
   <title>{{ page.title | escape }}</title>
-  <link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+  <link rel="canonical" href="{{ post_url | escape }}">
   {% if summary != '' %}<meta name="description" content="{{ summary | escape }}">{% endif %}
   <meta property="og:type" content="article">
-  {% else %}{% seo %}{% endif %}
+  <meta property="og:site_name" content="{{ site.name | escape }}">
+  <meta property="og:locale" content="{% if post_lang == 'en' %}en_US{% else %}ko_KR{% endif %}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  {% if summary != '' %}<meta property="og:description" content="{{ summary | escape }}">{% endif %}
+  <meta property="og:url" content="{{ post_url | escape }}">
+  <meta property="og:image" content="{{ post_image | escape }}">
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {% if page.lastmod %}<meta property="article:modified_time" content="{{ page.lastmod | date_to_xmlschema }}">{% endif %}
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ page.title | escape }}">
+  {% if summary != '' %}<meta name="twitter:description" content="{{ summary | escape }}">{% endif %}
+  <meta name="twitter:image" content="{{ post_image | escape }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ page.title | jsonify }},
+    {% if summary != '' %}"description": {{ summary | jsonify }},{% endif %}
+    "url": {{ post_url | jsonify }},
+    "image": {{ post_image | jsonify }},
+    "isAccessibleForFree": true,
+    "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+    "dateModified": {{ post_modified | date_to_xmlschema | jsonify }},
+    "inLanguage": {{ post_lang | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": {{ post_author | jsonify }}
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": {{ site.name | jsonify }}
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": {{ post_url | jsonify }}
+    }{% if page.tags.size > 0 %},
+    "keywords": {{ page.tags | join: ', ' | jsonify }}{% endif %}
+  }
+  </script>
+  {% else %}{% seo %}{% unless page.image %}<meta property="og:image" content="{{ '/assets/images/ms-icon-310x310.png' | absolute_url }}">{% endunless %}{% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32x32.png' | relative_url }}">
   <link rel="alternate" type="application/rss+xml" href="{{ '/feed.xml' | absolute_url }}" title="{{ site.name | escape }}">
+  <link rel="alternate" type="text/plain" href="{{ '/llms.txt' | absolute_url }}" title="LLMs.txt">
   <meta name="theme-color" content="#f7f8f5">
 
   <script data-ad-client="ca-pub-8520309069286753" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>

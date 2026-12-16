@@ -1,7 +1,8 @@
 ---
 layout: post
+lang: en
 title: "kafka partition consumer"
-description: " "
+description: "Kafka is a distributed streaming platform that allows you to publish and subscribe to streams of records."
 date: 2023-09-22
 tags: [kafka]
 comments: true
@@ -79,5 +80,3 @@ Once the consumer is assigned to the partitions, we can start consuming records 
 Consuming data from Kafka partitions in parallel allows for efficient and high-throughput processing of messages. By implementing a Kafka partition consumer, you can distribute the workload across multiple consumer instances and achieve scalability.
 
 Remember to configure the appropriate number of consumer instances based on the number of partitions in your Kafka topics to fully utilize the parallelism offered by partitions.
-
-#BigData #Kafka

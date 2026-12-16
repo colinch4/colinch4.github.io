@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Collection Framework 컬렉션 프레임워크"
-description: " "
+title: "Java Collection Framework 컬렉션 프레임워크"
+description: "널리 알려져 있는 자료구조를 이용해서 객체를 효율적으로 추가/삭제/검색 할 수 있도록 java.util 패키지에서 제공하는 인터페이스와 구현 클래스 - 배열과 비슷하게 객체를 인덱스로 관리 - 하지만 저장용량이 자동으로 추가되고 인덱스도 부여된다는 점에서 배열과 다름."
 date: 2021-06-07
 tags: [java]
 comments: true
@@ -63,6 +63,6 @@ for(int i=0; i<mylist.size(); i++) {
 
 ### Map 맵
 
-```
+```java
 
 ```

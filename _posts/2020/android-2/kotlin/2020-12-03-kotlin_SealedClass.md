@@ -1,16 +1,14 @@
 ---
 layout: post
-title: "[코틀린] SealedClass"
-description: " "
+title: "Kotlin SealedClass"
+description: "Sealed Class는 enum class의 확장판이라고 말할 수 있는데, sealed class,enum class 모두 타입을 제한하고 추상화 하는데 유용한데, 다른점이 있다면 kotlin에서 enum class는 모두 같은 타입의 변수와 같은 타입의 함수를."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
 share: true
 ---
 
-
 Sealed Class는 enum class의 확장판이라고 말할 수 있는데, sealed class,enum class 모두 타입을 제한하고 추상화 하는데 유용한데, 다른점이 있다면 kotlin에서 enum class는 모두 같은 타입의 변수와 같은 타입의 함수를 가져야하는데, sealed class는 서로다른 타입의 변수나 함수를 가질 수 있다.
-
 
 ```kotlin
 sealed class Option<out T> {
@@ -44,9 +42,7 @@ println(sayOption(some5))     // Some : 5
 println(sayOption(none))      // None
 ```
 
-
-#### 정리
-
+## 정리
 
 * Kotlin은 enum class와 sealed class는 대수적 타입이다.
 * 합 타입을 패턴매칭과 표현식으로 사용하려면 모든 타입에대해 구현을 해야한다.

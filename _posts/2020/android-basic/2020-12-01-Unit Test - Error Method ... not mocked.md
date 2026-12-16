@@ -1,17 +1,18 @@
 ---
 layout: post
-title: "[안드로이드 기초]  Unit Test - Error: Method ... not mocked"
-description: " "
+title: "안드로이드 기초 Unit Test - Error: Method ... not mocked"
+description: "테스트 코드에 Json에 관련된 무언가가 있으면 에러가 발생하며 링크를 하나 던져준다. 그리고 링크에서는 아래와 같은 코드를 추가해주라고 한다. 왜일까?"
 date: 2020-12-01
 tags: [android]
 comments: true
 share: true
 ---
 
-
 - 테스트 코드에 Json에 관련된 무언가가 있으면 에러가 발생하며 [링크](http://tools.android.com/tech-docs/unit-testing-support#TOC-Method-...-not-mocked.-)를 하나 던져준다. 그리고 링크에서는 아래와 같은 코드를 추가해주라고 한다. 왜일까?
 
 > java.lang.RuntimeException: Method put in org.json.JSONObject not mocked. See [http://g.co/androidstudio/not-mocked](http://g.co/androidstudio/not-mocked) for details.
+
+## 예제 코드
 
 ```groovy
 testOptions {
@@ -36,6 +37,5 @@ If the exceptions thrown are problematic for your tests, you can change the beha
 
 null 또는 0을 반환하게 하는 방법은 regression을 발생시킬 수 있다. Regression은 디버깅을 어렵게하고 실패한 테스트를 성공시킬지도 모른다. 그래서 이 방법은 최후의 수단으로 쓸 것.
 
-Regression이 뭔데? 내가 아는 Regression은 한 곳에서 실패한게 다른 곳에도 영향을 미치는 건데? 아하. 해당 세팅을 사용하면 어떤 메서드가 null 또는 0을 반환시켜서 실패한 테스트도 성공시켜 버리니 어디서 실패했는지를 모르게 할 수 있다는 건가? 그렇다면 최후의 수단으로 사용하는게 맞겠네. 라는 추측을 내려보게 되었다.  
-  
-참고로 안드로이드 스튜디오가 소개해주는 해당 링크에는 경고문 하나 존재하지 않으니 주의하길 바란다. 역시 모든 정보는 [안드로이드 공식 홈페이지](https://developer.android.com/training/testing/unit-testing/local-unit-tests.html#error-not-mocked)를 참고...
+Regression이 뭔데? 내가 아는 Regression은 한 곳에서 실패한게 다른 곳에도 영향을 미치는 건데? 아하. 해당 세팅을 사용하면 어떤 메서드가 null 또는 0을 반환시켜서 실패한 테스트도 성공시켜 버리니 어디서 실패했는지를 모르게 할 수 있다는 건가? 그렇다면 최후의 수단으로 사용하는게 맞겠네. 라는 추측을 내려보게 되었다. 
+참고로 안드로이드 스튜디오가 소개해주는 해당 링크에는 경고문 하나 존재하지 않으니 주의하길 바란다. 역시 모든 정보는 [안드로이드 공식 홈페이지](https://developer.android.com/training/testing/unit-testing/local-unit-tests.html#error-not-mocked)를 참고한다.

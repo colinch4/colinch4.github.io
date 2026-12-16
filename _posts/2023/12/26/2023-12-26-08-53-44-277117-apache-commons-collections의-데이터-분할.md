@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 분할"
-description: " "
+title: "Java Apache Commons Collections의 데이터 분할"
+description: "Apache Commons Collections는 Java 언어로 작성된 유용한 라이브러리 중 하나입니다. 이 라이브러리는 데이터 구조 및 컬렉션에 대한 유틸리티 메서드들을 제공하여 개발자들이 효율적으로 코드를 작성할 수 있도록 도와줍니다."
 date: 2023-12-26
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Collections는 Java 언어로 작성된 유용한 라이브러리 중 하나입니다. 이 라이브러리는 데이터 구조 및 컬렉션에 대한 유틸리티 메서드들을 제공하여 개발자들이 효율적으로 코드를 작성할 수 있도록 도와줍니다. 이번 포스트에서는 Apache Commons Collections의 `CollectionUtils` 클래스를 사용하여 데이터를 분할하는 방법에 대해 살펴보겠습니다.
+Apache Commons Collections는 Java 언어로 작성된 유용한 라이브러리 중 하나입니다. 이 라이브러리는 데이터 구조 및 컬렉션에 대한 유틸리티 메서드들을 제공하여 개발자들이 효율적으로 코드를 작성할 수 있도록 도와줍니다. 
 
 ## Apache Commons Collections 의존성 추가
 
@@ -55,16 +55,12 @@ public class DataPartitionExample {
 
 위 예제 코드에서 `numbers` 리스트는 10개의 정수를 포함하고 있습니다. `CollectionUtils.partition()` 메서드를 사용하여 이 리스트를 크기가 3인 하위 리스트들로 분할하였습니다. 분할된 결과를 출력하면 다음과 같습니다.
 
-```
+```java
 [1, 2, 3]
 [4, 5, 6]
 [7, 8, 9]
 [10]
 ```
-
-## 요약
-
-Apache Commons Collections의 `CollectionUtils` 클래스를 사용하여 데이터를 효율적으로 분할하는 방법에 대해 알아보았습니다. 이를 통해 개발자들은 복잡한 작업을 수행할 때 더욱 효율적으로 코드를 작성할 수 있게 되었습니다.
 
 ## 참고 자료
 

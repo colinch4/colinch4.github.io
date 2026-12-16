@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[howto] QR 코드와 URL 단축하기"
-description: " "
+title: "howto QR 코드와 URL 단축하기"
+description: "QR코드와 URL 단축 서비스는 URL 주소를 좀 더 접근이 편리하도록 변환하는 데 목적이 있다. QR코드는 코드에 직접 URL를 삽입할 수도 있지만, 관리목적으로 URL 단축 서비스와 동일하게 동작한다."
 date: 2021-06-17
 tags: [개발]
 comments: true

@@ -1,8 +1,12 @@
 <ul class="article-list">
   {% for post in include.posts %}
+    {%- assign item_desc = post.description | default: '' | strip -%}
     <li>
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time>
-      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      <div class="article-item">
+        <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        {% if item_desc != '' %}<p class="article-desc">{{ item_desc | truncate: 115 | escape }}</p>{% endif %}
+      </div>
     </li>
   {% endfor %}
 </ul>

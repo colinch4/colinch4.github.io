@@ -1,15 +1,16 @@
 ---
 layout: post
-title: "[안드로이드 기초] MVP부터 MVVM ViewModel과 AAC ViewModel, Databinding 고찰"
-description: " "
+title: "안드로이드 기초 MVP부터 MVVM ViewModel과 AAC ViewModel, Databinding 고찰"
+description: "MVP는 View와 Presenter가 1:1이고 결합도가 높다. Presenter에서는 View를 알고 이를 갱신하도록 유도한다. View는 Presenter로부터 View 갱신을 유도 받고, 이를 갱신한다."
 date: 2020-12-01
 tags: [android]
 comments: true
 share: true
 ---
 
-
 MVP는 View와 Presenter가 1:1이고 결합도가 높다.
+
+## 핵심 정리
 
 - Presenter에서는 View를 알고 이를 갱신하도록 유도한다.
 - View는 Presenter로부터 View 갱신을 유도 받고, 이를 갱신한다.

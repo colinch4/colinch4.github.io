@@ -1,15 +1,16 @@
 ---
 layout: post
-title: "[RxJava] Oper - Debounce"
-description: " "
+title: "RxJava Oper - Debounce"
+description: "RxBinding에 대한 정리를 하다가 생각난 김에 정리하는 Rx - Debounce 특별히 정리할 것은 없지만. debounce는 Android에서는 중복 클릭 방지 등에서 사용 되는데, 특정 시간을 정해주면(예를 들면 1초) 해당 시간동안 클릭에 대한 결과를."
 date: 2020-12-03
 tags: [java]
 comments: true
 share: true
 ---
 
-
 [RxBinding](https://github.com/sk392/TIL/blob/master/android/android_rxbinding.md)에 대한 정리를 하다가 생각난 김에 정리하는 Rx - Debounce
+
+## 핵심 정리
 
 특별히 정리할 것은 없지만. debounce는 Android에서는 중복 클릭 방지 등에서 사용 되는데, 특정 시간을 정해주면(예를 들면 1초) 해당 시간동안 클릭에 대한 결과를 전달하지 않고 대기한다.
 
@@ -17,4 +18,4 @@ share: true
 
 Debounce는 아래와 같이 동작한다
 
-![](https://user-images.githubusercontent.com/18481078/58364779-35213700-7ef4-11e9-8eb6-eedc29e31cd8.png)
+![58364779 35213700 7ef4 11e9 8eb6 eedc29e31cd8](https://user-images.githubusercontent.com/18481078/58364779-35213700-7ef4-11e9-8eb6-eedc29e31cd8.png)

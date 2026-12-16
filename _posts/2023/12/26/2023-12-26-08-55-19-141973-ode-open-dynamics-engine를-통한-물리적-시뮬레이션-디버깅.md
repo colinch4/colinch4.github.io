@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)를 통한 물리적 시뮬레이션 디버깅"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)를 통한 물리적 시뮬레이션 디버깅"
+description: "물리적 시뮬레이션은 게임 개발 및 로봇 공학 분야 등에서 중요한 역할을 합니다. ODE(Open Dynamics Engine)는 물리엔진 중 하나로, 실시간으로 물체의 운동을 계산하고 시각적인 결과를 제공합니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
 ---
 
-물리적 시뮬레이션은 게임 개발 및 로봇 공학 분야 등에서 중요한 역할을 합니다. ODE(Open Dynamics Engine)는 물리엔진 중 하나로, 실시간으로 물체의 운동을 계산하고 시각적인 결과를 제공합니다. ODE로 개발된 애플리케이션이 예상대로 동작하지 않을 때 사용할 수 있는 **디버깅** 방법을 살펴보겠습니다.
+물리적 시뮬레이션은 게임 개발 및 로봇 공학 분야 등에서 중요한 역할을 합니다. ODE(Open Dynamics Engine)는 물리엔진 중 하나로, 실시간으로 물체의 운동을 계산하고 시각적인 결과를 제공합니다. ODE로 개발된 애플리케이션이 예상대로 동작하지 않을 때 사용할 수 있는 **디버깅** 방법을 확인합니다.
 
 ## 1. 로깅과 디버깅
 
@@ -37,5 +37,3 @@ ODE를 통한 물리적 시뮬레이션 디버깅은 문제를 신속하게 해�
 
 [ODE 공식 문서](https://www.ode.org/)
 [ODE 커뮤니티 포럼](https://www.ode.org/forums/)
-
-위 자료를 참고하여 ODE를 통한 물리적 시뮬레이션 디버깅에 도움이 되시길 바랍니다.

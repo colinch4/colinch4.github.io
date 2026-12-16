@@ -1,16 +1,14 @@
 ---
 layout: post
 title: "FastAPI에서 JWT(JSON Web Token) 인증 구현하기"
-description: " "
+description: "FastAPI는 Python으로 작성된 빠르고 현대적인 웹 프레임워크입니다. 이 프레임워크를 사용하여 JWT(JSON Web Token) 기반의 인증 시스템을 구현하는 방법을 정리합니다. JWT는 웹 애플리케이션에서 사용자 인증과 권한 부여에 사용되는 인증 프로토콜입니다."
 date: 2023-09-25
 tags: [FastAPI]
 comments: true
 share: true
 ---
 
-## 서론
-
-FastAPI는 Python으로 작성된 빠르고 현대적인 웹 프레임워크입니다. 이 프레임워크를 사용하여 JWT(JSON Web Token) 기반의 인증 시스템을 구현하는 방법을 알아보겠습니다. JWT는 웹 애플리케이션에서 사용자 인증과 권한 부여에 사용되는 인증 프로토콜입니다.
+FastAPI는 Python으로 작성된 빠르고 현대적인 웹 프레임워크입니다. 이 프레임워크를 사용하여 JWT(JSON Web Token) 기반의 인증 시스템을 구현하는 방법을 정리합니다. JWT는 웹 애플리케이션에서 사용자 인증과 권한 부여에 사용되는 인증 프로토콜입니다.
 
 ## JWT란?
 
@@ -20,7 +18,7 @@ JWT는 클라이언트와 서버 간의 정보 전달을 위한 인증 방식 �
 
 먼저, `fastapi` 및 `pyjwt` 라이브러리를 설치해야 합니다:
 
-```python
+```bash
 pip install fastapi[all]
 pip install pyjwt
 ```
@@ -135,9 +133,3 @@ async def protected_route(current_user: User = Depends(get_current_user)):
     # 보호된 라우터 처리 로직 작성
     # ...
 ```
-
-## 결론
-
-FastAPI를 사용하여 JWT(JSON Web Token) 인증 시스템을 구현하는 방법을 알아보았습니다. 이를 통해 안전하고 보안성 있는 웹 애플리케이션을 구축할 수 있습니다. JWT의 강력한 기능과 FastAPI의 높은 성능을 조합하여 최신 웹 애플리케이션을 개발해 보세요. 
-
-#FastAPI #JWT #인증 #파이썬

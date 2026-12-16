@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Spring Cloud Gateway를 사용한 API 게이트웨이 구축 방법"
-description: " "
+title: "Java Spring Cloud Gateway를 사용한 API 게이트웨이 구축 방법"
+description: "API 게이트웨이는 클라이언트 요청을 받아 백엔드 마이크로서비스로 전달하는 역할을 수행하는 서버입니다. 이러한 아키텍처는 클라이언트에 대한 단일 진입점을 제공하고, 요청과 응답 전송 시 보안, 로깅, 로드 밸런싱 등 다양한 기능을 추가할 수 있습니다."
 date: 2023-11-14
 tags: [java]
 comments: true
 share: true
 ---
 
-API 게이트웨이는 클라이언트 요청을 받아 백엔드 마이크로서비스로 전달하는 역할을 수행하는 서버입니다. 이러한 아키텍처는 클라이언트에 대한 단일 진입점을 제공하고, 요청과 응답 전송 시 보안, 로깅, 로드 밸런싱 등 다양한 기능을 추가할 수 있습니다. 이 글에서는 Spring Cloud Gateway와 함께 API 게이트웨이를 구축하는 방법에 대해 알아보겠습니다.
+API 게이트웨이는 클라이언트 요청을 받아 백엔드 마이크로서비스로 전달하는 역할을 수행하는 서버입니다. 이러한 아키텍처는 클라이언트에 대한 단일 진입점을 제공하고, 요청과 응답 전송 시 보안, 로깅, 로드 밸런싱 등 다양한 기능을 추가할 수 있습니다. 
 
 ## 1. Spring Boot 프로젝트 생성
 
@@ -74,10 +74,7 @@ public class AuthenticationFilter implements GatewayFilter {
 
 모든 설정이 완료되었다면, 프로젝트를 실행하여 API 게이트웨이를 테스트할 수 있습니다. 웹 브라우저나 API 클라이언트를 사용하여 `http://localhost:8080/first/**` 또는 `http://localhost:8080/second/**` 경로로 요청을 보내볼 수 있습니다.
 
-## 결론
+## 참고 자료
 
-Spring Cloud Gateway를 사용하여 API 게이트웨이를 구축하는 방법에 대해 알아보았습니다. 게이트웨이를 통해 단일 진입점을 제공하고, 다양한 기능을 추가하여 마이크로서비스 아키텍처를 유연하고 확장 가능하게 구성할 수 있습니다. 추가적으로 Spring Cloud Netflix의 Zuul과 같은 다른 API 게이트웨이도 고려해볼만 합니다. 
-
-관련 참고 문서:
 - [Spring Cloud Gateway 공식 문서](https://cloud.spring.io/spring-cloud-gateway/reference/html/)
 - [Spring Initializr](https://start.spring.io/)

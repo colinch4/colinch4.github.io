@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)와 시뮬레이션 데이터 시각화"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)와 시뮬레이션 데이터 시각화"
+description: "Open Dynamics Engine(ODE)는 리얼 타임 시뮬레이션용으로 설계된 고성능 물리 엔진입니다. ODE를 사용하여 다양한 물리적 시뮬레이션을 구현할 수 있습니다. ODE는 다양한 종류의 물리 시뮬레이션에 사용되는 공개소프트웨어 물리 엔진입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
 ---
 
-Open Dynamics Engine(ODE)는 리얼 타임 시뮬레이션용으로 설계된 고성능 물리 엔진입니다. ODE를 사용하여 다양한 물리적 시뮬레이션을 구현할 수 있습니다. 이번 포스트에서는 ODE를 사용하여 시뮬레이션을 시각화하는 방법에 대해 알아보겠습니다.
+Open Dynamics Engine(ODE)는 리얼 타임 시뮬레이션용으로 설계된 고성능 물리 엔진입니다. ODE를 사용하여 다양한 물리적 시뮬레이션을 구현할 수 있습니다. 
 
 ## ODE란 무엇인가요?
 

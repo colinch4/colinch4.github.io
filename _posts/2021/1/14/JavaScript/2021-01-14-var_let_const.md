@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[javascript] var / let / const 비교"
-description: " "
+title: "JavaScript var / let / const 비교"
+description: "기존의 ES5까지는 변수를 선언할 때 var을 이용하여 선언하였다.(물론 var이 없어도 선언은 가능하다.) 하지만 ES6이 도입되며 var이 가지는 한계를 보완하는 let과 const 가 새로 추가되었다. 함수 기반 의 scope를 가지고 있다."
 date: 2021-01-14
 tags: [javascript]
 comments: true
@@ -38,8 +38,6 @@ console.log(i); // undefined
 // 변수 i가 count함수 안에 선언되었기 때문에 함수 밖에서 i를 호출하면 선언되지 않았다는 오류가 난다.
 ```
 
-
-
 ### 2. let
 
 **`블록`** 기반의 scope를 가지고 있다.<br>var과는 달리, hoisting이 불가능하며 한 scope 안에서 같은 이름의 변수를 중복 선언(!=재할당) 하지 못한다.
@@ -57,8 +55,6 @@ for(let i=0; i<10; i++){
 }
 console.log(i); // undefined
 ```
-
-
 
 ### 3. const
 
@@ -78,4 +74,3 @@ j = 3; // syntax error!
 ES6를 사용하여 코딩을 할 때는 특별한 경우가 아니면 `const`를 사용하는 것이 권장된다 ( for minimize mutable state! )
 
 **원시형 데이터 타입(string, number, boolean, null, undefined..)** : 값을 변경하지 않는 경우 `const` 사용<br>**참조형 데이터 타입(array, object, function)** : 되도록 `const` 사용이 권장됨. const로 선언하더라도 **멤버 값**들은 수정이 가능함. (당연하지만) 대신 원시 데이터 타입의 변수를 동일한 이름으로의 중복 선언이 되지 않음.
-

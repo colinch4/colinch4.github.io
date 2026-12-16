@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Java Apache CXF와 Apache Oozie 통합"
-description: " "
+title: "Java Apache CXF와 Apache Oozie 통합"
+description: "Apache CXF는 Java 기반의 웹 서비스 프레임워크이고, Apache Oozie는 워크플로우 및 조정 시스템입니다."
 date: 2023-11-28
 tags: [java]
 comments: true
 share: true
 ---
 
-이 블로그 포스트에서는 Java Apache CXF와 Apache Oozie를 함께 사용하여 웹 서비스를 작성하는 방법에 대해 알아보겠습니다. Apache CXF는 Java 기반의 웹 서비스 프레임워크이고, Apache Oozie는 워크플로우 및 조정 시스템입니다.
+Apache CXF는 Java 기반의 웹 서비스 프레임워크이고, Apache Oozie는 워크플로우 및 조정 시스템입니다.
 
 ## 목차
 1. [Apache CXF란?](#apache-cxf란)

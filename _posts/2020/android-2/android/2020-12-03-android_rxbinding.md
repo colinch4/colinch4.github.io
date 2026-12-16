@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[안드로이드] RxBinding"
-description: " "
+title: "Android RxBinding"
+description: "&nbsp;최근에야 알게된 벌써 버전은 3이지만 RxBinding에 대해 조금 정리해본다. RxBinding은 무려 근본이신 Jake Wharton께서 만드셨다."
 date: 2020-12-03
 tags: [android]
 comments: true
@@ -13,7 +13,6 @@ share: true
 &nbsp;최근에야 알게된 ~~벌써 버전은 3이지만~~ RxBinding에 대해 조금 정리해본다. [RxBinding](https://github.com/JakeWharton/RxBinding)은 무려 근본이신 Jake Wharton께서 만드셨다. 
 
 &nbsp;RxBinding은 RxJava와 RxAndroid를 이용해 안드로이드의 위젯이나 View에 Rx를 사용하기 쉽게 해주는 오픈소스다. 예를 들면 Button Click, SearchView QueryTextChanger 등 다양한 기능 들이 구현되어 있다.
-
 
 ### Download
 
@@ -141,7 +140,6 @@ private class ViewClickObservable(
 &nbsp;요런식으로 구현되어 있고 Observable을 구현할 때 반드시 구현해야하는 subscribeActual에서 mainThread인지 체크한 후에 반환하고 별도의 ThreadChange는 구현되어 있지 않은 것을 볼 수 있습니다. 뭔가 예상하기론 MainThread로 전환해주는 코드가 있지 않을까 했는데 아니었습니다.
 
 &nbsp;어차피 밑에 Listener를 보면 onClickListener에서 onClick이 발생하면 observer.onNext(Unit)을 해주기 때문에 들어오는 Thread는 이미 MainThread이기 때문이죠!
-
 
 ### MainThreadDisposable
 

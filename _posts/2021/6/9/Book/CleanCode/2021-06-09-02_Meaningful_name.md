@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[Clean Code] 2장 의미 있는 이름"
-description: " "
+title: "Clean Code 2장 의미 있는 이름"
+description: "Clean Code 2장 의미 있는 이름 구현 예제와 주요 동작을 정리한다. 직접적 구체적인 방법에 앞서, 전체적인 이론적 내용을 살펴보면 의도를 분명히 밝히라는 말의 뜻은 무엇일까? 작성하고자하는 변수나 함수 그리고 클래스 이름이 모두 이에 해당한다."
 date: 2021-06-09
 tags: [book]
 comments: true
 share: true
 ---
 
-```
+```text
 2장 의미 있는 이름
 들어가면서
 의도를 분명히 밝혀라

@@ -1,21 +1,18 @@
 ---
 layout: post
-title: "[코틀린] Kotlin’s hidden costs - Part.1"
-description: " "
+title: "Kotlin’s hidden costs - Part.1"
+description: "Kotlin의 숨겨진 코스트들이 뭐가 있는지 정리해보자 원작자의 글은 여기 있다. kotlin은 자바에 비해 syntactic sugar가 많이 들어가 있습니다."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
 share: true
 ---
 
-
 Kotlin의 숨겨진 코스트들이 뭐가 있는지 정리해보자 원작자의 글은 [여기](https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-1-fbb9935d9b62) 있다.
-
-
 
 #### 들어가기 앞서
 
- kotlin은 자바에 비해 syntactic sugar가 많이 들어가 있습니다. (문법에 생략이나 기능들이 많이 들어가있다는 의미) 또 'Black Magic'이 더 많이 존재하기 때문에 저가형 폰이나 옛날 기기에서는 무시할 수 없는 비용이 된다.  또  이 글은 Kotlin 1.1을 기준으로 작성되었고 JVM/ Android에 초점이 맞춰져 있습니다. 
+ kotlin은 자바에 비해 syntactic sugar가 많이 들어가 있습니다. (문법에 생략이나 기능들이 많이 들어가있다는 의미) 또 'Black Magic'이 더 많이 존재하기 때문에 저가형 폰이나 옛날 기기에서는 무시할 수 없는 비용이 된다. 또 이 글은 Kotlin 1.1을 기준으로 작성되었고 JVM/ Android에 초점이 맞춰져 있습니다. 
  
  * **Kotlin bytecode inspector** - Android Studio에서 kotlin plugin이 설치된 상태에서 show kotlin bytecode를 선택하면 kotlin -> bytecode로 전환하고 decompile을 누르면 java코드로 변환시켜서 어떤 코드로 동작하는지 알 수 있음
  * '**Magic**' - 프로그래밍에서 Magic이란 난해한 이론 지식을 기반으로 복잡한 로직으로 구성된 코드로 이해하기 어렵지만 잘 돌아가는 코드를 의미한다.
@@ -59,7 +56,7 @@ java6 JVM에서와 같이 람다식을 지원하지 않는 곳에서는 어떤�
 
  컴파일 후에 람다식의 표현은 아래와 같습니다
  
- ```java
+```java
  class MyClass$myMethod$1 implements Function1 {
    // $FF: synthetic method
    // $FF: bridge method
@@ -72,7 +69,7 @@ java6 JVM에서와 같이 람다식을 지원하지 않는 곳에서는 어떤�
       return it.delete("Customers", null, null);
    }
 }
- ```
+```
  Android Dex파일에서 함수로 컴파일 된 각 람다식은 3개에서 4개의 메서드를 추가합니다.
  
  그래도 좋은 소식이라면 Function객체가 새인스턴스가 필요할 때만 생성 된다는건데
@@ -83,12 +80,10 @@ java6 JVM에서와 같이 람다식을 지원하지 않는 곳에서는 어떤�
 다행이도 이 경우는 캡처되지 않는 람다를 사용하므로 내부 클래스가 아닌 싱글톤으로 컴파일 됩니다.
  
  
-```this.transaction(db, (Function1)MyClass$myMethod$1.INSTANCE);```
+`this.transaction(db, (Function1)MyClass$myMethod$1.INSTANCE);`
  
  
 <span style="background-color: rgba(0, 255, 0, 0.3);"> **인라인 형태가 아닌 higher-order 함수를 반복적으로 호출하면 캡처 방식으로 사용되므로 가비지 컬렉터에 큰 부담이 생길 수 있습니다.** </span>
-
-
 
 ### Boxing overhead
 
@@ -104,9 +99,7 @@ public interface Function1<in P1, out R> : Function<R> {
 
 그 말은 Function Object가 Higher-order function에 전달될 때 함수의 운풋이나 리턴값이 primitive type인 경우 ststematic boxing, unboxing이 이루어질 수 있다는 말입니다.
 
-
 그렇게 컴파일도니 람다의 결과가 Integer Object로 boxing한 것을 볼 수 있습니다. 그리고 이 코드를 호출한 코드에서는 unboxing해서 결과를 받을 것입니다.
-
 
 ### inline function to the rescue
 
@@ -157,8 +150,7 @@ class MyClass private constructor() {
 }
 ```
 
-위에 코드는 컴파일 될 때 singletone class로 구현되는데, companion object에서 각각의 field나 mothod에 접근할 때마다 getter 와 setter method가 생성된다. 요렇게만 보면 무슨 말인지 이해할 수 없다 ~~(아니면 천재)~~  아래와 같이 코드에 따라 변화되는 kotlin코드와 Decompile된 코드를 정리해봤다.
-
+위에 코드는 컴파일 될 때 singletone class로 구현되는데, companion object에서 각각의 field나 mothod에 접근할 때마다 getter 와 setter method가 생성된다. 요렇게만 보면 무슨 말인지 이해할 수 없다 ~~(아니면 천재)~~ 아래와 같이 코드에 따라 변화되는 kotlin코드와 Decompile된 코드를 정리해봤다.
 
 ```kotlin
 //example 1
@@ -175,7 +167,6 @@ class MyClass private constructor() {
 
 ```java
 //example decompile java
-
 
 public final class MyClass {
    private int hello;
@@ -205,7 +196,6 @@ public final class MyClass {
    }
 }
 
-
 ```
 
 ```kotlin
@@ -221,10 +211,8 @@ class MyClass {
 }
 ```
 
-
 ```java
 //example decompile java
-
 
 public final class MyClass {
    private int hello;
@@ -247,11 +235,9 @@ public final class MyClass {
    }
 }
 
-
 ```
 
-위처럼 ```MyClass private constructor()``` 를제거하고 public으로 전환하면 불필요한 synthetic getter / setter가 생성되지 않는 것을 볼 수 있다.  
-
+위처럼 ```MyClass private constructor()``` 를제거하고 public으로 전환하면 불필요한 synthetic getter / setter가 생성되지 않는 것을 볼 수 있다. 
 
 ### Accessing constants decleared in a companion object
 

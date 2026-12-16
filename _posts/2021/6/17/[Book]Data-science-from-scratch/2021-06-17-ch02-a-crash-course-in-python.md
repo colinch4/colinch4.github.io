@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[파이썬 속성 강좌] 기본기"
-description: " "
+title: "파이썬 속성 강좌 기본기"
+description: "초심자가 처음보고 이해하기엔 무리가 있겠지만, 단시간(1시간이내)에 파이썬을 실용적인 수준까지 쓸 수 있도록 안내하고 있다. 아나콘다 배포판을 이용하자. 파이썬의 교리 같은 것인데, 를 하면 볼 수 있다. 기본적으로 단순하게, 그리고 작동하는 데 집중하길 권하고 있다."
 date: 2021-06-17
 tags: [book]
 comments: true
@@ -93,7 +93,7 @@ from collections import defaultdict, Counter
 
 ### 정렬
 
-```sorted()``` 함수 혹은 ```list_a.sort()```와 같이 쓸 수 있다. 전자는 새로운 객체를 돌려주지만, 후자는 객체 내용을 바꾼다.
+`sorted()` 함수 혹은 `list_a.sort()`와 같이 쓸 수 있다. 전자는 새로운 객체를 돌려주지만, 후자는 객체 내용을 바꾼다.
 
 ### List Comprehension
 
@@ -110,7 +110,7 @@ from collections import defaultdict, Counter
 
 ### 난수 생성
 
-```rand()``` 함수를 이용할 수 있다. 시드를 지정하면, 동일한 난수를 생성할 수 있다.
+`rand()` 함수를 이용할 수 있다. 시드를 지정하면, 동일한 난수를 생성할 수 있다.
 
 ### 정규표현식
 
@@ -130,7 +130,7 @@ from collections import defaultdict, Counter
 
 ### zip과 unpacking
 
-```zip```는 인자로 주어진 가장 짧은 리스트의 항목 수 길이만큼의 새로운 리스트를 만들어 주는데, 주어진 항목의 서로 매칭해서 리스트를 만든다. 양쪽 지퍼를 매칭해서 잠그는 것을 연상하면 쉽다.
+`zip`는 인자로 주어진 가장 짧은 리스트의 항목 수 길이만큼의 새로운 리스트를 만들어 주는데, 주어진 항목의 서로 매칭해서 리스트를 만든다. 양쪽 지퍼를 매칭해서 잠그는 것을 연상하면 쉽다.
 
 ### args와 kwargs
 

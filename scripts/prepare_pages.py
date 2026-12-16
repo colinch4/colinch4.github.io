@@ -25,8 +25,105 @@ VERIFY_FILES = (
     "naver9d97b8790e284bb39bb317703205f5a6.html",
     "naver9e97494c13fdc3944c3062b3771c0a0b.html",
     "yandex_fa64896c23573eb4.html",
+    "983770a4da210cacfe140edcc897e568.txt",
 )
-PUBLIC_PAGES = ("/", "/archive/", "/tags/", "/about/")
+PUBLIC_PAGES = (
+    "/",
+    "/topics/",
+    "/topics/python/",
+    "/topics/javascript/",
+    "/topics/java/",
+    "/topics/flutter/",
+    "/topics/android/",
+    "/topics/ios/",
+    "/topics/systems/",
+    "/topics/infra/",
+    "/archive/",
+    "/tags/",
+    "/about/",
+)
+TOPIC_PAGE_SIZE = 48
+TOPICS = (
+    (
+        "python",
+        "Python · 데이터 · 자동화",
+        "Python 문법, 데이터 시각화, 자동화, NLP·머신러닝 실전 가이드를 모았다.",
+        {
+            "python", "파이썬", "matplotlib", "moviepy", "pydub", "pyautogui", "pygame",
+            "selenium", "keras", "pandas", "numpy", "scipy", "seaborn", "fastapi",
+            "django", "flask", "tkinter", "pypdf", "pypdf2", "konlpy", "python-pptx",
+            "머신러닝", "딥러닝", "nlp", "labelimg", "anaconda", "ffmpeg", "generator",
+            "list-comprehension", "for-else", "regex", "venv",
+        },
+        ("python", "파이썬", "matplotlib", "moviepy", "pandas", "numpy", "selenium", "tkinter", "pypdf", "konlpy", "pygame", "keras", "scipy", "seaborn", "fastapi", "django"),
+    ),
+    (
+        "javascript",
+        "JavaScript · TypeScript · 웹",
+        "JavaScript, TypeScript, React, Node.js, HTML/CSS 프론트엔드·웹 개발 노트다.",
+        {
+            "javascript", "js", "typescript", "ts", "react", "angular", "vue", "vue.js",
+            "nodejs", "node.js", "jquery", "chartjs", "html", "css", "webpack", "json",
+            "print", "security", "phaser",
+        },
+        ("javascript", "자바스크립트", "typescript", "react", "angular", "vue", "node.js", "jquery", "chart.js", "css", "html"),
+    ),
+    (
+        "java",
+        "Java · Spring · 백엔드",
+        "Java 핵심 문법, Spring·MyBatis·Kafka·PDFBox 백엔드 구현과 오류 해결 기록이다.",
+        {
+            "java", "자바", "spring", "springboot", "스프링", "mybatis", "kafka",
+            "pdfbox", "commons-vfs", "rxjava", "effective-java",
+        },
+        ("java", "자바", "spring", "스프링", "mybatis", "kafka", "pdfbox"),
+    ),
+    (
+        "flutter",
+        "Flutter · Dart",
+        "Flutter 위젯, 상태·네이티브 플러그인, Dart 문법과 앱 구현 문제 해결 노트다.",
+        {"flutter", "플러터", "dart", "다트", "nfc"},
+        ("flutter", "플러터", "dart"),
+    ),
+    (
+        "android",
+        "Android · Kotlin",
+        "Android 앱 생명주기, 권한, WakeLock, Kotlin 및 RxAndroid 실전 정리다.",
+        {"android", "안드로이드", "kotlin", "코틀린", "rxandroid"},
+        ("android", "안드로이드", "kotlin", "코틀린", "rxandroid"),
+    ),
+    (
+        "ios",
+        "iOS · Swift",
+        "iOS 앱 개발, Swift 문법, UIKit·SwiftUI·인증 및 저장소 처리 가이드다.",
+        {"ios", "swift", "swiftui", "uikit", "authentication"},
+        ("ios", "swift", "uikit", "swiftui"),
+    ),
+    (
+        "systems",
+        "C · C++ · Go · 기타 언어",
+        "C, C++, C#, Go, Rust, PHP, Ruby, Clojure, Elixir, Perl, R 언어별 노트다.",
+        {
+            "c", "c언어", "c++", "cpp", "c#", "csharp", "go", "golang", "rust", "php",
+            "ruby", "clojure", "elixir", "perl", "r", "r언어", "rlang", "concurrency",
+        },
+        ("c++", "c#", "c언어", "golang", "rust", "php", "ruby", "clojure", "elixir", "perl"),
+    ),
+    (
+        "infra",
+        "Linux · DB · 네트워크 · 도구",
+        "Linux, Shell, SQL, Docker, Git, 네트워크, CS·개발 용어 정리다.",
+        {
+            "linux", "리눅스", "shell", "bash", "sql", "mysql", "postgresql", "redis",
+            "dynamodb", "database", "데이터베이스", "nosql", "docker", "kubernetes",
+            "aws", "cloud", "devops", "monitoring", "serverless", "message-queue",
+            "git", "sourcetree", "network", "rest-api", "socket", "nginx", "cs", "os",
+            "oop", "blockchain", "개발", "용어정리", "기획", "career", "book",
+        },
+        ("linux", "리눅스", "docker", "도커", "git", "소스트리", "sql", "mysql", "postgres", "redis", "네트워크", "소켓", "nginx", "aws"),
+    ),
+)
+TOPIC_BY_SLUG = {slug: (name, desc) for slug, name, desc, _, _ in TOPICS}
 RESTORED_POST = "/2021-05-31/컴퓨터-시스템-구조/"
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 TITLE = re.compile(r"<title(?:[\s>])", re.I)
@@ -83,23 +180,83 @@ def xml(kind, entries):
 
 
 def write_sitemaps(directory, groups):
-    files = [("/sitemap-pages.xml", None)]
-    write(directory, files[0][0], xml("urlset", [(path, None) for path in PUBLIC_PAGES]))
+    all_lastmods = [post["lastmod"] for posts in groups.values() for post in posts if post["indexable"] and post.get("lastmod")]
+    site_lastmod = max(all_lastmods) if all_lastmods else None
+    files = [("/sitemap-pages.xml", site_lastmod)]
+    write(directory, files[0][0], xml("urlset", [(path, site_lastmod) for path in PUBLIC_PAGES]))
     for month, posts in groups.items():
         entries = [(post["url"], post["lastmod"]) for post in posts if post["indexable"]]
         for offset in range(0, len(entries), SITEMAP_URL_LIMIT):
+            chunk = entries[offset:offset + SITEMAP_URL_LIMIT]
             number = offset // SITEMAP_URL_LIMIT + 1
             path = f"/sitemap-{month}-{number}.xml"
-            data = xml("urlset", entries[offset:offset + SITEMAP_URL_LIMIT])
+            data = xml("urlset", chunk)
             if len(data.encode("utf-8")) > SITEMAP_BYTE_LIMIT:
                 raise ValueError(f"Sitemap is too large: {path}")
             write(directory, path, data)
-            files.append((path, None))
+            chunk_lastmod = max((lm for _, lm in chunk if lm), default=None)
+            files.append((path, chunk_lastmod))
     index = xml("sitemapindex", files)
     write(directory, "/sitemap_index.xml", index)
     write(directory, "/sitemap.xml", index)
     for number in range(1, 5):
         write(directory, f"/sitemap_{number}.xml", index)
+
+
+def write_llms_txt(directory, posts):
+    """Generate /llms.txt following the llmstxt.org convention for AI search & retrieval."""
+    indexable = [p for p in posts if p["indexable"]]
+    tag_counts = defaultdict(int)
+    for p in indexable:
+        for t in p.get("tags") or []:
+            tag_counts[str(t).strip().lower()] += 1
+    top_tags = [tag for tag, _ in sorted(tag_counts.items(), key=lambda x: (-x[1], x[0]))[:20]]
+
+    # Featured: recently curated/updated posts (sorted by lastmod desc, then date desc)
+    featured = sorted(
+        [p for p in indexable if p.get("lastmod", "") >= "2026-01-01" or p.get("date", "") >= "2026-01-01"],
+        key=lambda p: (p.get("lastmod", ""), p.get("date", ""), p["url"]),
+        reverse=True,
+    )[:60]
+
+    lines = [
+        "# Colin's Blog",
+        "",
+        "> Flutter, Python, JavaScript, Java, Android, iOS, Docker, 백엔드 및 CS 개발 실전 노트를 정리하는 기술 블로그다. 각 글은 핵심 결론과 실행·비교 기준, 공식 문서 출처를 함께 제공한다.",
+        "",
+        f"- Site: {ORIGIN}/",
+        f"- Total Published Guides: {len(indexable):,}",
+        f"- Primary Languages: Korean (ko), English (en)",
+        f"- Sitemap Index: {ORIGIN}/sitemap_index.xml",
+        f"- RSS Feed: {ORIGIN}/feed.xml",
+        "",
+        "## Core Navigation",
+        "",
+        f"- [홈 (최근 게시글)]({ORIGIN}/): 최신 검증 개발 가이드 목록",
+        f"- [주제별 허브 (Topics)]({ORIGIN}/topics/): 8개 핵심 기술 주제별 분류 (Python, JavaScript, Java, Flutter, Android, iOS, 언어, 인프라/DB)",
+        f"- [전체 글 검색 (Archive)]({ORIGIN}/archive/): 키워드·태그·게시 월별 전체 글 검색",
+        f"- [태그 디렉터리]({ORIGIN}/tags/): 주요 주제 태그 ({', '.join(top_tags)})",
+        f"- [블로그 소개]({ORIGIN}/about/): 블로그 안내 및 연락처",
+        "",
+        "## Verified & Recently Updated Guides",
+        "",
+    ]
+    for p in featured:
+        url = ORIGIN + unquote(p["url"])
+        desc = (p.get("description") or "").replace("\n", " ").strip()
+        suffix = f": {desc}" if desc else ""
+        lines.append(f"- [{p['title']}]({url}){suffix}")
+
+    lines.extend([
+        "",
+        "## Optional",
+        "",
+        f"- [Sitemap Index]({ORIGIN}/sitemap_index.xml): 월별 전체 게시물 URL 색인",
+        f"- [RSS 2.0 Feed]({ORIGIN}/feed.xml): 최신 50개 게시물 피드",
+        f"- [Alternate RSS Feed]({ORIGIN}/rss.xml): 최신 50개 게시물 피드 (호환 경로)",
+        "",
+    ])
+    write(directory, "/llms.txt", "\n".join(lines))
 
 
 def archive_template(directory):
@@ -117,14 +274,186 @@ def date_label(date):
     return date.replace("-", ".")
 
 
-def archive_page(directory, outline, url, title, content):
+def archive_page(directory, outline, url, title, content, description=None):
     header, rest = outline.split("<main ", 1)
     _, footer = rest.split("</main>", 1)
     header = re.sub(r"<title>[^<]*</title>", f"<title>{escape(title)} | Colin’s Blog</title>", header, count=1)
     header = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda match: match[1] + escape(title), header)
+    if description:
+        header = re.sub(r'(<meta name="description" content=")[^"]*', lambda match: match[1] + escape(description), header)
+        header = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda match: match[1] + escape(description), header)
     header = re.sub(r'<script type="application/ld\+json">.*?</script>', '', header, flags=re.S)
     header = header.replace(f'{ORIGIN}/archive/', ORIGIN + url)
     write(directory, url, header + f'<main id="content" class="shell" tabindex="-1"><h1>{escape(title)}</h1>{content}</main>' + footer)
+
+
+def classify_topic(post):
+    tags = {str(t).strip().lower() for t in (post.get("tags") or []) if str(t).strip()}
+    for slug, _, _, tag_set, _ in TOPICS:
+        if tags & tag_set:
+            return slug
+    title_low = post.get("title", "").lower()
+    for slug, _, _, _, keywords in TOPICS:
+        if any(k in title_low for k in keywords):
+            return slug
+    return "infra"
+
+
+def render_article_items(articles):
+    items = []
+    for post in articles:
+        url = escape(unquote(post["url"]), quote=True)
+        title = escape(post["title"])
+        date = escape(date_label(post["date"]))
+        desc = (post.get("description") or "").strip()
+        desc_html = f'<p class="article-desc">{escape(desc[:115])}</p>' if desc else ""
+        items.append(
+            f'<li><time datetime="{escape(post["date"])}">{date}</time>'
+            f'<div class="article-item"><a href="{url}">{title}</a>{desc_html}</div></li>'
+        )
+    return f'<ul class="article-list">{"".join(items)}</ul>'
+
+
+def write_topics(directory, outline, posts):
+    by_topic = defaultdict(list)
+    for post in posts:
+        if post["indexable"]:
+            by_topic[classify_topic(post)].append(post)
+
+    cards = []
+    for slug, name, desc, _, _ in TOPICS:
+        articles = by_topic.get(slug, [])
+        articles.sort(key=lambda p: (p.get("lastmod", ""), p.get("date", ""), p["url"]), reverse=True)
+        cards.append(
+            f'<li><a href="/topics/{slug}/"><strong>{escape(name)}</strong>'
+            f'<span>{len(articles):,}개 글 · {escape(desc)}</span></a></li>'
+        )
+
+        featured = [p for p in articles if p.get("lastmod", "") >= "2026-01-01" or p.get("date", "") >= "2026-01-01"][:12]
+        page_count = max(1, (len(articles) + TOPIC_PAGE_SIZE - 1) // TOPIC_PAGE_SIZE)
+        for page_num in range(1, page_count + 1):
+            offset = (page_num - 1) * TOPIC_PAGE_SIZE
+            chunk = articles[offset:offset + TOPIC_PAGE_SIZE]
+            url = f"/topics/{slug}/" if page_num == 1 else f"/topics/{slug}/{page_num}/"
+            page_title = name if page_num == 1 else f"{name} · {page_num}페이지"
+            parts = [
+                f'<p class="topic-lead">{escape(desc)} 총 {len(articles):,}개 글이 정리되어 있다. '
+                f'<a href="/topics/">전체 주제</a> · <a href="/archive/">키워드 검색</a></p>'
+            ]
+            if page_num == 1 and featured:
+                parts.append(f'<section class="home-section"><h2>추천 · 검증 가이드</h2>{render_article_items(featured)}</section>')
+            if page_count > 1:
+                nav_links = []
+                if page_num > 1:
+                    prev_url = f"/topics/{slug}/" if page_num == 2 else f"/topics/{slug}/{page_num - 1}/"
+                    nav_links.append(f'<a rel="prev" href="{prev_url}">이전 페이지</a>')
+                nav_links.append(f'<span>{page_num} / {page_count}</span>')
+                if page_num < page_count:
+                    nav_links.append(f'<a rel="next" href="/topics/{slug}/{page_num + 1}/">다음 페이지</a>')
+                pager = f'<nav class="pagination" aria-label="주제 글 목록 페이지">{"".join(nav_links)}</nav>'
+            else:
+                pager = ""
+            parts.append(f'<section class="home-section"><h2>전체 글</h2>{render_article_items(chunk)}{pager}</section>')
+            archive_page(directory, outline, url, page_title, "".join(parts), description=desc)
+
+    hub_content = (
+        '<p class="topic-lead">관심 있는 기술 주제를 선택하면 대표 검증 가이드와 전체 글 목록을 한 번에 볼 수 있다.</p>'
+        f'<ul class="topic-grid topic-grid-wide">{"".join(cards)}</ul>'
+    )
+    archive_page(
+        directory,
+        outline,
+        "/topics/",
+        "주제별 가이드",
+        hub_content,
+        description="Python, JavaScript, Java, Flutter, Android, iOS, 시스템 언어, Linux/DB 주제별로 Colin's Blog 글을 탐색한다.",
+    )
+
+
+def enrich_posts(directory, posts):
+    """Inject static HTML breadcrumbs (+ BreadcrumbList JSON-LD) and related posts into rendered post HTML."""
+    indexable = [p for p in posts if p["indexable"]]
+    by_tag = defaultdict(list)
+    by_topic = defaultdict(list)
+    for p in indexable:
+        topic = classify_topic(p)
+        by_topic[topic].append(p)
+        for t in p.get("tags") or []:
+            key = str(t).strip().lower()
+            if key:
+                by_tag[key].append(p)
+
+    # Sort pools: curated/updated first, then recent date
+    sort_key = lambda p: (1 if (p.get("lastmod", "") >= "2026-01-01" or p.get("date", "") >= "2026-01-01") else 0, p.get("lastmod", ""), p.get("date", ""))
+    for pool in by_tag.values():
+        pool.sort(key=sort_key, reverse=True)
+    for pool in by_topic.values():
+        pool.sort(key=sort_key, reverse=True)
+
+    for post in posts:
+        path = output_path(directory, post["url"])
+        html = path.read_text(encoding="utf-8")
+        if "<!-- post-breadcrumb -->" not in html and "<!-- post-related -->" not in html:
+            continue
+
+        topic = classify_topic(post)
+        topic_name = TOPIC_BY_SLUG[topic][0]
+        topic_url = f"/topics/{topic}/"
+        post_url_full = ORIGIN + post["url"]
+
+        bc_ld = json.dumps({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "홈", "item": ORIGIN + "/"},
+                {"@type": "ListItem", "position": 2, "name": topic_name, "item": ORIGIN + topic_url},
+                {"@type": "ListItem", "position": 3, "name": post["title"], "item": post_url_full},
+            ],
+        }, ensure_ascii=False).replace("</", "<\\/")
+        bc_html = (
+            f'<nav class="breadcrumb" aria-label="현재 위치">'
+            f'<a href="/">홈</a><span aria-hidden="true">›</span>'
+            f'<a href="{topic_url}">{escape(topic_name)}</a>'
+            f'</nav><script type="application/ld+json">{bc_ld}</script>'
+        )
+
+        # Pick up to 6 diverse indexable related posts
+        related = []
+        seen_urls = {post["url"]}
+        post_tags = [str(t).strip().lower() for t in (post.get("tags") or []) if str(t).strip()]
+        # Prefer specific tags (smaller pools first) before broad topic pool
+        post_tags.sort(key=lambda t: len(by_tag.get(t, [])))
+        for t in post_tags:
+            for cand in by_tag.get(t, [])[:24]:
+                if cand["url"] not in seen_urls:
+                    related.append(cand)
+                    seen_urls.add(cand["url"])
+                    if len(related) >= 6:
+                        break
+            if len(related) >= 6:
+                break
+        if len(related) < 6:
+            for cand in by_topic.get(topic, [])[:30]:
+                if cand["url"] not in seen_urls:
+                    related.append(cand)
+                    seen_urls.add(cand["url"])
+                    if len(related) >= 6:
+                        break
+
+        if related:
+            rel_html = (
+                f'<section class="related-posts" aria-label="관련 글">'
+                f'<div class="section-head"><h2>함께 읽을 {escape(topic_name)} 글</h2>'
+                f'<a href="{topic_url}">전체 보기 →</a></div>'
+                f'{render_article_items(related)}'
+                f'</section>'
+            )
+        else:
+            rel_html = ""
+
+        html = html.replace("<!-- post-breadcrumb -->", bc_html, 1)
+        html = html.replace("<!-- post-related -->", rel_html, 1)
+        path.write_text(html, encoding="utf-8")
 
 
 def write_archive(directory, groups):
@@ -157,8 +486,22 @@ def write_archive(directory, groups):
                              f'<ul class="archive-links">{links}</ul>')
         archive_page(directory, outline, month_url, f"{date_label(month)} 게시글",
                      f'<p><a href="/archive/">모든 게시 월</a></p><ul class="pills">{"".join(day_links)}</ul>')
-        search_rows = [{"title": post["title"], "url": unquote(post["url"]),
-                        "date": post["date"], "tags": post["tags"]} for post in posts]
+        search_rows = []
+        for post in posts:
+            row = {
+                "title": post["title"],
+                "url": unquote(post["url"]),
+                "date": post["date"],
+                "tags": post["tags"],
+            }
+            desc = (post.get("description") or "").strip()
+            if desc:
+                row["desc"] = desc[:120]
+            if post.get("lastmod") and post["lastmod"] != post["date"]:
+                row["lastmod"] = post["lastmod"]
+            if not post["indexable"]:
+                row["ni"] = 1
+            search_rows.append(row)
         write(directory, f"/archive/search-{month}.json",
               json.dumps(search_rows, ensure_ascii=False, separators=(",", ":")))
     navigation = f'<section><h2>게시 월별로 보기</h2><ul class="pills">{"".join(months)}</ul></section>'
@@ -258,6 +601,8 @@ def verify(directory, posts, live, redirects, removed):
         content = output_path(directory, path).read_text(encoding="utf-8")
         if "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js" not in content:
             raise ValueError(f"Missing AdSense loader at {path}")
+    if not (directory / "llms.txt").is_file():
+        raise ValueError("Missing generated /llms.txt file")
     intermediate = directory / "archive/posts.json"
     size = sum(path.stat().st_size for path in directory.rglob("*") if path != intermediate and path.is_file())
     print(f"Verified {len(public):,} posts and {len(expected):,} sitemap entries; {size:,} bytes")
@@ -280,7 +625,11 @@ def main():
     for post in posts:
         groups[post["date"][:7]].append(post)
     write_sitemaps(directory, groups)
+    write_llms_txt(directory, posts)
+    outline = archive_template(directory)
+    write_topics(directory, outline, posts)
     write_archive(directory, groups)
+    enrich_posts(directory, posts)
     redirects = write_post_redirects(directory, posts)
     removed = verify_post_removals(directory, posts, redirects)
     live = production_posts() if args.compare_live else set()

@@ -1,15 +1,14 @@
 ---
 layout: post
-title: "[AWS] services - Amazon Simple Queue Service(SQS)"
-description: " "
+title: "AWS services - Amazon Simple Queue Service(SQS)"
+description: "마이크로 서비스, 분산 시스템 및 서버리스 애플리케이션을 쉽게 분리하고 확장할 수 있게 해주는 완전관리형 메시지 대기열 서비스 + 보안 - Amazon SQS 대기열로 메시지 수신을 제어 >>서버 측 암호화(SSE) 는 AWS Key Management."
 date: 2021-11-18
 tags: [aws]
 comments: true
 share: true
 ---
 
-
-### Amazon Simple Queue Service(SQS)
+## Amazon Simple Queue Service(SQS)
 
  마이크로 서비스, 분산 시스템 및 서버리스 애플리케이션을 쉽게 분리하고 확장할 수 있게 해주는 완전관리형 메시지 대기열 서비스
 

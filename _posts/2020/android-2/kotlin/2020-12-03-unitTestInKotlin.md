@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[코틀린] Mockito"
-description: " "
+title: "Kotlin Mockito"
+description: "의존성에 jUnit을 추가해야합니다. 프로젝트를 만들 때 이미 기본적으로 포함되어있을 가능성이 있습니다. 나중에 사용할 것이므로 Mockito도 추가 할 것입니다."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
@@ -49,7 +49,6 @@ class MyTest {
 ```
 
 보시다시피 Java에서 익숙한 것과 매우 유사합니다.
-
 
 #### Mockito 사용 방법
 Kotlin의 Mockito는 다른 라이브러리와 마찬가지로 사용할 수 있지만 해결해야 할 몇 가지 문제를 발견 할 수 있습니다.

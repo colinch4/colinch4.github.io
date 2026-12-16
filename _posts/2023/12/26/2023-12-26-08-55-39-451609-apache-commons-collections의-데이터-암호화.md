@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 암호화"
-description: " "
+title: "Java Apache Commons Collections의 데이터 암호화"
+description: "Apache Commons Collections는 Java 언어를 사용하여 데이터 처리 및 자료구조 조작을 위한 라이브러리입니다. 이 라이브러리는 다양한 유용한 기능들을 제공하며, 데이터 암호화 또한 이 중 하나입니다."
 date: 2023-12-26
 tags: [java]
 comments: true

@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[디자인패턴] 9. 옵저버 패턴 ( Observer Pattern )"
-description: " "
+title: "디자인패턴 9. 옵저버 패턴 ( Observer Pattern )"
+description: "옵서버 패턴은 데이터의 변경이 발생했을 경우 상대 클래스나 객체에 의존하지 않으면서 데이터 변경을 통보하고자 할 때 유용하다. 예를 들어 새로운 파일이 추가되거나, 기존 파일이 삭제되었을 때 탐색기는 이를 즉시 표시할 필요가 있다."
 date: 2020-04-01
 tags: [디자인패턴]
 comments: true
 share: true
 ---
-
 
 ## 1. 옵서버 패턴이란?
 
@@ -137,7 +136,7 @@ public class Client {
 }
 ```
 
-```
+```text
 adding 10
 List of 3 entries 
 10
@@ -246,7 +245,7 @@ public class Client {
 }
 ```
 
-```
+```text
 adding 10
 Min : 10, Max : 10
 adding 20
@@ -381,7 +380,7 @@ public class Client {
 }
 ```
 
-```
+```text
 adding 10
 List of 3 entries 
 10
@@ -612,7 +611,7 @@ public class Client {
 }
 ```
 
-```
+```text
 adding 10
 List of 3 entries 
 10
@@ -744,7 +743,7 @@ public class Client {
 }
 ```
 
-```
+```text
 adding 10
 List of 3 entries 
 10

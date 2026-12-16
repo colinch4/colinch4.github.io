@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[web] 색깔 겹치기"
-description: " "
+title: "web 색깔 겹치기"
+description: "여러가지 색깔의 레이어를 중첩하여 보여줄 필요가 있었다. 그래서 색을 더하려고 했는데, 생각처럼 딱 떨어지는 결과가 나오지는 않는다."
 date: 2021-06-17
 tags: [web]
 comments: true
 share: true
 ---
-
 
 ## 색깔 겹치기
 

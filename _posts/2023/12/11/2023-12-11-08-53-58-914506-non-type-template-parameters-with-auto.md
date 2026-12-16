@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "[c++] Non-type template parameters with auto"
-description: " "
+lang: en
+title: "C++ Non-type template parameters with auto"
+description: "In C++, non-type template parameters allow you to pass values as template arguments."
 date: 2023-12-11
 tags: [c++]
 comments: true
@@ -53,10 +54,6 @@ public:
 ```
 In this example, the size of the array is specified as a non-type template parameter using the auto keyword, allowing the array class to be instantiated with various sizes without explicitly specifying the data type.
 
-## Conclusion
+## 참고 자료
 
-In conclusion, the introduction of the auto keyword for non-type template parameters in C++17 simplifies the handling of template classes and functions by allowing the type of the parameter to be deduced from the provided argument. This can lead to cleaner and more concise code, as well as greater flexibility in the use of non-type template parameters.
-
-For further details, you can refer to the [C++ reference documentation](https://en.cppreference.com/w/cpp/language/auto).
-
-Now that you have learned about using auto in non-type template parameters, you can take advantage of this powerful feature to enhance your C++ template programming.
+- [C++ reference documentation](https://en.cppreference.com/w/cpp/language/auto)

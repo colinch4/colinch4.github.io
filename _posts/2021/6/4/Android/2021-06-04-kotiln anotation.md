@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[android] Kotlin에서 자주 사용하는 annotation 정리"
-description: " "
+title: "Android Kotlin에서 자주 사용하는 annotation 정리"
+description: "@JvmName은 코틀린을 바이트코드로 변환할 때 JVM 시그니쳐를 변경할 때 사용합니다. 즉, 자바에서 호출되는 코틀린 함수의 이름이 변경된다는 의미입니다. 다음 코드를 보시면 @JvmName을 왜 사용하는지 알 수 있습니다."
 date: 2021-06-04
 tags: [android]
 comments: true
@@ -15,8 +15,6 @@ share: true
 - @JvmField
 - @Throws
 - @JvmOverloads
-
-
 
 ## @JvmName
 
@@ -97,7 +95,7 @@ KotlinKt.fooListInt(listInt);
 
 ## @JvmStatic
 
-`@JvmStatic`은 static 변수의 get/set 함수를 자동으로 만들라는 의미입니다. 예제로 알아보겠습니다.
+`@JvmStatic`은 static 변수의 get/set 함수를 자동으로 만들라는 의미입니다. 예제로 정리합니다.
 
 다음 Bar 클래스는 barSize라는 변수를 `companion object`에 선언함으로써, 전역변수를 만들었습니다.
 
@@ -359,10 +357,6 @@ public final class Bar {
 ```
 
 정리하면, `@JvmOverloads`는 오버로딩 메소드를 자동 생성해주는 annotation입니다. 코틀린 코드만 사용하면 사용할 필요가 없는 annotation입니다. 자바에서 코틀린 코드를 사용할 때 코틀린의 [기본인자](https://codechacha.com/ko/kotlin-default-arguments/) 개념을 적용하기 위해 사용되는 것입니다.
-
-## 정리
-
-코틀린에서 자주 사용되는 annotaiton들을 알아보았습니다. 코틀린만 사용하면 자주 사용되지 않겠지만 코틀린이 JVM에서 동작하고 자바와 함께 사용되는 경우가 많기 때문에 이런 annotation들이 자주 보입니다. 이런 annotaiton들을 알고 있다면 자바와 코틀린을 함께 사용하는데 도움이 될 수 있습니다.
 
 ## 참고
 

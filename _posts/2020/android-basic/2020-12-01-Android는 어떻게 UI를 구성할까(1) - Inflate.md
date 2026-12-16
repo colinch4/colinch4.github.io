@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "[안드로이드 기초] Android는 어떻게 UI를 구성할까?(1) - Inflate"
-description: " "
+title: "안드로이드 기초 Android는 어떻게 UI를 구성할까?(1) - Inflate"
+description: "여태까지 안드로이드 UI를 구성하는데 크게 고민하지 않고 XML을 그리고 setContentView함수를 통해 불러오기만 했었다. 안드로이드 시스템은 어떻게 XML을 실제로 그려낼 수 있을까? 지금부터 파헤쳐본다."
 date: 2020-12-01
 tags: [android]
 comments: true
 share: true
 ---
-
-
 
 여태까지 안드로이드 UI를 구성하는데 크게 고민하지 않고 XML을 그리고 setContentView함수를 통해 불러오기만 했었다. 안드로이드 시스템은 어떻게 XML을 실제로 그려낼 수 있을까? 지금부터 파헤쳐본다.
 
@@ -73,7 +71,7 @@ linearLayout은 XML 파일을 집어 넣고자 하는 Root View이며 해당 Vie
 
 setContentView를 통해 객체가 만들어지기는 했다. 그렇다면 이 만들어진 layout이 실제로 기기의 화면에 그려지는 과정은 어떻게 될까? 이러한 layout들은 Surface와 Window에 의해 사용자의 눈에 보이게 된다.
 
-![](https://i.stack.imgur.com/z1OpA.jpg)
+![z1OpA](https://i.stack.imgur.com/z1OpA.jpg)
 
 ## Window
 

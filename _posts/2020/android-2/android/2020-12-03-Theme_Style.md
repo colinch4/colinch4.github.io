@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[안드로이드] Theme과 Style 접근하기"
-description: " "
+title: "Android Theme과 Style 접근하기"
+description: "안드로이드는 theme과 style을 제공한다. 나름 html의 css와 비슷하게 앱 내부에서 일관된 UI를 손쉽게 제공하는 용도로 사용할 수 있는데, 이게 참 거시기한 부분이 많다. 대체 theme의 이 속성이 어떤 역할을 하는지 감이 잘 안온다."
 date: 2020-12-03
 tags: [android]
 comments: true
@@ -10,7 +10,7 @@ share: true
 
 ## Android에서 프로그래밍적으로 Theme과 Style 접근하기
 
-안드로이드는 theme과 style을 제공한다. 나름 html의 css와 비슷하게 앱 내부에서 일관된 UI를 손쉽게 제공하는 용도로 사용할 수 있는데, 이게 참 거시기한 부분이 많다.
+안드로이드는 theme과 style을 제공한다. 나름 html의 css와 비슷하게 앱 내부에서 일관된 UI를 간단히 제공하는 용도로 사용할 수 있는데, 이게 참 거시기한 부분이 많다.
 
 1. 대체 theme의 이 속성이 어떤 역할을 하는지 감이 잘 안온다. android 시스템의 theme.xml 을 열어보면 속성만 수십개가 나온다. 봐선 한번에 이해가 가는 녀석들도 있지만 dropdown 관련된 것만 해도 몇개나 된다. 관련 문서는 전무하다. 다 소스를 뒤져보라는 것인지.
 2. 프로그램적으로 다루기 쉽지 않다. 뭔가 theme의 속성을 프로그램적으로 적용하려고 한다거나, default style을 적용한다거나, style을 프로그램적으로 적용해보려면 꽤나 삽질을 해야 한다.

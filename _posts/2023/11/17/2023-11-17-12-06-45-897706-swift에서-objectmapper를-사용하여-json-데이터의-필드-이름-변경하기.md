@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[swift] Swift에서 ObjectMapper를 사용하여 JSON 데이터의 필드 이름 변경하기"
-description: " "
+title: "Swift에서 ObjectMapper를 사용하여 JSON 데이터의 필드 이름 변경하기"
+description: "Swift에서 ObjectMapper 라이브러리는 JSON 데이터를 Swift 객체로 매핑하기 위한 도구입니다. 이 라이브러리는 JSON 키와 Swift 객체의 프로퍼티 이름이 서로 일치하지 않을 때 유용하게 사용될 수 있습니다."
 date: 2023-11-17
 tags: [swift]
 comments: true
 share: true
 ---
 
-Swift에서 ObjectMapper 라이브러리는 JSON 데이터를 Swift 객체로 매핑하기 위한 강력한 도구입니다. 이 라이브러리는 JSON 키와 Swift 객체의 프로퍼티 이름이 서로 일치하지 않을 때 유용하게 사용될 수 있습니다. 이번 블로그 포스트에서는 ObjectMapper를 사용하여 JSON 데이터의 필드 이름을 원하는 대로 변경하는 방법을 알아보겠습니다.
+Swift에서 ObjectMapper 라이브러리는 JSON 데이터를 Swift 객체로 매핑하기 위한 도구입니다. 이 라이브러리는 JSON 키와 Swift 객체의 프로퍼티 이름이 서로 일치하지 않을 때 유용하게 사용될 수 있습니다. 
 
 ## ObjectMapper 설치하기
 
@@ -96,8 +96,6 @@ if let user = Mapper<User>().map(JSONString: json) {
 
 위의 코드에서는 JSON 데이터를 `User` 객체로 매핑하고, 매핑된 객체의 프로퍼티 값을 출력하는 예시입니다.
 
-## 결론
+## 참고 자료
 
-이번 블로그 포스트에서는 Swift에서 ObjectMapper를 사용하여 JSON 데이터의 필드 이름을 원하는 대로 변경하는 방법을 소개했습니다. ObjectMapper는 매우 유용한 라이브러리이며, JSON 데이터와 Swift 객체 간의 매핑 작업을 효과적으로 수행할 수 있도록 도와줍니다.
-
-더 많은 정보를 원한다면, [ObjectMapper GitHub 저장소](https://github.com/tristanhimmelman/ObjectMapper)에 방문하여 문서와 예시 코드를 참고하실 수 있습니다.
+- [ObjectMapper GitHub 저장소](https://github.com/tristanhimmelman/ObjectMapper)

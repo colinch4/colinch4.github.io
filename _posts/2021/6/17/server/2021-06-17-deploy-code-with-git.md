@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[server] 깃을 통해 실행서버에 코드 배포하기"
-description: " "
+title: "server 깃을 통해 실행서버에 코드 배포하기"
+description: "gitlab.com에서 CI를 보다가, 헤로쿠만 지원하는 것 같아서, 이게 가능하지 않을까 찾아보다가 우연히 이 링크를 찾았다. Deploy your Django application with git 개념은 굉장히 간단하다."
 date: 2021-06-17
 tags: [web]
 comments: true

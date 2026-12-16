@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[ts] Mapped type"
-description: " "
+title: "TypeScript Mapped type"
+description: "Mapped type 예제. readonly, optional과 같은 제어자를 추가 혹은 제거할 수 있다. -readonly , -? 를 통해서 각 속성을 제거할 수 있음. TypeScript 공식 문서"
 date: 2021-05-14
 tags: [typescript]
 comments: true
@@ -25,7 +25,6 @@ const pMap: MakeBoolean<Person> = {};
 pMap.name = true;
 pMap.age = false;
 ```
-
 
 ## Modifier
 
@@ -67,7 +66,6 @@ type Concrete<Type> {
 
 ```
 
-
 ## 활용 및 내장 타입
 ### Readonly & Partial
 
@@ -83,7 +81,6 @@ type Partial<T> = {[P in keyof T]?: T[P]};
 
 type T3 = Readonly<Person>;
 type T4 = Partial<Person>;
-
 
 ```
 
@@ -102,8 +99,6 @@ interface Human {
 type HumanKey = keyof Human;
 // type HumanKey = "name" | "language" | "age"
 type T5 = Pick<Human, 'name' | 'language'>;
-
-
 
 ```
 
@@ -142,7 +137,5 @@ const FRUIT_PRICE: { [key in Fruit]: number} = {
     [Fruit.Banana]: 1500,
 }
 ```
-
-
 
 #타입스크립트/mapped-type

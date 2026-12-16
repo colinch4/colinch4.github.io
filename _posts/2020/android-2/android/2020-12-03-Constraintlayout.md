@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[안드로이드] ConstraintLayout"
-description: " "
+title: "Android ConstraintLayout"
+description: "ConstraintLayout은작년 Google I/O에서 처음 소개됐습니다. Constraint Layout이라는 개념은 개발자가 인터페이스를 더욱 풍부한 표현 방식으로 개발할 수 있도록 제공하기 시작했습니다."
 date: 2020-12-03
 tags: [android]
 comments: true
 share: true
 ---
-
 
 ConstraintLayout은작년 Google I/O에서 처음 소개됐습니다. Constraint Layout이라는 개념은 개발자가 인터페이스를 더욱 풍부한 표현 방식으로 개발할 수 있도록 제공하기 시작했습니다. 개발자가 뷰 사이의 관계를 표현할 수 있도록 하기 위한 목적입니다. 따라서 Constraint Layout은 Relative Layout 보다 풍부한 표현력을 가집니다.
 
@@ -16,7 +15,7 @@ Constraint Layout은 플랫폼에서 언번들 형태로 제공되며 다음 두
 * API 9 이상부터 Constraint Layout을 사용할 수 있습니다.
 * 빠른 반복이 가능합니다.
 
-#### ConstraintLayout 구성요소
+## ConstraintLayout 구성요소
  
 * Comments 
 
@@ -29,4 +28,3 @@ Constraint Layout은 플랫폼에서 언번들 형태로 제공되며 다음 두
 * 해법(Solver)
 
 워싱턴대에서 개발된 Cassowary Linear Arithmetic Constraint solving algorithm이라는 해법을 사용합니다. iOS의 Autolayout에서도 사용하는 해법이죠. 방정식을 입력하면 위치와 뷰 크기를 반환해 줍니다.
-

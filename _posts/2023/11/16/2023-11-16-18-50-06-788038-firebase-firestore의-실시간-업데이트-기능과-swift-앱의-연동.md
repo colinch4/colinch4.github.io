@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[swift] Firebase Firestore의 실시간 업데이트 기능과 Swift 앱의 연동"
-description: " "
+title: "Firebase Firestore의 실시간 업데이트 기능과 Swift 앱의 연동"
+description: "Firebase는 개발자들에게 클라우드 기반의 백엔드 서비스를 제공하는 플랫폼으로, 여러가지 기능을 제공하고 있습니다."
 date: 2023-11-16
 tags: [swift]
 comments: true
@@ -9,8 +9,6 @@ share: true
 ---
 
 Firebase는 개발자들에게 클라우드 기반의 백엔드 서비스를 제공하는 플랫폼으로, 여러가지 기능을 제공하고 있습니다. 그 중 하나인 Firebase Firestore는 NoSQL 문서 데이터베이스로, 실시간 데이터 업데이트 기능을 제공하여 실시간으로 데이터를 동기화할 수 있습니다.
-
-이번 블로그 포스트에서는 Firebase Firestore의 실시간 업데이트 기능을 사용하여 Swift 앱과 연동하는 방법을 알아보겠습니다.
 
 ## 1. Firebase 프로젝트 설정하기
 

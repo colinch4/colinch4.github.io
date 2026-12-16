@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[css] CSS 선언 순서"
-description: " "
+title: "CSS 선언 순서 — NHN 코딩 컨벤션"
+description: "속성을 선언할 때는 그 쓰임새가 레이아웃과 관련이 큰 것에서 시작하여 레이아웃과 무관한 것 순서로 선언한다. 관련 속성은 대표되는 속성 다음으로 선언하며, 아래에 표기된 순서대로 선언한다."
 date: 2021-09-09
 tags: [css]
 comments: true
@@ -15,36 +15,36 @@ share: true
 속성을 선언할 때는 그 쓰임새가 레이아웃과 관련이 큰 것에서 시작하여 레이아웃과 무관한 것 순서로 선언한다. 관련 속성은 대표되는 속성 다음으로 선언하며, 아래에 표기된 순서대로 선언한다.
 
 1. 레이아웃
-   1. display
-   2. visibility
-   3. overflow
-   4. float
-   5. clear
-   6. position
-   7. top
-   8. right
-   9. bottom
-   10. left
-   11. zindex
+ 1. display
+ 2. visibility
+ 3. overflow
+ 4. float
+ 5. clear
+ 6. position
+ 7. top
+ 8. right
+ 9. bottom
+ 10. left
+ 11. zindex
 2. Box
-   1. width
-   2. height
-   3. margin
-   4. padding
-   5. border
+ 1. width
+ 2. height
+ 3. margin
+ 4. padding
+ 5. border
 3. 배경
-   1. background
+ 1. background
 4. 폰트
-   1. font,color
-   2. etter-spacing
-   3. text-align
-   4. text-decoration
-   5. text-indent
-   6. verticalalign
-   7. white-space 
+ 1. font,color
+ 2. etter-spacing
+ 3. text-align
+ 4. text-decoration
+ 5. text-indent
+ 6. verticalalign
+ 7. white-space 
 5. 기타
-   1. 위에 언급되지 않은 나머지 속성들로 폰트의 관련 속성 이후에 선언하며, 기타 속성 내의 선언 순서는 무관함
-   2. 밴더속성과 핵속성은 해당 속성 뒤에 선언
+ 1. 위에 언급되지 않은 나머지 속성들로 폰트의 관련 속성 이후에 선언하며, 기타 속성 내의 선언 순서는 무관함
+ 2. 밴더속성과 핵속성은 해당 속성 뒤에 선언
 
 ## Web Standards Darum
 
@@ -82,12 +82,9 @@ share: true
 
  작업할 때는 구조와 스타일을 분리하기 때문에 위치 선정, 사이즈, 색상 디테일까지 하나의 엘리먼트에 선언하는 경우는 거의 없다. 그래도 CSS를 선언할 때 최소한의 순서를 숙지해두면 작성과 유지보수에 모두 도움을 줄 수 있을것이다.
 
-
-
 ## 📖 Reference
 
 * [NHN 마크업 코딩 컨벤션](https://nuli.navercorp.com/sharing/fe/coding)
 * [Web Standard Darum](http://darum.daum.net/convention/css/css_convention)
 * [Code Guide by Mark Otto](https://codeguide.co/#css-declaration-order)
 * [CSS property order](https://gist.github.com/awkale/ad46e2ade70e833fa178#file-css-order-md)
-

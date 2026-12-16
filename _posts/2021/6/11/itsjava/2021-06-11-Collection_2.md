@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[이것이자바다] chapter 15. 컬렉션 - Set 컬렉션"
-description: " "
+title: "이것이자바다 chapter 15. 컬렉션 - Set 컬렉션"
+description: "Set 컬렉션은 저장 순서가 유지되지 않는다.(List는 유지 된다.)또한 객체를 중복해서 저장할 수 없고, 하나의 null만 저장할 수 있다. Set 컬렉션은 수학의 집합(set)에 비유될 수 있다. 집합은 순서와 상관없고 중복이 허용되지 않기 때문이다."
 date: 2021-06-11
 tags: [이것이자바다]
 comments: true
@@ -49,7 +49,6 @@ Iterator 인터페이스에 선언된 메소드들 <br>
 1. 먼저 hasNext()메소드를 통해 가져올 객체가 있는지 확인한다.(있으면 true, 없으면 false를 반환함)
 2. next()메소드를 통해 객체를 하나씩 가져온다.
 3. Iterator의 next() 메소드로 가져온 객체를 제거하고 싶다면 remove() 메소드를 호출한다. 
-
 
 ```java
 Set<String> set = new Hashset<>();
@@ -113,14 +112,12 @@ public class HashSetExample {
         int size  = set.size();
         System.out.println("총 객체 수: " + size);
 
-
         while(iterator.hasNext()) {
             String str = iterator.next();
             System.out.println(str);
         }
         System.out.println();
         set.remove("kotlin");
-
 
         size = set.size();
         System.out.println("총 개수: " +size);
@@ -134,7 +131,6 @@ public class HashSetExample {
     }
 }
 ```
-
 
 **hashCOde(), equals() 메소드 재정의해서 hashSet의 객체로 써먹기**<br>
 ```java
@@ -154,7 +150,6 @@ class Member {
         return name.hashCode()+age;
         //String(name)이 재정의한 hashCode()를 사용하자!
     }
-
 
     @Override
     public boolean equals(Object obj) {
@@ -193,5 +188,3 @@ public class HashSetExmaple2 {
 ```
 
 => Object 클래스의 hashCode() , equals() 메소드를 재정의하지 않으면 Set 컬렉션에 논리적으로 동등한 객체임에도 불구하고 중복 저장될 수 밖에 없다. 왜냐하면 Object 클래스의 hashCode(), equals() 모두 **객체의 주소를 참조하여 비교하기 때문에** 주소만 다르면 논리적으로도 다르다고 판단하여 동등 비교를 할 수 없기 때문이다. <br>
-
-

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Interface 인터페이스"
-description: " "
+title: "Java Interface 인터페이스"
+description: "- 객체의 사용방법을 정의한 타입으로 개발코드와 객체가 서로 통신하는 접점 - 개발코드가 인터페이스의 매소드를 호출하면 인터페이스는 객체의 매소드를 호출함 - 따라서, 개발 코드는 객체의 내부 구조를 알 필요가 없고 인터페이스의 매소드만으로 코드 변경없이 내용과."
 date: 2021-06-07
 tags: [java]
 comments: true
@@ -55,7 +55,6 @@ public interface Pet {
 public class Cat extends Animal implements Pet{
 	String name;
 
-
 	public Cat(String name) {
 		super(4);
 		this.name = name;
@@ -73,8 +72,6 @@ public class Cat extends Animal implements Pet{
 	public void setName(String name) {
 		this.name = name;
 	}
-
-
 
 }
 ```

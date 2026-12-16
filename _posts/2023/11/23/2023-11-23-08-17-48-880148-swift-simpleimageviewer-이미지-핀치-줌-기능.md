@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[swift] Swift SimpleImageViewer 이미지 핀치 줌 기능"
-description: " "
+title: "Swift SimpleImageViewer 이미지 핀치 줌 기능"
+description: "iOS 앱을 개발하다보면 이미지를 핀치 줌해서 확대/축소하는 기능을 구현해야 할 때가 있습니다. 이번 글에서는 Swift를 사용하여 간단한 이미지 뷰어를 만들고, 이미지 핀치 줌 기능도 함께 구현해보겠습니다."
 date: 2023-11-23
 tags: [swift]
 comments: true
 share: true
 ---
 
-iOS 앱을 개발하다보면 이미지를 핀치 줌해서 확대/축소하는 기능을 구현해야 할 때가 있습니다. 이번 글에서는 Swift를 사용하여 간단한 이미지 뷰어를 만들고, 이미지 핀치 줌 기능도 함께 구현해보겠습니다.
+iOS 앱을 개발하다보면 이미지를 핀치 줌해서 확대/축소하는 기능을 구현해야 할 때가 있습니다. 
 
 ## 요구사항
 
@@ -84,7 +84,3 @@ class CustomViewController: UIViewController, UIGestureRecognizerDelegate {
 let customViewController = CustomViewController()
 present(customViewController, animated: true, completion: nil)
 ```
-
-## 결론
-
-Swift를 사용하여 간단한 이미지 뷰어를 만들고 이미지 핀치 줌 기능을 구현하는 방법에 대해 알아보았습니다. 핀치 제스처를 사용하여 이미지를 확대/축소함으로써 사용자에게 더 나은 이미지 뷰어를 제공할 수 있습니다.

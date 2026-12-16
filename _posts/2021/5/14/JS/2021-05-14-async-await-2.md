@@ -1,19 +1,17 @@
 ---
 layout: post
-title: "[js] Async / await2"
-description: " "
+title: "JavaScript Async / await2"
+description: "비동기 프로그래밍을 동기 프로그래밍처럼 사용할 수 있게 해준다. Promise가 더 큰 개념이기 때문에, async/ await가 이를 완전 대체하는 것은 아니다. async await 함수가 반환하는 값은 Promise이다."
 date: 2021-05-14
 tags: [javascript]
 comments: true
 share: true
 ---
 
-
 ## Async / await2
 비동기 프로그래밍을 동기 프로그래밍처럼 사용할 수 있게 해준다.
 
 Promise가 더 큰 개념이기 때문에, async/ await가 이를 완전 대체하는 것은 아니다.
-
 
 ```javascript
 async function getData() {
@@ -39,7 +37,6 @@ getData()
 	.catch(error => console.error(error));
 ```
 
-
 await 키워드 옆에 프로미스가 오게되면, 해당 프로미스가 settled 상태가 될때까지 기다린다.
 
 ```javascript 
@@ -59,8 +56,6 @@ async function printData() {
 printData();
 ```
 
-
-
 ```javascript
 async function getData() {
 	console.log('getData1');
@@ -78,13 +73,11 @@ getData()
 // rejected
 ```
 
-
 ```javascript
 function getData() {
 	const data = await requestData(10); // error
 	console.log(data); 
 ```
-
 
 ## Async vs Promise 비교
 ### 의존성 없을때

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "SSR을 활용한 웹 애플리케이션의 국제화 (Internationalization, i18n) 전략"
-description: " "
+description: "많은 웹 애플리케이션은 국제 사용자를 대상으로 하기 때문에 국제화(Internationalization)는 중요한 요소입니다."
 date: 2023-10-16
 tags: [javascript]
 comments: true
@@ -16,7 +16,7 @@ share: true
 
 국제화를 위해서는 각 지역에 해당하는 다국어 리소스 파일을 준비해야 합니다. 이는 텍스트, 메시지, 레이블 등 웹 애플리케이션에서 사용되는 모든 텍스트를 포함하는 파일입니다. 일반적으로 JSON, XML 또는 YAML 형식으로 작성됩니다. 예를 들어, `en.json` 파일에는 영어로 된 텍스트가, `ko.json` 파일에는 한국어로 된 텍스트가 포함됩니다.
 
-```
+```json
 {
   "welcome_message": "Welcome to our website!",
   "button_label": "Click me"

@@ -1,14 +1,14 @@
 ---
 layout: post
 title: "Vaex와 Apache Kafka Streams를 이용한 대용량 스트림 처리 비교"
-description: " "
+description: "대용량 스트림 데이터를 효과적으로 처리하려면 우수한 처리 성능과 확장성이 필요합니다. 이를 위해 Vaex와 Apache Kafka Streams를 비교해보겠습니다. 두 도구는 대용량 데이터를 처리하기 위해 고안되었으며 각자의 장점을 가지고 있습니다."
 date: 2023-11-13
 tags: [Vaex]
 comments: true
 share: true
 ---
 
-대용량 스트림 데이터를 효과적으로 처리하려면 우수한 처리 성능과 확장성이 필요합니다. 이를 위해 Vaex와 Apache Kafka Streams를 비교해보겠습니다. 두 도구는 대용량 데이터를 처리하기 위해 고안되었으며 각자의 장점을 가지고 있습니다.
+대용량 스트림 데이터를 효과적으로 처리하려면 우수한 처리 성능과 확장성이 필요합니다. 이를 위해 Vaex와 Apache Kafka Streams를 비교진행합니다. 두 도구는 대용량 데이터를 처리하기 위해 고안되었으며 각자의 장점을 가지고 있습니다.
 
 ## Vaex
 Vaex는 대용량 데이터를 메모리에 로드하고 빠르게 처리할 수 있는 파이썬 라이브러리입니다. Vaex는 효율적인 데이터 처리를 위해 다음과 같은 기능을 제공합니다.
@@ -35,6 +35,5 @@ Vaex와 Apache Kafka Streams는 각각 데이터 처리 환경에 따라 선택�
 - 분산 환경, 이벤트 시간 처리: Apache Kafka Streams는 대규모 스트림 데이터 처리와 실시간 이벤트 시간 분석을 위한 용도로 적합합니다.
 
 따라서, Vaex와 Apache Kafka Streams는 각자의 적합한 사용 사례에 따라 선택되어야 합니다.
-
 
 ### #Vaex #ApacheKafkaStreams

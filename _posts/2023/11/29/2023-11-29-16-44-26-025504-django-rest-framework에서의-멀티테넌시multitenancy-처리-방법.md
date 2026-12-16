@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[python] Django REST framework에서의 멀티테넌시(Multitenancy) 처리 방법"
-description: " "
+title: "Python Django REST framework에서의 멀티테넌시(Multitenancy) 처리 방법"
+description: "Django 멀티테넌시 처리 Django REST framework 멀티테넌시 처리 멀티테넌시는 소프트웨어 시스템에서 여러 명의 사용자(테넌트)가 동시에 독립된 데이터 테넌트에 접근하고 조작하는 것을 의미합니다."
 date: 2023-11-29
 tags: [python]
 comments: true

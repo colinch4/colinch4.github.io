@@ -1,17 +1,14 @@
 ---
 layout: post
-title: "[javascript] 유효범위와 클로져 정리"
-description: " "
+title: "JavaScript 유효범위와 클로져 정리"
+description: "다음의 글은 자바스크립트의 변수를 나타낼 때 쓰는 var 을 기준으로 한 유효범위의 설명입니다. var은 함수 기준의 유효범위이지만 ES6의 let , const 는 블록 {} 를 기준으로 유효범위를 가집니다."
 date: 2021-01-14
 tags: [javascript]
 comments: true
 share: true
 ---
 
-
 ## 유효범위와 클로져
-
-
 
 ## 유효범위 (Scope) : var 기준
 
@@ -37,8 +34,6 @@ function f(){
 }
 ```
 
-
-
  다음 코드에서 변수 i, j, k는 다른 위치에서 선언되지만, 모두 같은 유효범위를 갖는다. 다시 말해, 세 변수는 모두 함수의 몸체 안에 정의되어 있다.
 
 ```javascript
@@ -58,8 +53,6 @@ function test(o){
 }
 ```
 
-
-
 다음의 추가적인 예시로, 자바스크립트는 지역변수의 유효범위가 블록 기준이 아닌 `함수` 기준임을 다시 한 번 알 수 있다.
 
 ![https://68.media.tumblr.com/1311bfd36e06920278e3e7e145720396/tumblr_op682wHWlk1w8w3y8o2_1280.png](https://68.media.tumblr.com/1311bfd36e06920278e3e7e145720396/tumblr_op682wHWlk1w8w3y8o2_1280.png)
@@ -74,8 +67,6 @@ function test(o){
 
 반면 함수 안에 정의된 변수 j는 `함수단위 유효범위`에 의해 함수 외부에서 j를 부를 시 j가 defined되지 않았다는 Reference Error가 뜬다. (물론 클로져의 기능을 추가 활용한다면 외부에서 함수 내부에 선언된 지역변수를 부를 수 있다. 추후에 다시 클로져에 대해 설명하겠다.)
 
-
-
 전역변수와 어떤 함수 내부의 지역변수가 같은 이름을 갖는 경우, 함수 내부의 지역변수를 우선시 한다. 지역 변수 혹은 함수 매개변수를 전역변수와 같은 이름으로 선언하면, 전역변수는 감춰진다.
 
 ```javascript
@@ -87,8 +78,6 @@ function checkScope(){
 checkScope(); // "local"
 ```
 
-
-
 이와 같은 특성에 따라, 다음과 같은 특수한 경우도 볼 수 있다.
 
 ![https://68.media.tumblr.com/d71103800486ea8a552acbe9578ebd99/tumblr_op64ss7CS41w8w3y8o1_1280.png](https://68.media.tumblr.com/d71103800486ea8a552acbe9578ebd99/tumblr_op64ss7CS41w8w3y8o1_1280.png)
@@ -97,11 +86,9 @@ checkScope(); // "local"
 
 이와 같은 이유로 기존의 블록유효범위를 가진 언어들(C++, JAVA)에서 지역변수를 선언할 때, 일반적으로 그 지역변수를 사용하는 코드와 최대한 가까운 곳에서 선언을 권장한다. 반면 자바스크립트의 지역변수는 함수의 최상단에 변수를 선언 하는 것이 권장된다는 의견도 있다.
 
-
-
 ### var에 대하여
 
-자바스크립트에서 변수를 선언할 때 꼭 `var`을 써야하는 것은 아니다. var을 쓰지 않고도  변수 선언을 할 수 있다. 다만 권장하지 않을 뿐이다…!
+자바스크립트에서 변수를 선언할 때 꼭 `var`을 써야하는 것은 아니다. var을 쓰지 않고도 변수 선언을 할 수 있다. 다만 권장하지 않을 뿐이다…!
 
 var 키워드는 **해당 변수의 Scope(유효범위)를 설정하는 역할**을 한다고 볼 수 있다. 함수 내에서 변수를 선언할 때, `var` 를 변수 앞에 덧붙이지 않으면 함수의 지역변수가 아닌 전역변수같은 역할을 하는 것이 되어버린다. (정확하게는 전역객체에 등록되는 전역변수가 되는 셈이라고 하는데…)
 
@@ -248,7 +235,7 @@ MDN에서는 클로져를 다음과 같이 표현하고 있다.<br>
 > A closure is the combination of a function and the lexical environment within which that function was declared.<br>
 >클로저는 독립적인 (자유) 변수 (지역적으로 사용되지만, 둘러싼 범위 안에서 정의된 변수)를 참조하는 함수들이다. 다른 말로 하면, 이 함수들은 그들이 생성된 환경을 '기억'한다.
 
-대다수의 현대 프로그래밍 언어와 마찬가지로 자바스크립트 또한 어휘적 유효범위(lexical scoping)을 사용한다.<br>어휘적 유효범위를 사용한다는 말은 곧, <br> 함수를 호출하는 시점에서의 변수 유효범위가 아닌, 함수가 **정의**된 시점의 변수 유효범위를 사용해 함수가 실행 된다는 뜻이다.<br>이러한 어휘적 유효범위를 구현하기 위해, 자바스크립트 `함수 객체`는 내부 상태에 `함수 자체의 코드` 뿐만 아니라 해당 함수가 정의될 당시의 `현재 유효범위 체인에 대한 참조` 도 포함하고 있다. <br>예를 들어, 한 외부 함수 내에 정의 된 내부함수는, 해당 내부함수가 정의될 당시 존재하던  외부함수 내에 정의된 지역변수와 전역변수에 접근이 가능할 수 있는 것이다.
+대다수의 현대 프로그래밍 언어와 마찬가지로 자바스크립트 또한 어휘적 유효범위(lexical scoping)을 사용한다.<br>어휘적 유효범위를 사용한다는 말은 곧, <br> 함수를 호출하는 시점에서의 변수 유효범위가 아닌, 함수가 **정의**된 시점의 변수 유효범위를 사용해 함수가 실행 된다는 뜻이다.<br>이러한 어휘적 유효범위를 구현하기 위해, 자바스크립트 `함수 객체`는 내부 상태에 `함수 자체의 코드` 뿐만 아니라 해당 함수가 정의될 당시의 `현재 유효범위 체인에 대한 참조` 도 포함하고 있다. <br>예를 들어, 한 외부 함수 내에 정의 된 내부함수는, 해당 내부함수가 정의될 당시 존재하던 외부함수 내에 정의된 지역변수와 전역변수에 접근이 가능할 수 있는 것이다.
 
 따라서 함수 객체와, 함수의 변수가 해석되는 유효범위 (함수가 선언된 당시의 문법적 환경) 를 아울러 `클로져` 라고 부른다.
 
@@ -280,13 +267,9 @@ myFunc(); // Mozilla
 
 ### 1. 반복문 클로져
 
-
-
 ### 2. 페이지의 글자 크기를 조정하는 몇 개의 버튼을 추가하기
 
 > Situations where you might want to do this are particularly common on the web. Much of the code we write in front-end JavaScript is event-based — we define some behavior, then attach it to an event that is triggered by the user (such as a click or a keypress). Our code is generally attached as a callback: a single function which is executed in response to the event.
-
-
 
 일반적으로 클로져를 고려하지 않고 이에 대한 코딩을 한다면 다음과 같이 할 것이다.
 
@@ -332,12 +315,11 @@ document.getElementById("size_15").onclick = size15;
 document.getElementById("size_18").onclick = size18;
 ```
 
-
 ### 3. 클로저를 이용해서 프라이빗 메소드 (private 메소드) 흉내내기
 
 일반적인 객체지향 프로그래밍에서 말하는 `private` 은, 해당 메소드/프로퍼티가 속해있는 클래스 내의 요소만이 접근할 수 있게 만들어 핵심적인 프로퍼티나 메소드가 오염되는 것을 막는 역할을 한다.
 
-하지만 자바스크립트에서는 private을 공식적으로 제공해주지 않는다. 따라서 함수 안에 내부 함수를 구현할 수 있으며,  return값으로 함수를 쓸 수 있는 [자바스크립트 함수의 특징](https://github.com/Shinye/TIL/blob/master/JavaScript/aboutFunction.md) 을 기반으로 클로져를 통해 프라이빗 메소드를 구현할 수 있다.
+하지만 자바스크립트에서는 private을 공식적으로 제공해주지 않는다. 따라서 함수 안에 내부 함수를 구현할 수 있으며, return값으로 함수를 쓸 수 있는 [자바스크립트 함수의 특징](https://github.com/Shinye/TIL/blob/master/JavaScript/aboutFunction.md) 을 기반으로 클로져를 통해 프라이빗 메소드를 구현할 수 있다.
 
 프라이빗 메소드는 코드에 제한적인 접근만을 허용한다는 점 뿐만 아니라, 전역 네임 스페이스를 관리하는 강력한 방법을 제공하여 불필요한 메소드가 공용 인터페이스(전역변수)를 혼란스럽게 만들지 않도록 한다.
 
@@ -419,7 +401,7 @@ alert(Counter2.value()); /* 0 */
 
 자바스크립트에는 네임스페이스에 대해 특별히 지원하는 바가 없지만 자바스크립트 객체나 모듈을 그러한 목적으로 사용할 수 있다. 
 
-네임스페이스 내에서 작성된 변수나 함수를 사용하고 싶다면  네임스페이스명.변수명(혹은 함수명) 의 형식으로 작성하면 이름의 중복으로 인한 덮어쓰기 걱정 없이 관리가 가능하다.
+네임스페이스 내에서 작성된 변수나 함수를 사용하고 싶다면 네임스페이스명.변수명(혹은 함수명) 의 형식으로 작성하면 이름의 중복으로 인한 덮어쓰기 걱정 없이 관리가 가능하다.
 
 결국 네임스페이싱(namespacing)은 객체나 변수가 겹치지 않는 안전한 소스코드를 만드는 개념이다. 하지만 JavaScript는 아직까지 네임스페이싱을 위한 기능을 지원하지 않기 때문에 다음의 특성을 통해 네임스페이스와 비슷한 효과를 얻을 수 있다.
 
@@ -460,10 +442,5 @@ MYAPP.Child();                                // Child 출력
 
 - 매번 객체에 접근하는데다, 이름이 중첩되고 길어지므로 검색이 느려지게 된다.
 
-
-
-
 ### 참고 URL
 [JavaScript: 네임스페이스 패턴(Namespace Pattern) 바로 알기](http://www.nextree.co.kr/p7650/)<br>[모듈과 네임스페이스](http://codingnuri.com/javascript-tutorial/javascript-modules-and-namespaces.html)<br>[MDN-클로져](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Closures)<br>[JavaScript Closures and the Module Pattern](https://www.joezimjs.com/javascript/javascript-closures-and-the-module-pattern/)<br>[Practical Uses for Closures](https://medium.com/written-in-code/practical-uses-for-closures-c65640ae7304)<br>[클로저(Closure) 사용에는 주의가 필요합니다](http://blog.javarouka.me/2012/01/closure.html)<br>[javascript 기초 - Scope, Scope Chain & arguments](http://insanehong.kr/post/javascript-scope/)
-
-

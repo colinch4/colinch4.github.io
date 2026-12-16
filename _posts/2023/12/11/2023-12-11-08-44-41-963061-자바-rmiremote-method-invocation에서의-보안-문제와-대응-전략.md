@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] 자바 RMI(Remote Method Invocation)에서의 보안 문제와 대응 전략"
-description: " "
+title: "자바 RMI(Remote Method Invocation)에서의 보안 문제와 대응 전략"
+description: "자바 RMI(Remote Method Invocation)은 분산 시스템에서 객체 간 상호 작용을 허용하는 자바 기술이다. 하지만 RMI 시스템에서 보안 문제가 발생할 수 있으며, 이에 대한 적절한 대응이 필요하다."
 date: 2023-12-11
 tags: [java]
 comments: true
 share: true
 ---
 
-자바 RMI(Remote Method Invocation)은 분산 시스템에서 객체 간 상호 작용을 허용하는 자바 기술이다. 하지만 RMI 시스템에서 보안 문제가 발생할 수 있으며, 이에 대한 적절한 대응이 필요하다. 이번 글에서는 자바 RMI의 주요 보안 문제들과 그에 대한 대응 전략에 대해 살펴볼 것이다.
+자바 RMI(Remote Method Invocation)은 분산 시스템에서 객체 간 상호 작용을 허용하는 자바 기술이다. 하지만 RMI 시스템에서 보안 문제가 발생할 수 있으며, 이에 대한 적절한 대응이 필요하다. 
 
 ## 1. 보안 취약점
 
@@ -41,12 +41,6 @@ RMI Registry에 대한 악의적인 액세스를 막기 위해 액세스 제어 
 ### 2.4 클래스 로딩 제어
 
 RMI 서버에서 클래스 로딩을 제어하여 보안 문제를 예방한다.
-
-## 결론
-
-자바 RMI는 보안 취약점을 가지고 있지만, 위와 같은 대응 전략을 통해 이를 강화할 수 있다. 개발자는 RMI 시스템을 구축할 때 보안 사항을 고려하고 적절한 보안 대책을 마련해야 한다.
-
-자세한 내용은 아래의 참고 자료를 참조하시기 바랍니다.
 
 ## 참고 자료
 

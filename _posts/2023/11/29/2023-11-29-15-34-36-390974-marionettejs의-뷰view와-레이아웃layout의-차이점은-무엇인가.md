@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[javascript] Marionette.js의 뷰(View)와 레이아웃(Layout)의 차이점은 무엇인가?"
-description: " "
+title: "Marionette.js의 뷰(View)와 레이아웃(Layout)의 차이점은 무엇인가?"
+description: "Marionette.js는 Backbone.js의 확장 라이브러리로, 앱의 구성 요소인 뷰(View)와 레이아웃(Layout)을 제공합니다. 이 두 가지 개념은 유사하지만 몇 가지 중요한 차이점이 있습니다."
 date: 2023-11-29
 tags: [javascript]
 comments: true
 share: true
 ---
-# Marionette.js의 뷰(View)와 레이아웃(Layout)의 차이점은 무엇인가?
 
 Marionette.js는 Backbone.js의 확장 라이브러리로, 앱의 구성 요소인 뷰(View)와 레이아웃(Layout)을 제공합니다. 이 두 가지 개념은 유사하지만 몇 가지 중요한 차이점이 있습니다.
 

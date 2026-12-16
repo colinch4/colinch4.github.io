@@ -1,16 +1,57 @@
 ---
 layout: default
-title: 개발 노트
-description: Flutter와 웹 개발, 프로그래밍을 공부하며 정리한 개발 노트.
+title: Colin's Blog
+description: Flutter, Python, JavaScript, Java, Android, iOS 및 백엔드 프로그래밍 실전 노트를 주제별로 찾아본다.
 ---
-{% if paginator.page == 1 or paginator.page == nil %}
+{% if paginator == nil or paginator.page == 1 %}
 <section class="intro">
-  <h1>개발 노트</h1>
-  <p>Flutter와 웹 개발, 프로그래밍을 공부하고 구현하며 정리한 글을 모았다.</p>
-  <a class="action-link" href="{{ '/archive/' | relative_url }}">글 검색하기 <span aria-hidden="true">→</span></a>
+  <h1>Colin’s Blog</h1>
+  <p>Flutter, Python, JavaScript, Java, 모바일·인프라 실무에서 부딪힌 문제와 해결 기준을 정리한 기술 노트다.</p>
+  <form class="search-form home-search" role="search" action="{{ '/archive/' | relative_url }}">
+    <label class="sr-only" for="home-search-input">게시글 검색</label>
+    <div class="search-row">
+      <input type="search" id="home-search-input" name="q" placeholder="키워드로 전체 글 검색 (예: Flutter, Docker, MyBatis, Tkinter)" required maxlength="120">
+      <button type="submit">검색</button>
+    </div>
+  </form>
+  <div class="intro-links">
+    <a class="pill-link" href="{{ '/topics/' | relative_url }}">주제별 모아보기</a>
+    <a class="pill-link" href="{{ '/tags/' | relative_url }}">태그 디렉터리</a>
+    <a class="pill-link" href="{{ '/archive/' | relative_url }}">월별 아카이브</a>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="section-head">
+    <h2>주제별 바로가기</h2>
+    <a href="{{ '/topics/' | relative_url }}">전체 주제 보기 →</a>
+  </div>
+  <ul class="topic-grid">
+    <li><a href="{{ '/topics/python/' | relative_url }}"><strong>Python · 데이터</strong><span>자동화·시각화·NLP·ML</span></a></li>
+    <li><a href="{{ '/topics/javascript/' | relative_url }}"><strong>JavaScript · 웹</strong><span>JS·TS·React·Node·CSS</span></a></li>
+    <li><a href="{{ '/topics/java/' | relative_url }}"><strong>Java · Spring</strong><span>Spring·MyBatis·Kafka</span></a></li>
+    <li><a href="{{ '/topics/flutter/' | relative_url }}"><strong>Flutter · Dart</strong><span>위젯·플러그인·모바일</span></a></li>
+    <li><a href="{{ '/topics/android/' | relative_url }}"><strong>Android · Kotlin</strong><span>권한·Rx·생명주기</span></a></li>
+    <li><a href="{{ '/topics/ios/' | relative_url }}"><strong>iOS · Swift</strong><span>UIKit·SwiftUI·인증</span></a></li>
+    <li><a href="{{ '/topics/systems/' | relative_url }}"><strong>C · C++ · Go · 언어</strong><span>C#·Rust·PHP·Clojure</span></a></li>
+    <li><a href="{{ '/topics/infra/' | relative_url }}"><strong>Linux · DB · 도구</strong><span>SQL·Docker·Git·네트워크</span></a></li>
+  </ul>
+</section>
+
+{% assign featured_posts = site.posts | where_exp: "p", "p.lastmod != nil" | sort: "lastmod" | reverse %}
+{% if featured_posts.size > 0 %}
+<section class="home-section">
+  <div class="section-head">
+    <h2>최근 검증 · 개정 가이드</h2>
+    <a href="{{ '/archive/' | relative_url }}">전체 검색 →</a>
+  </div>
+  {% assign top_featured = featured_posts | slice: 0, 12 %}
+  {% include post-list.html posts=top_featured %}
 </section>
 {% endif %}
-<section class="listing">
+{% endif %}
+
+<section class="listing home-section">
   {% if paginator.page > 1 %}<h1>글 목록 · {{ paginator.page }}페이지</h1>
   {% else %}<h2>최근 게시글</h2>{% endif %}
   {% assign recent_posts = paginator.posts %}

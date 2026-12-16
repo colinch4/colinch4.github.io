@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[springcore] 데이터 바인딩 추상화"
-description: " "
+title: "springcore 데이터 바인딩 추상화"
+description: "프로퍼티 값을 타겟 객체에 설정하는 기능 사용자 입력값을 애플리케이션 도메인 모델에 동적으로 변환하여 넣어주는 기능 스프링 3.0 이전까지 DataBinder가 변환 작업 사용하던 인터페이스 스레드-세이프 하지 않음(상태 정보 저장) Object와 String간의."
 date: 2021-06-18
 tags: [springboot]
 comments: true
@@ -116,4 +116,3 @@ public class WebConfig implements WebConfigurer {
 - 따라서 `FormatterRegistry`에서도 `Converter`를 등록 시켜줄 수 있음
 - `DefaultFormattingConversionService`는 여러 기본 `Converter`와 `Formatter`를 등록시켜 줌
 - Spring Boot에 경우 `DefaultFormattingConversionService`를 상속하여 구현한 `WebConversionService`를 Bean으로 등록시켜 줌
-

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[python] UMAP(Uniform Manifold Approximation and Projection)"
-description: " "
+title: "Python UMAP(Uniform Manifold Approximation and Projection)"
+description: "UMAP (Uniform Manifold Approximation and Projection)는 고차원 데이터의 비선형 차원 축소를 수행하는 알고리즘입니다. UMAP은 데이터를 저차원으로 투영하여 시각화하거나, 클러스터링 및 분류 모델링에 사용됩니다."
 date: 2023-12-05
 tags: [python]
 comments: true

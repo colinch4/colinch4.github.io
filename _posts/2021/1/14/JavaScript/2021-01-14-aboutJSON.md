@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[javascript] JSON 정리"
-description: " "
+title: "JSON 정리 — All about JSON"
+description: "전에 면접에서 JSON을 왜 쓰는지(왜 JSON이여야만 하는지), MySQL과 같은 데이터베이스와 차이점은 무엇인지 에 대한 질문을 들었었는데 깊게 생각해본 적이 없어서 (일단 둘이 비교대상이 된다는 것 부터가 당황스러웠다.) 제대로 된 대답을 하지 못했던 기억이."
 date: 2021-01-14
 tags: [javascript]
 comments: true
@@ -34,15 +34,11 @@ JSON 자체가 JavaScript의 Object Notation(객체 표기법) 이라는 뜻을 
 
 ![https://68.media.tumblr.com/1edee7d40491579f013a2d1a07988a6e/tumblr_owiecnuaI41v80c66o1_1280.png](https://68.media.tumblr.com/1edee7d40491579f013a2d1a07988a6e/tumblr_owiecnuaI41v80c66o1_1280.png)
 
-
-
 ### MySQL과 JSON
 
 사실 나는 둘은 비교대상이 애초에 아니라고 여기지만..굳이 기록을 해보자면 <br>MySQL에서 쿼리문을 통해 추출한 데이터들을<br> JSON이라는 데이터 형식을 통해 구조화하여 <br>보다 사용자가 읽고 접근하기 쉽게 만들어 서버->클라이언트 로 전달
 
 하는 과정이라고 보면 되지 않을까 싶다.<br>MySQL은 당연히 데이터를 '저장' 하고 '관리' 하기 편리하게 만든 것이고, JSON은 DB에서 추출한 데이터를 유저가 이용하고 읽기 쉽게 구조화한 데이터 형식인 것이다. 둘은 엄연히 다르다!
-
-
 
 ### XML과 JSON
 
@@ -74,13 +70,7 @@ JSON 자체가 JavaScript의 Object Notation(객체 표기법) 이라는 뜻을 
 
 [여기의 링크](https://www.quora.com/What-is-the-reason-for-Json-to-be-lightweight) 를 보면 JSON의 특성 중 '경량화' 의 부분은 'XML과의 비교'에서 우위를 점하는 것이라고 볼 수 있다고 한다.
 
-
-
-
-
 ### Ajax와 JSONP
-
-
 
 ### 구조
 
@@ -94,8 +84,6 @@ JSON 자체가 JavaScript의 Object Notation(객체 표기법) 이라는 뜻을 
   "arrayName" : ["a","b","c","d"]
 };
 ```
-
-
 
 **key값이 있는 배열**은 다음과 같이 작성한다.
 
@@ -115,8 +103,6 @@ JSON 자체가 JavaScript의 Object Notation(객체 표기법) 이라는 뜻을 
 };
 ```
 
-
-
 **JSON에 접근하는 법**
 
 ```javascript
@@ -131,12 +117,7 @@ foo2.array2[2].propertyName1 // value11
 foo2.array2[2].methodName2(); // hello!
 ```
 
-
-
 ### JSON.parse vs JSON.stringify
 
 - `JSON.stringify()`: js객체를 JSON형식의 문자열로 변환. 이를 이용해 js객체를 브라우저->다른 앱으로 전송가능.
 - `JSON.parse()`: JSON객체를 브라우저가 사용가능한 js객체로 변환.
-
-
-

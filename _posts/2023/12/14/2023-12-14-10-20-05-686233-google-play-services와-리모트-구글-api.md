@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[android] Google Play Services와 리모트 구글 API"
-description: " "
+title: "Android Google Play Services와 리모트 구글 API"
+description: "안드로이드 앱을 개발할 때 Google Play Services와 리모트 구글 API를 사용하는 것은 매우 일반적입니다."
 date: 2023-12-14
 tags: [android]
 comments: true

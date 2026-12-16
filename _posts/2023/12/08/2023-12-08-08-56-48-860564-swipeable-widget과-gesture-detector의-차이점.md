@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[flutter] Swipeable Widget과 Gesture Detector의 차이점"
-description: " "
+title: "Flutter Swipeable Widget과 Gesture Detector의 차이점"
+description: "Swipeable Widget과 Gesture Detector는 모바일 앱 개발에서 사용되는 두 가지 다른 기술입니다. 각각의 특징과 사용 사례에 대해 확인합니다. Swipeable Widget은 사용자가 스와이프 동작으로 상호 작용할 수 있는 위젯입니다."
 date: 2023-12-08
 tags: [flutter]
 comments: true
 share: true
 ---
 
-Swipeable Widget과 Gesture Detector는 모바일 앱 개발에서 사용되는 두 가지 다른 기술입니다. 각각의 특징과 사용 사례에 대해 살펴보겠습니다.
+Swipeable Widget과 Gesture Detector는 모바일 앱 개발에서 사용되는 두 가지 다른 기술입니다. 각각의 특징과 사용 사례에 대해 확인합니다.
 
 ## Swipeable Widget
 
@@ -50,12 +50,7 @@ GestureDetector(
 )
 ```
 
-## 결론
+## 참고 자료
 
-Swipeable Widget은 주로 스와이프 동작에 반응하여 상호 작용 가능한 UI 요소를 구현하는 데 사용되고, Gesture Detector는 다양한 제스처 동작을 감지하여 해당 동작에 대한 사용자 정의 동작을 구현하는 데 사용됩니다. 각각의 사용 사례에 따라 적합한 기술을 선택하여 모바일 앱의 사용자 경험을 향상시킬 수 있습니다.
-
-이러한 기술들을 사용하면 모바일 앱의 인터페이스를 보다 유연하고 상호 작용성이 뛰어난 것으로 만들 수 있습니다.
-
-참조:
 - [Flutter Swipeable Package](https://pub.dev/packages/swipeable)
 - [Flutter GestureDetector Class](https://api.flutter.dev/flutter/widgets/GestureDetector-class.html)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[파이썬] Flask를 이용한 앱의 반응이 너무 느릴 때"
-description: " "
+title: "Python Flask를 이용한 앱의 반응이 너무 느릴 때"
+description: "Flask로 구현한 기상자료 API의 반응이 이상할 정도로 느렸다. 특히 3개의 API를 동시에 던져서 지도 3장을 그리는 데모에서 이 현상이 두드러졌다. 그래서 찾아보니, 기본 설정이 쓰레드를 쓰지 않는 모양이다. 코드에 파라미터를 추가하는 것만으로 문제를 해결하였다."
 date: 2021-06-17
 tags: [python]
 comments: true

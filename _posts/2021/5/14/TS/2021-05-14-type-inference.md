@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[ts] 타입 추론"
-description: " "
+title: "TypeScript 타입 추론"
+description: "아래의 경우에는 아래와 같이 타입을 명시하지 않아도, 타입추론이 일어난다. 변수, 객체의 멤버 변수 초기화 파라미터의 default value 설정시 함수의 return type 대부분의 경우에는 자동으로 타입추론이 일어나는데, 타입을 추론하는 방식은 best."
 date: 2021-05-14
 tags: [typescript]
 comments: true
@@ -27,7 +27,6 @@ let v3: typeof v1 = 234; // error
 const obj1 = { name: 'pius', age: 20, adult: true }
 // obj: { id: string, age: number, adult: boolean }
 ```
-
 
 ## Best common type
 
@@ -68,10 +67,8 @@ const arr1 = [p1, p2, p3]; // arr1:Person[]
 const arr2 = [p2, p3]; // 
 ```
 
-위의 경우, arr2 변수의 타입이  arr2:(Korean | Japanese)[] 인 이유는 p2, p3 중에서 super type이 존재하지 않기 때문이다.
+위의 경우, arr2 변수의 타입이 arr2:(Korean | Japanese)[] 인 이유는 p2, p3 중에서 super type이 존재하지 않기 때문이다.
 
 ## Contextual Typing
-
-
 
 #타입스크립트/타입추론

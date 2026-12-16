@@ -1,71 +1,55 @@
 ---
 layout: post
-title: "[안드로이드] Wakelock"
-description: " "
+title: "Android WakeLock 사용법 — WAKE_LOCK 권한, 타임아웃 acquire, 배터리 누수 방지"
+description: "Android에서 절전 중 CPU 작업을 유지하는 PARTIAL_WAKE_LOCK 사용법과 권한 선언, 타임아웃 acquire·finally release 패턴, FLAG_KEEP_SCREEN_ON 차이를 정리한다."
 date: 2020-12-03
-tags: [android]
+lastmod: 2026-12-16
+tags: [android, java, kotlin]
 comments: true
 share: true
 ---
 
-## Android Wakelock
+Android에서 기기가 절전(Sleep) 상태로 들어가려 할 때 CPU가 작업을 마칠 수 있게 붙잡아 두려면 `PowerManager`의 **`PARTIAL_WAKE_LOCK`**을 사용한다. 반대로 화면만 꺼지지 않게 유지하는 목적이라면 `WakeLock` 대신 권한이 필요 없는 **`WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON`**을 쓰는 것이 공식 권장 방식이다.
 
-#### 1. Permission 선언
+## 1. 매니페스트 권한 선언
 
-제일 먼저 해야할 것은 permission을 선언하는 것입니다.
+`WAKE_LOCK`은 런타임 요청이 필요한 위험 권한은 아니므로 `AndroidManifest.xml`에 한 줄만 추가하면 된다.
 
-너무도 다행스러운 것은 동적 permission의 대상은 아니라는 것이네요.
+```xml
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+```
 
-아래와 같이 manifest에 선언해주면 됩니다.
+## 2. PARTIAL_WAKE_LOCK 획득과 해제 패턴
 
-
-#### 2. Cpu 깨어있도록 하기
-
-사용자의 휴대폰이 Sleep모드로 들어가도, 폰의 CPU가 깨어있다면 일정한 시간에 계산을 해서,
-
-화면을 켜고 소리를 플레이 하는 등의 과업을 수행할 수 있습니다.
-
-이것은 어떻게 하는 것일까요?
-
-Cpu가 깨어있도록 하는 것은,  안드로이드 시스템의 파워매니저로부터 wakeLock을 얻어와야 합니다.
-
-따라서, 파워 매니저를 얻어오기 위해,  getSystemService()메소드를 사용하구요.
-
-얻어온 파워매니저 객체에, newWakeLock 메소드를 사용해서 WakeLock객체를 얻어옵니다.
-
-이 때 첫번째 인자로, WakeLock Flag를 받는데요.
-
-어떤 wakeLock모드를 사용할 것인가에 대해서 선택하라는 것이구요.
-
-여기에 사용할 수 있는 주요 Flag들은  아래와 같습니다.
-
-PARTIAL_WAKE_LOCK 
-CPU가 깨어 있도록 하는 것으로, 화면과 키보드 백라이트는 꺼집니다.
-유저가 파워버튼을 누르면, 화면은 꺼지지만, CPU는 wakeLock이 release되기 전까지 계속 켜져 있습니다.
-ACQUIRE_CAUSES_WAKEUP
-WakeLock을 얻게 되었을 때, 화면을 보여지도록 하는 FLAG입니다.
-ON_AFTER_RELEASE
-WakeLock이 release되었을 때, 화면이 좀 더 켜져있도록 합니다.
-(참고로 deprecated된, FULL_WAKE_LOCK Flag등은 제외 하였습니다.
-
-공식문서에서는 WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON을 사용할 것을 권장하고 있네요)
-
-
-
-아래코드와 같이 구현할 수 있는데요. 위에서 얻어온 wakeLock객체에 acquire()메소드를 사용해서, WakeLock을 얻어오면 됩니다.
-
-#### 3. WakeLock Release
-
-
-WakeLock을 얻어서  Cpu가 깨어있도록 하는 것은 배터리를 소모하는 일입니다.
-따라서 원하는 시간에 과업을 마무리 했다면, release 해주어서 배터리소모를 줄여야 하는데요.
-
-release 하기 위해서, wakeLock객체에 release()메소드를 사용해주면 됩니다.
-
-
+예외가 발생해 `release()`를 건너뛰면 기기가 잠들지 못해 배터리가 급격히 소모된다. 그래서 **`acquire(timeoutMs)`에 반드시 상한 시간을 지정**하고, 작업은 `try / finally`로 감싸 `isHeld()`를 확인한 뒤 해제한다. 또한 태그 문자열은 Android Lint 권장 규칙에 따라 `앱이름:태그` 형태(`:` 포함)로 적는다.
 
 ```java
-PowerManager powerManager = (PowerManager) context.getSystemService(Context.POWER_SERVICE);
-PowerManager.WakeLock wl = powerManager.newWakeLock(WaklockFlag, "pushLibrary tag");
-wl.acquire(10000);
+PowerManager powerManager =
+        (PowerManager) context.getSystemService(Context.POWER_SERVICE);
+PowerManager.WakeLock wakeLock = powerManager.newWakeLock(
+        PowerManager.PARTIAL_WAKE_LOCK,
+        "MyApp:SyncWakeLock"
+);
+
+// 최대 10초까지만 유지되도록 타임아웃 지정
+wakeLock.acquire(10 * 1000L);
+try {
+    // 절전 중에도 마무리해야 하는 짧은 CPU 작업 수행
+} finally {
+    if (wakeLock.isHeld()) {
+        wakeLock.release();
+    }
+}
 ```
+
+## 3. 목적별 대안 비교
+
+`FULL_WAKE_LOCK`, `SCREEN_BRIGHT_WAKE_LOCK`, `SCREEN_DIM_WAKE_LOCK`은 모두 오래전에 deprecated되었다. 실제 요구사항에 맞춰 아래 API를 고른다.
+
+| 필요한 동작 | 권장 API | 비고 |
+| --- | --- | --- |
+| 동영상 재생·내비게이션 등 화면 켜짐 유지 | `window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)` | 권한 불필요, 앱을 떠나면 시스템이 자동 해제 |
+| 백그라운드 동기화·예약 작업 | `WorkManager` | 내부적으로 WakeLock과 Doze 제약을 대신 관리 |
+| 즉시 완료해야 하는 짧은 CPU 연산 | `PARTIAL_WAKE_LOCK` + `acquire(timeout)` | 반드시 `finally`에서 `release()` 호출 |
+
+참고: [Android Developers — Keep the device awake](https://developer.android.com/develop/background-work/background-tasks/awake/wakelock)

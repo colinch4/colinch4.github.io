@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[swift] Swift SimpleImageViewer 이미지 핀치 줌 애니메이션"
-description: " "
+title: "Swift SimpleImageViewer 이미지 핀치 줌 애니메이션"
+description: "이번 튜토리얼에서는 Swift를 사용하여 간단한 이미지 뷰어를 만드는 방법을 정리합니다. 이 이미지 뷰어는 사용자가 이미지를 핀치해서 줌인하고 줌아웃할 수 있는 애니메이션 효과가 있습니다. Xcode를 열고 새로운 Swift 프로젝트를 생성합니다."
 date: 2023-11-23
 tags: [swift]
 comments: true
@@ -10,7 +10,7 @@ share: true
 
 ![Swift](https://www.gstatic.com/devrel-devsite/v0717acb297ad06549ccdb10ce16719e3db01a6b841f9e140273b573644d07f8e/developers/images/touchicon-180.png)
 
-이번 튜토리얼에서는 Swift를 사용하여 간단한 이미지 뷰어를 만드는 방법을 알아보겠습니다. 이 이미지 뷰어는 사용자가 이미지를 핀치해서 줌인하고 줌아웃할 수 있는 애니메이션 효과가 있습니다.
+이번 튜토리얼에서는 Swift를 사용하여 간단한 이미지 뷰어를 만드는 방법을 정리합니다. 이 이미지 뷰어는 사용자가 이미지를 핀치해서 줌인하고 줌아웃할 수 있는 애니메이션 효과가 있습니다.
 
 ## 준비하기
 
@@ -69,4 +69,4 @@ override func viewDidLoad() {
 
 위의 튜토리얼에서는 Swift를 사용하여 간단한 이미지 뷰어를 만드는 방법을 알아보았습니다. 핀치 제스처를 사용하여 이미지를 줌인하고 줌아웃하는 애니메이션 효과를 추가했습니다. 이러한 기술을 응용하여 더 복잡한 이미지 뷰어를 구축할 수도 있습니다.
 
-더 자세한 내용은 [SwiftUI 공식 문서](https://developer.apple.com/documentation/swiftui)를 참조하시기 바랍니다.
+더 자세한 내용은 [SwiftUI 공식 문서](https://developer.apple.com/documentation/swiftui)를 참고하면 됩니다.

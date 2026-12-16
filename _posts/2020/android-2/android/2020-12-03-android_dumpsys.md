@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "[안드로이드] Dumpsys"
-description: " "
+title: "Android Dumpsys"
+description: "안드로이드를 개발하다보면 현재 시스템 상태에 대해서 궁금할 때가 있다. View Hierarchy라던지, 현재 Focus는 누가 가져갔는지 audio는 현재 누구한테 할당되어 있는지 등 이런 시스템 정보를 볼 수 있는 시스템 명령어가 dumpsys 이다."
 date: 2020-12-03
 tags: [android]
 comments: true
 share: true
 ---
-
-
 
 안드로이드를 개발하다보면 현재 시스템 상태에 대해서 궁금할 때가 있다. View Hierarchy라던지, 현재 Focus는 누가 가져갔는지 audio는 현재 누구한테 할당되어 있는지 등 이런 시스템 정보를 볼 수 있는 시스템 명령어가 **dumpsys** 이다. dumpsys를 통해 각 서비스들의 상태를 확인할 수 있다.
 
@@ -16,17 +14,17 @@ share: true
 
 터미널에서 아래와 같이 명령어를 입력하면 usb에 연결되어 있는 디바이스 쉘로 들어갈 수 있다.
 
-```
+```text
 adb shell
 ```
 
  단 여러 디바이스가 연결된 경우 다음과 같은 명령어를 사용하여 디바이스들을 확인하고
 
-```
+```text
 adb devices
 ```
 
-```
+```text
 List of devices attached
 1c7aafe73b037bce        device
 973c6678        device
@@ -35,11 +33,9 @@ List of devices attached
 
 그중에 원하는 디바이스 ID로 아래와 같이 접근 가능
 
-```
+```text
 adb -s 973c6678 shell
 ```
-
-
 
 ## 2. 원하는 시스템 상태 확인하기
 
@@ -47,7 +43,7 @@ adb -s 973c6678 shell
 
 예를 들어 Activity의 시스템 상태를 확인하기 activity Service에서 해당 dump를 제공해주며 아래와 같이 사용할 수 있다.
 
-```
+```text
 //명령어 
 adb shell dumpsys activity ${packageName}
 ```
@@ -82,10 +78,9 @@ TASK com.kakao.talk id=595 userId=0
                         ... 
 ```
 
-
 ### 그외 시스템 상태 확인하기
 
-```
+```text
 dumpsys ${service}
 ```
 
@@ -115,14 +110,12 @@ context.java에서 스트럭쳐를 보면 아래와 같이 서비스 이름들�
 
 외에도 많은 서비스 이름들이 있다. ACTIVITY_SERVICE의 이름인 'activity'를 활용하여 해당 ACTIVITY_SERVICE 상태를 알 수 있었다.
 
-
-
 ### 나오는 결과를 모르겠어..
 
  하지만 이렇게 보더라도 딱 보기에 알아볼 수 있는 메시지와 알아보기 어려운 메시지들이 있는데, 대체 이 메시지는 어떤걸 출력한거야? 라고 생각을 할 수 있다. 그럴 땐 해당 서비스의 dump라는 메서드를 확인해보면 된다. 
  예를 들어 audio Service에 dumpsys를 보면
  
- ```
+```text
  
 MediaFocusControl dump time: 오후 3:49:21
 
@@ -134,13 +127,12 @@ device:2
 ------------------------------
 device = 0
 ...
- ```
+```
  
 으로 시작하는데, 이 내용은 AudioService.java에 dump 메서드에 있다.
 
 ```java
 //AudioService
-
 
     @Override
     protected void dump(FileDescriptor fd, PrintWriter pw, String[] args) {
@@ -166,9 +158,6 @@ device = 0
     }
 
 ```
-    
-   
-   
 이렇게 모르는 메시지는 현재 어떤걸 출력하고 있는지 까지 확인할 수 있다.
 
 ## 결론..?

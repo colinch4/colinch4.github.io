@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[flutter] 플러터에서 useVisibilityDetector 훅(hook)을 사용한 가시성 제어"
-description: " "
+title: "플러터에서 useVisibilityDetector 훅(hook)을 사용한 가시성 제어"
+description: "가끔 화면에 특정 위젯이 나타나거나 사라질 때 이에 대한 이벤트를 다룰 필요가 있습니다. 이를 위해 플러터 프레임워크에서는 VisibilityDetector 위젯과 useVisibilityDetector 훅을 제공하여 위젯의 가시성 상태 변화에 대응할 수 있습니다."
 date: 2023-12-14
 tags: [flutter]
 comments: true
@@ -50,8 +50,6 @@ class MyApp extends HookWidget {
 
 이 예시에서 `useVisibilityDetector` 훅을 사용하여 `visible` 변수를 통해 위젯의 가시성 여부를 제어하고 있습니다.
 
-## 결론
+## 참고 자료
 
-`useVisibilityDetector` 훅을 사용하면 화면에 표시되는 위젯의 가시성 상태를 쉽게 감지하고, 이에 대한 이벤트를 핸들링할 수 있습니다. 이를 통해 사용자 경험을 개선하고 상호작용하는 위젯을 만들 수 있습니다.
-
-더 많은 정보는 [플러터 공식 문서](https://flutter.dev/docs)를 참고하시기 바랍니다.
+- [플러터 공식 문서](https://flutter.dev/docs)

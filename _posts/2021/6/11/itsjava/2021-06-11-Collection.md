@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[이것이자바다] chapter 15. 컬렉션 - 컬렉션 프레임워크(Collection Framework)"
-description: " "
+title: "이것이자바다 chapter 15. 컬렉션 - 컬렉션 프레임워크(Collection Framework)"
+description: "다수의 동일한 객체를 저장하고 필요할때마다 써야하는 상황이 올 때 어떤 방법을 통해 이 상황을 극복할 수 있을까? 제일 쉽게 생각나는 방법은 아마 배열을 이용하는 것일 것이다."
 date: 2021-06-11
 tags: [이것이자바다]
 comments: true
@@ -10,7 +10,6 @@ share: true
 
 ## chapter 15
 ## 컬렉션 프레임워크(Collection Framework)
-
 
 ### 컬렉션 프레임워크 소개 
 * 다수의 동일한 객체를 저장하고 필요할때마다 써야하는 상황이 올 때 어떤 방법을 통해 이 상황을 극복할 수 있을까? 제일 쉽게 생각나는 방법은 아마 배열을 이용하는 것일 것이다. 하지만 배열은 저장할 수 있는 객체 수가 배열을 생성할 때 정해져서 불특정 다수의 객체를 저장하기에는 무리가 있고, 또 배열의 크기를 확 늘려버리자니 공간적 낭비가 심하다. 또 그러면 동적배열(ArrayList)을 사용하면 어떠냐고 물어봐도 문제가 있다. 배열의 요소를 삭제했을때 해당 인덱스는 비게 되어 배열의 상태가 낱알이 바진 옥수수처럼 될 수 있고 이를 또 재정비해야 할 필요성이 있다.
@@ -24,5 +23,4 @@ share: true
 |---------------|---------|-----|--------------------------|
 | Collection    |   List  | - 순서를 유지하고 저장<br> -중복 저장 가능 |ArrayList, Vector, LinkedList|
 | Collection    |   Set   | - 순서를 유지하지 않고 저장 <br> - 중복 저장 안됨  |HashSet,TreeSet   | 
-| Map           |         | - 키와 값의 쌍으로 저장 <br> - 키는 중복 저장 안됨 |HashMap, Hahtable, TreeMap, Properties | 
-
+| Map           |         | - 키와 값의 쌍으로 저장 <br> - 키는 중복 저장 안됨 |HashMap, Hahtable, TreeMap, Properties |

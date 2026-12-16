@@ -1,20 +1,20 @@
 ---
 layout: post
 title: "npm 에러 해결하기 (Troubleshooting npm errors)"
-description: " "
+description: "Node.js를 사용하여 프로젝트를 개발하고 있다면, npm이 필수 도구입니다. npm은 다양한 패키지를 설치하고 의존성을 관리하는 등의 작업을 수행할 수 있습니다. 그러나 때로는 npm 설치 또는 실행 중에 발생하는 에러를 해결해야 할 때가 있습니다."
 date: 2023-11-10
 tags: [npm]
 comments: true
 share: true
 ---
 
-Node.js를 사용하여 프로젝트를 개발하고 있다면, npm이 필수 도구입니다. npm은 다양한 패키지를 설치하고 의존성을 관리하는 등의 작업을 수행할 수 있습니다. 그러나 때로는 npm 설치 또는 실행 중에 발생하는 에러를 해결해야 할 때가 있습니다. 이번 글에서는 주요 npm 에러와 해결 방법을 살펴보겠습니다.
+Node.js를 사용하여 프로젝트를 개발하고 있다면, npm이 필수 도구입니다. npm은 다양한 패키지를 설치하고 의존성을 관리하는 등의 작업을 수행할 수 있습니다. 그러나 때로는 npm 설치 또는 실행 중에 발생하는 에러를 해결해야 할 때가 있습니다. 
 
 ## 1. `npm install` 오류
 
 `npm install` 명령을 실행할 때 가장 흔하게 발생하는 에러 중 하나는 `ERR!` 메시지와 함께 설치가 실패하는 경우입니다. 다음은 오류 메시지의 일부분입니다.
 
-```
+```bash
 npm ERR! code E404
 npm ERR! 404 Not Found - GET https://registry.npmjs.org/package-name - Not found
 ```
@@ -29,7 +29,7 @@ npm ERR! 404 Not Found - GET https://registry.npmjs.org/package-name - Not found
 
 `npm start` 명령을 사용하여 서버를 실행하려고 할 때도 여러 가지 오류가 발생할 수 있습니다. 가장 일반적인 오류 중 하나는 포트 충돌입니다. 다음은 오류 메시지의 예입니다.
 
-```
+```text
 Error: listen EADDRINUSE: address already in use :::3000
 ```
 

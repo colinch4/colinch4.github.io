@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[Fluent Python] 5장 일급 함수"
-description: " "
+title: "Fluent Python 5장 일급 함수"
+description: "\"일급 객체로서의 함수\"를 줄여서 \"일급 함수\"라고 한다. 일급 객체는 다음과 같이 정의한다. 데이터 구조체의 변수나 요소에 할당할 수 있다. 함수 인수로 전달할 수 있다. 함수 결과로 반환할 수 있다."
 date: 2021-06-17
 tags: [book]
 comments: true
@@ -23,7 +23,7 @@ share: true
 
 고위함수: 함수를 인수로 받거나, 함수를 결과로 반환하는 함수
 
-```apply()```는 파이썬 2.3에서 중단이 예고되고, 파이썬3에서 제거되었다. ```apply(fn, args, kwargs)``` 대신 ```fn(*args, **kwargs)```로 작성하면 된다.
+`apply()`는 파이썬 2.3에서 중단이 예고되고, 파이썬3에서 제거되었다. `apply(fn, args, kwargs)` 대신 `fn(*args, **kwargs)`로 작성하면 된다.
 
 map(), filter(), reduce() 는 지능형 리스트나 제너레이터로 표현가능하고, 후자가 가독성이 더 좋다.
 
@@ -54,7 +54,7 @@ map(), filter(), reduce() 는 지능형 리스트나 제너레이터로 표현�
 
 위치매개 변수와 키워드 전용 매개변수: 함수에서 ```*``` 혹은 ```**```를 이용해서 다수의 매개변수를 받을 수 있다.
 
-```inspect``` 모듈을 이용하면 좀 더 깔끔하게 매개변수를 알아내고 이용할 수 있다. ```signature``` 함수가 있다.
+`inspect` 모듈을 이용하면 좀 더 깔끔하게 매개변수를 알아내고 이용할 수 있다. `signature` 함수가 있다.
 
 ## 함수 애너테이션
 
@@ -64,11 +64,11 @@ map(), filter(), reduce() 는 지능형 리스트나 제너레이터로 표현�
 
 operator와 functools를 이용하여 함수형 코딩 스타일을 이용할 수 있다.
 
-```reduce()```함수를 이용하여, ```reduce(mul, range(1, n+1))```로 팩토리얼을 구현할 수 있다.
+`reduce()`함수를 이용하여, `reduce(mul, range(1, n+1))`로 팩토리얼을 구현할 수 있다.
 
-```itemgetter()```와 ```attrgetter()``` 함수를 이용하여 람다함수를 대체할 수 있다. ```itemgetter(1)```은 ```lamda fields: fields[1]```과 동일하다.
+`itemgetter()`와 `attrgetter()` 함수를 이용하여 람다함수를 대체할 수 있다. `itemgetter(1)`은 `lamda fields: fields[1]`과 동일하다.
 
-```methodcaller()```는 런타임에 함수를 생성할 수 있는데, ```functools.partial()```함수와 유사하게 일부 인수를 고정할 수 있다.
+`methodcaller()`는 런타임에 함수를 생성할 수 있는데, `functools.partial()`함수와 유사하게 일부 인수를 고정할 수 있다.
 
 ## 더 읽을거리
 

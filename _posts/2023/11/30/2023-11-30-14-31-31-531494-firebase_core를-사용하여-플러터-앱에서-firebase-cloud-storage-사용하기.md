@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[flutter] Firebase_core를 사용하여 플러터 앱에서 Firebase Cloud Storage 사용하기"
-description: " "
+title: "Firebase_core를 사용하여 플러터 앱에서 Firebase Cloud Storage 사용하기"
+description: "Firebase는 Google이 개발한 모바일 및 웹 앱 개발을 위한 플랫폼입니다. Firebase Cloud Storage는 Firebase의 기능 중 하나로, 클라우드에서 파일을 저장하고 관리하는 서비스입니다."
 date: 2023-11-30
 tags: [flutter]
 comments: true
 share: true
 ---
 
-Firebase는 Google이 개발한 모바일 및 웹 앱 개발을 위한 플랫폼입니다. Firebase Cloud Storage는 Firebase의 기능 중 하나로, 클라우드에서 파일을 저장하고 관리하는 서비스입니다. 이번에는 Flutter 앱에서 Firebase Cloud Storage를 사용하는 방법에 대해 알아보겠습니다.
+Firebase는 Google이 개발한 모바일 및 웹 앱 개발을 위한 플랫폼입니다. Firebase Cloud Storage는 Firebase의 기능 중 하나로, 클라우드에서 파일을 저장하고 관리하는 서비스입니다. 이번에는 Flutter 앱에서 Firebase Cloud Storage를 사용하는 방법에 대해 정리합니다.
 
 ## 1. Firebase 프로젝트 설정하기
 Firebase Cloud Storage를 사용하기 위해서는 먼저 Firebase 프로젝트를 생성하고 설정해야 합니다. Firebase 콘솔에 접속하여 새 프로젝트를 생성한 후, Firebase Cloud Storage를 활성화해주세요. Firebase 프로젝트 설정이 완료되면 해당 프로젝트와 연결된 키 파일을 다운로드 받아 안전한 곳에 보관해두세요.
@@ -72,9 +72,6 @@ Future<void> downloadImage(String downloadURL) async {
 `firebase_storage` 패키지를 가져온 후 `_storage` 변수에 `FirebaseStorage.instance`를 할당합니다. `_image` 변수에 업로드할 이미지 파일을 설정하고, `uploadImage` 함수를 호출하면 해당 이미지 파일이 Cloud Storage에 업로드됩니다. `_downloadURL` 변수에는 업로드한 이미지 파일의 다운로드 URL이 할당됩니다.
 
 `downloadImage` 함수를 호출하면 다운로드할 이미지 URL을 인자로 받고 해당 이미지 파일을 지정된 경로에 다운로드합니다.
-
-## 결론
-이제 Flutter 앱에서 Firebase Cloud Storage를 사용하는 방법에 대해 알아보았습니다. Firebase Core를 초기화하고, Firebase Cloud Storage를 사용하여 파일을 업로드 및 다운로드하는 기능을 구현할 수 있습니다. Firebase Cloud Storage의 다양한 기능을 활용하여 앱에 필요한 파일 관리 기능을 구현해보세요.
 
 ## 참고 자료
 - [Firebase 공식 문서](https://firebase.google.com/docs/flutter/setup?platform=android)

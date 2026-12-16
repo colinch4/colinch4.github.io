@@ -1,14 +1,13 @@
 ---
 layout: post
-title: "[스프링] 스프링 시큐리티와 CSRF(Cross-Site Request Forgery) 방어"
-description: " "
+title: "스프링 시큐리티와 CSRF(Cross-Site Request Forgery) 방어"
+description: "웹 애플리케이션에서 사용자 요청을 처리할 때, CSRF(Cross-Site Request Forgery) 공격에 대한 방어가 필요하다. CSRF는 인증된 사용자가 악의적인 웹 사이트를 통해 비밀 요청을 전송하는 공격이다."
 date: 2023-12-21
 tags: [스프링]
 comments: true
 share: true
 ---
 
-## 개요
 웹 애플리케이션에서 사용자 요청을 처리할 때, CSRF(Cross-Site Request Forgery) 공격에 대한 방어가 필요하다. **CSRF**는 인증된 사용자가 악의적인 웹 사이트를 통해 비밀 요청을 전송하는 공격이다. 스프링 시큐리티를 사용하여 CSRF 공격을 방어할 수 있다. 
 
 ## 스프링 시큐리티 설정

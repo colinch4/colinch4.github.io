@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections와 관련된 보안 취약점 및 대응 방안"
-description: " "
+title: "Java Apache Commons Collections와 관련된 보안 취약점 및 대응 방안"
+description: "Apache Commons Collections는 자바 개발자들이 자주 사용하는 유용한 라이브러리입니다. 그러나 최근에는 이 라이브러리에서 보안 취약점이 발견되었습니다."
 date: 2023-11-30
 tags: [java]
 comments: true

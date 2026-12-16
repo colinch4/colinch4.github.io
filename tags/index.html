@@ -2,16 +2,58 @@
 layout: page
 title: 태그
 permalink: /tags/
+description: "Python, JavaScript, Flutter, Java, Android, iOS, Docker 등 주제별 태그로 Colin's Blog의 기술 문서를 찾아본다."
 ---
-<p>태그를 선택하면 관련 글 목록을 볼 수 있다.</p>
-<ul class="pills tag-directory">
+<p>태그를 검색하거나 선택해 관련 글 목록을 볼 수 있다. 대분류로 보려면 <a href="{{ '/topics/' | relative_url }}">주제별 허브</a>를 이용한다.</p>
+
+<div class="search-form tag-filter-wrap">
+  <label for="tag-filter">태그 빠르게 찾기</label>
+  <div class="search-row">
+    <input type="search" id="tag-filter" placeholder="예: python, flutter, docker, sql" autocomplete="off">
+  </div>
+  <p id="tag-filter-status" class="muted-note" role="status"></p>
+</div>
+
+{% capture sorted_tags %}
 {% for entry in site.tags %}
-  {% assign tag_name = entry | first %}
-  {% assign tag_posts = entry | last %}
-  <li id="{{ tag_name | escape }}">
+  {% assign count_pad = entry[1].size | prepend: '000000' | slice: -6, 6 %}
+  {{ count_pad }}::{{ entry[0] }}::{{ entry[1].size }}||
+{% endfor %}
+{% endcapture %}
+{% assign tag_rows = sorted_tags | split: '||' | sort | reverse %}
+
+<ul class="pills tag-directory" id="tag-list">
+{% for row in tag_rows %}
+  {% assign item = row | strip %}
+  {% if item != '' %}
+    {% assign parts = item | split: '::' %}
+    {% assign tag_name = parts[1] %}
+    {% assign tag_count = parts[2] %}
+  <li id="{{ tag_name | escape }}" data-tag="{{ tag_name | downcase | escape }}">
     <a href="{{ '/archive/' | relative_url }}?tag={{ tag_name | url_encode }}">
-      {{ tag_name | escape }} <span>{{ tag_posts.size }}</span>
+      {{ tag_name | escape }} <span>{{ tag_count }}</span>
     </a>
   </li>
+  {% endif %}
 {% endfor %}
 </ul>
+
+<script>
+(() => {
+  const input = document.getElementById('tag-filter');
+  const list = document.getElementById('tag-list');
+  const status = document.getElementById('tag-filter-status');
+  if (!input || !list) return;
+  const items = Array.from(list.children);
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    let visible = 0;
+    for (const li of items) {
+      const match = !q || (li.dataset.tag || '').includes(q);
+      li.hidden = !match;
+      if (match) visible += 1;
+    }
+    status.textContent = q ? `"${input.value.trim()}" 일치 태그 ${visible}개` : '';
+  });
+})();
+</script>

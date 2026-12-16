@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[pandas] DataFrame loc"
-description: " "
+title: "pandas DataFrame loc"
+description: "위의 목차에서 DataFrame의 row와 column 차이를 보면 DataFrame의 row와 column을 다룰 때 작동하는것이 있고 작동하지 않는 방법이 있었다. 이를 해결해 주는 방법이 pandas DataFrame의 loc나 iloc를 이용하는 방법이 있다."
 date: 2020-12-04
 tags: [pandas]
 comments: true
@@ -36,13 +36,9 @@ df = pd.DataFrame(data,
 display(df)
 ```
 
-
-
 ## 원하는 행 DataFrame으로 추출하기
 
 > 우리가 지정해 둔 `index`를 사용해 indexing을 하면 `DataFrame`이 아닌 다음과 같이 `Series`로 return하게 된다. 이것은 `fancy indexing` 또는 `Boolean indexing`을 사용하면 해결된다.
-
-
 
 * 기본 indexing
 
@@ -56,8 +52,6 @@ print(df.loc['three'])      # Series
 ## Name: three, dtype: object
 ```
 
-
-
 * fancy indexing
 
 ```python
@@ -66,8 +60,6 @@ display(df.loc[['three']])  # DataFrame
 
 ![image-20200913000920671](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20200913000920671.png?raw=true)
 
-
-
 * Boolean indexing
 
 ```python
@@ -75,8 +67,6 @@ display(df.loc[df['이름']=='홍길동'])
 ```
 
 ![image-20200913000920671](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20200913000920671.png?raw=true)
-
-
 
 ## 원하는 열 DataFrame으로 추출하기
 
@@ -94,8 +84,6 @@ display(df.loc[:,'학점'])    # Series
 ## Name: 학점, dtype: float64
 ```
 
-
-
 * fancy indexing
 
 ```python
@@ -103,8 +91,6 @@ display(df.loc[:,['학점']])
 ```
 
 ![image-20200913002339558](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20200913002339558.png?raw=true)
-
-
 
 ## loc 예제
 
@@ -130,8 +116,6 @@ display(df.loc[df['이름']=='박동훈',['학점', '이름']])
 display(df.loc[df['이름']=='박동훈',['학점', '이름']])
 ```
 
-
-
 ##### Q3.  학점이 1.5 초과이고 2.5 미만인 모든 사람을 찾아서 학과, 이름, 학점을 DataFrame으로 출력하세요.
 
 ```python
@@ -139,8 +123,6 @@ display(df.loc[(df['학점']>1.5) & (df['학점']<2.5),'학과':'학점'])
 ```
 
 ![image-20200913004836096](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20200913004836096.png?raw=true)
-
-
 
 ##### Q4.  학점이 3.0 초과하는 사람을 찾아서 등급을 'A'로 설정한 후 출력하세요.
 

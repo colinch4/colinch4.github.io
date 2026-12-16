@@ -48,3 +48,15 @@ jobs:
       - name: Deploy to GitHub Pages
         id: publish
         uses: actions/deploy-pages@v4
+
+  notify-indexnow:
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+      - name: Notify IndexNow (Bing, Yandex, Naver)
+        continue-on-error: true
+        run: python3 scripts/submit_indexnow.py --mode recent --since 2026-12-01

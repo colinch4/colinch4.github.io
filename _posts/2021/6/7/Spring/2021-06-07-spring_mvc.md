@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[spring] Spring MVC 패턴 사용하기"
-description: " "
+title: "Spring MVC 패턴 사용하기"
+description: "- 비지니스 로직과 프레젠테이션 로직을 분리하기 위한 SW 설계패턴 - 이를 통해 사용자에게 보여지는 화면과 뒷단의 비지니스 로직이 서로 영향을 받지 않게 수정하고 유지보수 할 수 있음 - 이를 관심사의 분리."
 date: 2021-06-07
 tags: [springboot]
 comments: true
 share: true
 ---
-
 
 ## 🤹‍♀️ Spring MVC 패턴 사용하기
 
@@ -23,29 +22,29 @@ share: true
 
 #### Model(모델)
 
-    - 데이터나 비지니스 로직과 같은 어플리케이션 정보를 다룸 (Java Class)
-    - DB와 연동하여 사용자가 입/출력한 데이터를 처리
-    - 여러개의 데이터 변경(추가, 변경, 삭제)을 하나의 작업으로 묶는 트랜잭션 처리
-    - DAO, Service, VO 클래스 해당
+ - 데이터나 비지니스 로직과 같은 어플리케이션 정보를 다룸 (Java Class)
+ - DB와 연동하여 사용자가 입/출력한 데이터를 처리
+ - 여러개의 데이터 변경(추가, 변경, 삭제)을 하나의 작업으로 묶는 트랜잭션 처리
+ - DAO, Service, VO 클래스 해당
 
 #### View(뷰)
 
-    - 사용자에게 보여지는 화면 구성
-    - 모델이 처리한 데이터나 작업결과를 가지고 사용자에게 출력할 화면을 만듬
-    - HTML, CSS, JS등으로 웹 브라우저에서 출력될 UI를 만듬
-    - HTML과 JSP를 사용하여 작성 가능
+ - 사용자에게 보여지는 화면 구성
+ - 모델이 처리한 데이터나 작업결과를 가지고 사용자에게 출력할 화면을 만듬
+ - HTML, CSS, JS등으로 웹 브라우저에서 출력될 UI를 만듬
+ - HTML과 JSP를 사용하여 작성 가능
 
 #### Controller(컨트롤러)
 
-    - Model과 View사이의 상호작용 담당
-    - 클라이언트의 요청을 수행하는 담당 모델 컴포넌트를 호출
-    - 클라이언트가 데이터를 보냈다면 이를 적절히 가공하여 모델에게 전달
-    - 모델이 업무 수행을 완료하면 결과를 뷰에게 전달
-    - Servelt과 JSP로 작성 가능
+ - Model과 View사이의 상호작용 담당
+ - 클라이언트의 요청을 수행하는 담당 모델 컴포넌트를 호출
+ - 클라이언트가 데이터를 보냈다면 이를 적절히 가공하여 모델에게 전달
+ - 모델이 업무 수행을 완료하면 결과를 뷰에게 전달
+ - Servelt과 JSP로 작성 가능
 
 [MVC 패턴 도형화]
 
-![](./imgs/mvc/SpringMVC.png)
+![SpringMVC](/assets/images/legacy/65954e67-SpringMVC.png)
 
 <br>
 
@@ -59,11 +58,11 @@ share: true
 
 **[모델 아키텍처]**
 
-![](./imgs/mvc/architecture.png)
+![architecture](/assets/images/legacy/58d0a8e2-architecture.png)
 
 **[Front Controller]**
 
-![](./imgs/mvc/Fc.png)
+![Fc](/assets/images/legacy/4849da10-Fc.png)
 
 <br>
 <br>
@@ -83,7 +82,7 @@ share: true
 
 **[Spring MVC 구성요소]**
 
-![](./imgs/mvc/MVC.png)
+![MVC](/assets/images/legacy/fbc475ee-MVC.png)
 
 <br><br>
 
@@ -210,14 +209,14 @@ pageEncoding="UTF-8"%>
 
 [웹 브라우저 :index]
 
-![](./imgs/mvc/index.png)
+![index](/assets/images/legacy/4a87fd40-index.png)
 
 <br>
 
 [웹 브라우저 :Lee 조회한 userDetail]
-![](./imgs/mvc/search.png)
+![search](/assets/images/legacy/d5515a64-search.png)
 
-3.  전체 리스트 받아오도록 코드 추가
+3. 전체 리스트 받아오도록 코드 추가
 
 **[UserController.java]**
 
@@ -270,10 +269,10 @@ public String getUsers(Model model) {
 
 [웹 브라우저 : userLsit]
 
-![](./imgs/mvc/userList.png)
+![userList](/assets/images/legacy/dd18f00b-userList.png)
 
-4.  전체 리스트의 USERID 클릭 시, 상세페이지로 이동하도록 코드 추가
-    [userList.jsp]
+4. 전체 리스트의 USERID 클릭 시, 상세페이지로 이동하도록 코드 추가
+ [userList.jsp]
 
 ```html
   <body>
@@ -302,12 +301,12 @@ public String getUsers(Model model) {
 <br>
 
 [웹 브라우저: 리스트의 이름 클릭 시]
-![](./imgs/mvc/userSearch.png)
+![userSearch](/assets/images/legacy/c36b9b41-userSearch.png)
 
 <br>
 
-5.  코드 내에서 .jsp 확장자를 생략하고 이미 spring\*beans.xml에서 컴포넌트로 등록된 Controller를 재설정하도록 xml 설정
-    [spring_beans***mvc**.xml]
+5. 코드 내에서 .jsp 확장자를 생략하고 이미 spring\*beans.xml에서 컴포넌트로 등록된 Controller를 재설정하도록 xml 설정
+ [spring_beans***mvc**.xml]
 
 ```xml
 	<!-- JSP 확장명 생략할 수 있도록 설정 -->
@@ -317,7 +316,6 @@ public String getUsers(Model model) {
 		<property name="prefix" value="/" />
 		<property name="suffix" value=".jsp" />
 	</bean>
-
 
 	<!-- component를 스캔해주는 설정 / controller관련만 어노테이션만 컴포넌트로 스캔하도록 여기서 설정 -->
 	<!-- 이미 설정되어 있던 spirng_beans에서는 Controller를 exclude하는 설정을 해줘야 함  -->
@@ -459,7 +457,7 @@ public String getUsers(Model model) {
 
 [웹 페이지 : userInsert.jsp]
 
-![](./imgs/mvc/insertForm.png)
+![insertForm](/assets/images/legacy/1b5be775-insertForm.png)
 
 <br>
 
@@ -467,4 +465,4 @@ public String getUsers(Model model) {
 
 - 유저 등록 후 유저 리스트로 redirect
 
-![](./imgs/mvc/insertList.png)
+![insertList](/assets/images/legacy/565d8bfa-insertList.png)

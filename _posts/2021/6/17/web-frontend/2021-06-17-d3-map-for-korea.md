@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[web] D3를 이용해서 한국지도 그리기"
-description: " "
+title: "web D3를 이용해서 한국지도 그리기"
+description: "Shp file 이용하여 직접 맵구현 실패 기존 예제 활용 + v4변경 2015년 후반기부터 d3.js로 웹에서 지도를 그리고 있는데, 꽤나 결과물이 좋았다. 주로 미국 지도를 그렸기 때문에 한국 지도도 동일하게 적용가능할 것으로 생각했었다."
 date: 2021-06-17
 tags: [web]
 comments: true
@@ -46,7 +46,7 @@ TM 좌표를 변환하기 위한 코드를 찾아서 적용해 보았으나, 역
 
 * [D3로 우리나라 인구밀도 시각화하기](http://bl.ocks.org/e9t/55699e9fa8c3eb7fe40c)
 * 예제 복원을 위한 raw data link는 다음과 같다.
-  * [http://bl.ocks.org/e9t/raw/55699e9fa8c3eb7fe40c/6525e2b8c571c825fefff58948172215da89ed12/](http://bl.ocks.org/e9t/raw/55699e9fa8c3eb7fe40c/6525e2b8c571c825fefff58948172215da89ed12/)
+ * [http://bl.ocks.org/e9t/raw/55699e9fa8c3eb7fe40c/6525e2b8c571c825fefff58948172215da89ed12/](http://bl.ocks.org/e9t/raw/55699e9fa8c3eb7fe40c/6525e2b8c571c825fefff58948172215da89ed12/)
 
 d3.js v3를 기준으로 작성되었는데, d3.js가 v4를 발표하면서 일부 함수명이 바뀌었다. 향후 코드 관리를 위하여 처음부터 v4를 기준으로 코드를 작성하기로 결정하였다.
 예제 코드에서 바뀐 점은 다음과 같다.

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[etc] Native / Web / Hybrid App"
-description: " "
+title: "etc Native / Web / Hybrid App"
+description: "네이티브 앱은 우리가 흔히 말하는 ' 어플리케이션 ' 을 의미 합니다. 모바일 기기에 최적화 된 언어로 개발 된 앱으로 안드로이드 SDK를 이용해 Java (자바) 언어로 만드는 앱과 iOS 기반 SDK를 이용해 Swift (스위프트) 로 만드는 대부분의 앱이 여기에."
 date: 2021-06-18
 tags: [개발]
 comments: true
@@ -10,15 +10,11 @@ share: true
 
 ## Native / Web / Hybrid App
 
-
-
 ## 1. Native App
 
 네이티브 앱은 우리가 흔히 말하는 ' 어플리케이션 ' 을 의미 합니다. 모바일 기기에 최적화 된 언어로 개발 된 앱으로 안드로이드 SDK를 이용해 Java (자바) 언어로 만드는 앱과 iOS 기반 SDK를 이용해 Swift (스위프트) 로 만드는 대부분의 앱이 여기에 속한다고 할 수 있습니다.
 
 ![Native App](https://mblogthumb-phinf.pstatic.net/MjAxNzA1MjNfMTYy/MDAxNDk1NTI0ODM5MTE4.TdQ3eHqNonWO6s_iP3--wu22JtO-plhsjTRxlC0UsU0g.jGJOzygOWVumEielqLMAo9PHzLizIpBRgqfPKFsUvPog.PNG.acornedu/02_%25EB%2584%25A4%25EC%259D%25B4%25ED%258B%25B0%25EB%25B8%258C%25EC%2595%25B1.png?type=w800)
-
-
 
 ### 네이티브 앱의 <span style="color: red;">장점</span>
 
@@ -26,17 +22,11 @@ share: true
 - 네이티브 API를 호출하여 사용함으로 플랫폼과 밀착되어 있습니다.
 - 해당 언어에 익숙한 사용자라면 좀 더 쉽게 접근할 수 있습니다.
 
-
-
 ### 네이티브 앱의 <span style="color: red;">단점</span>
 
 - 플랫폼에 한정적 입니다.
 - 해당 플랫폼에서 요구하는 언어에 제약적입니다. 따라서 언어와 플랫폼을 다루는데
-  익숙해야 합니다.
-
-
-
-
+ 익숙해야 합니다.
 
 ## 2. 모바일 웹앱 ( Web + App )
 
@@ -49,17 +39,11 @@ share: true
 
 모바일 웹은 모바일에서 PC용 사이트의 글자폰트와 이미지 , 터치 아이콘 , 플래시 등 데스크탑 브라우저에서 실행되는 기능을 모바일에 맞추어 표현한 사이트를 의미합니다. 쉽개말해 , PC용 홈페이지를 모바일 스크린의 크기에 맞춰 줄여 놓은 것이라고 생각하시면 됩니다.
 
-
-
-
-
 ### **모바일 웹앱의** <span style="color: red;">장점</span>
 
 ■ 웹사이트를 보는 것이기 때문에 따로 설치할 필요가 없습니다.
 ■ 모든 기기와 브라우저에서 접근할 수 있습니다.
 ■ 별도 설치 및 승인과정이 필요치 않아 유지보수가 용이 합니다.
-
-
 
 ### **모바일 웹앱의** <span style="color: red;">**단점**</span>
 
@@ -67,13 +51,9 @@ share: true
 ■ 친화적인 터치 앱을 개발하기가 약간 번거로운 점이 있습니다. (까다로움)
 ■ 네이티브 , 하이브리드 앱보다 실행이 까다롭습니다. (브라우저를 열고 검색해 들어가야 합니다.)
 
-
-
 ## 3. 하이브리드 앱
 
 하이브리드 앱은 기본적으로 ' 네이티브앱 + 웹앱 ' 이라고 생각하시면 쉽습니다. 일반적으론 네이티브웹에 웹view를 띄워 웹앱을 실행 시키는 것이 보편적이며 양쪽의 API 를 모두 사용할 수 있는것이 큰 장점 입니다.
-
-
 
 ### **하이브리드 APP의** <span style="color: red;">장점</span>
 

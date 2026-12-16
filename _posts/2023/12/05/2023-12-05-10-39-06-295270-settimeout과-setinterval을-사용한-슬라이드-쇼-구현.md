@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[javascript] setTimeout과 setInterval을 사용한 슬라이드 쇼 구현"
-description: " "
+title: "JavaScript setTimeout과 setInterval을 사용한 슬라이드 쇼 구현"
+description: "많은 웹사이트에서 이미지나 콘텐츠를 자동으로 슬라이드하는 슬라이드 쇼를 본 적이 있을 것입니다. 이번 블로그에서는 JavaScript의 setTimeout과 setInterval 함수를 사용하여 간단한 슬라이드 쇼를 구현하는 방법을 정리합니다."
 date: 2023-12-05
 tags: [javascript]
 comments: true
 share: true
 ---
 
-많은 웹사이트에서 이미지나 콘텐츠를 자동으로 슬라이드하는 슬라이드 쇼를 본 적이 있을 것입니다. 이번 블로그에서는 JavaScript의 `setTimeout`과 `setInterval` 함수를 사용하여 간단한 슬라이드 쇼를 구현하는 방법을 알아보겠습니다.
+많은 웹사이트에서 이미지나 콘텐츠를 자동으로 슬라이드하는 슬라이드 쇼를 본 적이 있을 것입니다. 이번 블로그에서는 JavaScript의 `setTimeout`과 `setInterval` 함수를 사용하여 간단한 슬라이드 쇼를 구현하는 방법을 정리합니다.
 
 ## HTML 마크업
 

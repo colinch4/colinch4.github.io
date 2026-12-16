@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[python] Django REST framework에서의 API 문서화 방법"
-description: " "
+title: "Python Django REST framework에서의 API 문서화 방법"
+description: "Django REST framework은 강력하고 유연한 API 개발을 위한 프레임워크입니다. API를 개발할 때, 문서화는 중요한 요소입니다."
 date: 2023-11-29
 tags: [python]
 comments: true
 share: true
 ---
 
-Django REST framework은 강력하고 유연한 API 개발을 위한 프레임워크입니다. API를 개발할 때, 문서화는 매우 중요한 요소입니다. 이번 글에서는 Django REST framework에서 API 문서를 작성하는 방법에 대해 알아보겠습니다.
+Django REST framework은 강력하고 유연한 API 개발을 위한 프레임워크입니다. API를 개발할 때, 문서화는 중요한 요소입니다. 
 
 ## 1. DRF-Swagger
 
@@ -16,7 +16,7 @@ DRF-Swagger는 Django REST framework를 위한 확장 기능으로, API를 자�
 
 설치 방법은 다음과 같습니다:
 
-```python
+```bash
 pip install django-rest-swagger
 ```
 
@@ -50,7 +50,7 @@ DRF-YASG는 DRF-Swagger와 유사한 기능을 제공하는 Django REST framewor
 
 DRF-YASG를 설치하려면 다음 명령을 실행합니다:
 
-```python
+```bash
 pip install drf-yasg
 ```
 
@@ -118,7 +118,3 @@ class MyAPIView(APIView):
 ```
 
 이렇게 작성된 docstring은 API 문서를 생성하는 도구를 사용하면 자동으로 문서로 변환됩니다.
-
-## 마무리
-
-위에서 소개한 세 가지 방법을 사용하면 Django REST framework에서 API 문서를 작성할 수 있습니다. 선택한 방법에 따라 자동화된 문서 또는 수동으로 작성된 문서를 생성할 수 있습니다. 적절한 방법을 선택하여 API 문서화를 시작해보세요.

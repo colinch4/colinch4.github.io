@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[안드로이드] Fork Join Framework"
-description: " "
+title: "Android Fork Join Framework"
+description: "ForkJoinFramework는 쓰레드 풀의 일종이다. 보통의 쓰레드 풀과 다른 점은 ForkJoinPool은 큰 작업을 작은 작업 단위로 쪼개고, 그 것을 다른 CPU에서 병렬로 처리한 후에 결과를 취하는 방식을 가지고 있다는 점이다."
 date: 2020-12-03
 tags: [android]
 comments: true
@@ -21,22 +21,16 @@ ForkJoinFramework에서는 여러 CPU를 최대한 활용하면서 동기화와 
 3. 2번을 반복하다가 특정 쓰레드에서 더이성 Fork가 일어나지 않고 업무가 완료되면 그 결과를 부모 쓰레드에서 Join하여 값을 취한다.
 4. 3을 반복하다가 최초의 ForkJoinPool을 생성한 쓰레드로 값을 리턴하여 작업을 완료한다.
 
-
-
 <p float="left">
-  <img src="http://postfiles15.naver.net/20160609_158/2feelus_1465431425719GQ0V2_PNG/2016-06-09_at_9.17.47_AM.png?type=w2" width="300" />  
-  <img src="http://postfiles3.naver.net/20160609_162/2feelus_1465431425334z7mdz_PNG/2016-06-09_at_9.18.01_AM.png?type=w2" width="300" />
+ <img alt="ForkJoinFrameWork의 특징 요약" src="http://postfiles15.naver.net/20160609_158/2feelus_1465431425719GQ0V2_PNG/2016-06-09_at_9.17.47_AM.png?type=w2" width="300" /> 
+ <img alt="ForkJoinFrameWork의 특징 요약" src="http://postfiles3.naver.net/20160609_162/2feelus_1465431425334z7mdz_PNG/2016-06-09_at_9.18.01_AM.png?type=w2" width="300" />
 </p>
-
 
 ### ForkJoinPool의 성능의 핵심 : Work-Stealing
 
-
 기본적으로는 newCachedThreadPool이나 newFixedThreadPool처럼 ExecutorService의 구현체이다. 그러나 일반 ExecutorService 구현 클래스와는 기본적으로 다른점이 하나 존재하는데 work-stealing algorithm이 구현되어있다는 점이다.
 
-
 일반적으로 멀티쓰레드 프로그래밍을 할때 어려운 점중의 하나는 CPU자원을 골고루 사용하여 최대한의 성능을 뽑아내는 일이다. 정확히 어느정도의 CPU자원이 소모되는 일인지 가늠하기 힘든경우 Task를 어떻게 나누는지에 따라서 노는(Idle) CPU 시간이 많아질수도 있다.
-
 
 ForkJoinPool의 work-stealling은 이런 경우를 효과적으로 해결한다.
 
@@ -48,14 +42,6 @@ ForkJoinPool의 work-stealling은 이런 경우를 효과적으로 해결한다.
 6. A가 B에게 어떤 작업을 훔쳐가면되는지 알려주는데, 이 때 마땅한게 없다면 Fail메시지를 날린다. 
 7. B는 상황에 따라 A의 쓰레드에서 업무를 훔칠지 shared inbound queue에서 가져올지 결정한다.
 
-
-
-![](http://postfiles2.naver.net/20160610_241/2feelus_1465489835811BcaiD_PNG/2016-06-10_at_1.30.19_AM.png?type=w2)
-
-
-
-
-
-
+![2016 06 10 at 1.30.19 AM](http://postfiles2.naver.net/20160610_241/2feelus_1465489835811BcaiD_PNG/2016-06-10_at_1.30.19_AM.png?type=w2)
 
 출처 : http://blog.naver.com/PostView.nhn?blogId=2feelus&logNo=220732310413

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 검사"
-description: " "
+title: "Java Apache Commons Collections의 데이터 검사"
+description: "Apache Commons Collections 라이브러리는 자바 언어로 개발된 프로젝트에서 자료구조와 컬렉션 관련 유틸리티를 제공하는 라이브러리입니다. 이 라이브러리는 다양한 기능을 갖추고 있어 개발 과정에서 유용하게 활용될 수 있습니다."
 date: 2023-12-26
 tags: [java]
 comments: true
@@ -47,7 +47,3 @@ public class DataValidationExample {
 ```
 
 위 예시에서는 Apache Commons Collections 라이브러리의 `Predicate`와 `Validator`를 사용하여 각각 데이터를 검사하는 방법을 보여주고 있습니다.
-
-## 결론
-
-Apache Commons Collections 라이브러리를 사용하면 자바 프로그램에서 데이터 검사를 위한 다양한 유틸리티 클래스를 활용할 수 있습니다. 이를 통해 코드를 간소화하고 유지보수성을 높일 수 있으며, 안정적인 프로그램을 개발하는 데 도움이 될 것입니다.

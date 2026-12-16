@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[javascript] String과 Number 사이의 형변환"
-description: " "
+title: "JavaScript String과 Number 사이의 형변환"
+description: "문자열이 저장된 변수에 1을 해주면 된다. 다음의 예시와 같이 숫자가 저장되어 있는 문자열에 곱하기 1을 하면 숫자로 변환된다. 1 이외의 숫자를 곱하기 하면 그 곱한 수의 결과값이 number 형태로 형변환되어 출력된다. 숫자가 저장된 변수에 + \"\" 해주면 된다."
 date: 2021-01-14
 tags: [javascript]
 comments: true
 share: true
 ---
-
 
 ## String과 Number 사이의 형변환
 
@@ -18,8 +17,6 @@ share: true
 ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwcm16QzRSaUVEWUk](https://drive.google.com/uc?id=0B3Or0Wv2t1xwcm16QzRSaUVEWUk)
 
 다음의 예시와 같이 숫자가 저장되어 있는 문자열에 곱하기 1을 하면 숫자로 변환된다. 1 이외의 숫자를 곱하기 하면 그 곱한 수의 결과값이 number 형태로 형변환되어 출력된다.
-
-
 
 ## Number -> String
 

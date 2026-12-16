@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[이것이자바다] chapter 15. 컬렉션 - LIFO 와 FIFO 컬렉션"
-description: " "
+title: "이것이자바다 chapter 15. 컬렉션 - LIFO 와 FIFO 컬렉션"
+description: "후입선출(LIFO: Last In First Out)은 나중에 넣은 객체가 먼저 빠져나가는 자료구조를 말한다. 선입선출(FIFO: First In First Out)은 먼저 넣은 객체가 먼저 빠져나가는 자료구조를 말한다."
 date: 2021-06-11
 tags: [이것이자바다]
 comments: true
@@ -58,7 +58,7 @@ public class StackExample {
 
 > Queue
 
-* Queue 인터페이스는 FIFO 이다.  
+* Queue 인터페이스는 FIFO 이다. 
 
 | 리턴 타입 | 메소드      |  설명                                       |
 |-----------|-------------|---------------------------------------------|
@@ -132,7 +132,6 @@ Map<String,Integer> map = Collections.synchronizedMap(new HashMap<>());
 ```
 => Collections의 synchronizedMap()로 HashMap이 동기화되었다.<br>
 
-
 ## 병렬처리를 위한 컬렉션 
 
 => 동기화(Synchronized)된 컬렉션은 멀티 스레드 환경에서 안전할지는 몰라도, 성능이 나쁘다. 왜냐하면 한 스레드가 컬렉션을 처리하면 컬렉션이 **전체잠금**이 되어 다른 스레드들은 접근할 수 없어 처리 속도가 느려지기 때문이다. 따라서 멀티 스레드의 장점은 병렬적으로 처리하는 것인데 동기화 때문에 멀티스레드가 병렬적으로 처리할 수 없다. <br> 
@@ -140,7 +139,6 @@ Map<String,Integer> map = Collections.synchronizedMap(new HashMap<>());
 
 * ConcurrentHashMap을 사용하면 **스레드가 안전하면서도 멀티 스레드가 요소를 병렬적으로 처리할 수 있다.** 이것이 가능한 이유는 ConcurrentHashMap은 **부분(Segment)잠금**을 사용하기 때문이다. 
 * 컬렉션에 10개의 요소가 저장되어 있을 경우, 1개를 처리할 동안 전체 10개의 요소를 다른 스레드가 처리하지 못하도록 하는 것이 **전체 잠금**이라면, **처리하는 요소가 포함된 부분만 잠금하고 나머지 부분은 다른 스레드가 변경할 수 있도록 하는 것이 부분 잠금**이다. 따라서 ConcurrentHashMap을 사용하면 안전하면서도 병렬적으로 처리할 수 있어 빠르다. 
-
 
 ConcurrentHashMap 객체를 생성하는 코드<br>
 ```java
@@ -154,5 +152,3 @@ ConcurrentLinkedQueue 객체를 생성하는 코드 <br>
 ```java
 Queue<E> queue = new ConcurrentLinkedQueue<E>();
 ```
-
-

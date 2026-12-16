@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Spring IoC (Inversion of Control)"
-description: " "
+title: "Java Spring IoC (Inversion of Control)"
+description: "우리가 흔히 알고있는 방식은, 내가 사용할 의존성은 내가 직접 만드는 방식이다. (객체를 다음과 같이 직접 생성해준다던가...) 내가 사용할 의존성의 타입(or 인터페이스) 만 맞으면 무엇이든 상관없다."
 date: 2021-01-14
 tags: [java]
 comments: true
@@ -22,8 +22,6 @@ class OwnerController {
 }
 ```
 
-
-
 ### IoC: "내가 사용할 의존성? 누군가 알아서 주겠찌.. ㅇㅅㅇ"
 
 - 내가 사용할 의존성의 타입(or 인터페이스) 만 맞으면 무엇이든 상관없다.
@@ -42,11 +40,7 @@ class OwnerController {
 }
 ```
 
-
-
 bean: 스프링이 관리하는 객체들
-
-
 
 ## IoC container
 
@@ -61,9 +55,9 @@ ApplicationConetxt: BeanFactory를 상속받음
 
 - bean에 등록되어있는 것들은 서로간의 의존성 주입을 해줄 수 있다.
 
-  - 아래 예시의 코드에서, 생성자의 인자에 객체를 넣어주는 주체: spring IoC container (Application Context) 가 해당 타입의 bean을 찾아서 넣어주는 것.
+ - 아래 예시의 코드에서, 생성자의 인자에 객체를 넣어주는 주체: spring IoC container (Application Context) 가 해당 타입의 bean을 찾아서 넣어주는 것.
 
-    ```java
+```java
     class OwnerController {
     	private final OwnerRepository owners;
     	
@@ -71,17 +65,11 @@ ApplicationConetxt: BeanFactory를 상속받음
     		this.owners = clinicService;
     	}
     }
-    ```
+```
 
-  - 단, 의존성 주입은 bean끼리만 가능하다. (스프링 IoC 컨테이너 안에 있는 객체들끼리만 가능)
-
-
+ - 단, 의존성 주입은 bean끼리만 가능하다. (스프링 IoC 컨테이너 안에 있는 객체들끼리만 가능)
 
 ## Bean
-
-
-
-
 
 ### @Autowired
 
@@ -97,6 +85,3 @@ public void getBean() {
 ```
 
 - 생성자나 세터 등을 사용하여 의존성 주입을 하려고 할 때, IoC컨테이너 안에 담긴 bean들 중, 각 상황의 타입에 맞는 해당 빈을 찾아서 주입해주는 annotation
-
-  
-

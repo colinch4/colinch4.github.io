@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)를 이용한 자율주행차량 시뮬레이션"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)를 이용한 자율주행차량 시뮬레이션"
+description: "자율주행차량의 시뮬레이션은 이러한 시스템을 개발하고 테스트하는 데 중요한 부분입니다. ODE (Open Dynamics Engine)는 자율주행차량의 물리적 특성을 모델링하고 시뮬레이션하는 데 사용되는 강력한 오픈 소스 물리 엔진입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
@@ -12,7 +12,7 @@ share: true
 
 ## ODE 란 무엇인가요?
 
-ODE (Open Dynamics Engine)는 실시간 물리 시뮬레이션을 위한 오픈 소스 물리 엔진으로, 물체의 운동 및 상호작용을 모사하고 시각적으로 표현할 수 있도록 해줍니다. 이는 자율주행차량이 도로와 주변 환경에서 상호작용하는 것을 모방하는 데 매우 유용합니다.
+ODE (Open Dynamics Engine)는 실시간 물리 시뮬레이션을 위한 오픈 소스 물리 엔진으로, 물체의 운동 및 상호작용을 모사하고 시각적으로 표현할 수 있도록 해줍니다. 이는 자율주행차량이 도로와 주변 환경에서 상호작용하는 것을 모방하는 데 유용합니다.
 
 ## ODE의 주요 특징
 

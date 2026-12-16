@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)의 파라미터 최적화 및 튜닝"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)의 파라미터 최적화 및 튜닝"
+description: "Open Dynamics Engine (ODE)은 강력한 실시간 물리 엔진으로, 게임 및 시뮬레이션에 널리 사용됩니다. ODE를 사용하는 경우, 물체의 동작을 조정하기 위해 파라미터를 최적화하고 튜닝하는 것이 중요합니다."
 date: 2023-12-26
 tags: [c++]
 comments: true

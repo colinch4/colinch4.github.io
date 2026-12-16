@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 압축"
-description: " "
+title: "Java Apache Commons Collections의 데이터 압축"
+description: "Apache Commons Collections 라이브러리는 효율적인 데이터 압축 알고리즘을 구현하는 여러 유틸리티 클래스를 제공합니다. 이를 통해 데이터를 압축하여 저장 공간을 절약하고 데이터 전송 시간을 단축할 수 있습니다."
 date: 2023-12-26
 tags: [java]
 comments: true
@@ -49,10 +49,6 @@ public class DataCompressionExample {
     }
 }
 ```
-
-## 마무리
-
-Apache Commons Collections를 사용하면 데이터를 효율적으로 압축하고 해제할 수 있습니다. 이를 통해 시스템의 성능을 향상시키고, 저장 공간을 절약할 수 있습니다.
 
 ## 참고 자료
 

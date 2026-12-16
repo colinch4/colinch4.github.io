@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[디자인패턴] Decorator 패턴"
-description: " "
+title: "디자인패턴 Decorator 패턴"
+description: "스펀지 케이크와 같이 중심이 되는 오프젝트가 있을 때 이 오브젝트에 장식이 되는 기능을 하나씩 추가하면서 좀더 목적에 맞는 오브젝트를가 완성된다. 이와 같이 오브젝트에 장식을 해 나가는 디자인 패턴을 Decorator 패턴이라고 한다."
 date: 2021-06-09
 tags: [디자인패턴]
 comments: true
@@ -32,6 +32,8 @@ Decorator 패턴
 -	예제
 
 ![Decorator 패턴-예제](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzSFMzUnFfVXJOdTg)
+
+## 예제 코드
 
 ```java
 public class Main {

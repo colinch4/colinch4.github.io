@@ -1,20 +1,21 @@
 ---
 layout: post
-title: "[AWS] services - Analytics"
-description: " "
+title: "AWS services - Analytics"
+description: "Amazon Kinesis Data Streams 대규모 데이터 레코드 스트림을 실시간으로 수집하고 처리 + 가속화된 로그 및 데이터 피드 인테이크 및 처리 Amazon Kinesis Video Streams Amazon Kinesis Data Firehose."
 date: 2021-11-18
 tags: [aws]
 comments: true
 share: true
 ---
 
-
 Amazon Kinesis
 --
 
+## 핵심 정리
+
 + Amazon Kinesis Data Streams
 
- 대규모 데이터 레코드 스트림을 실시간으로 수집하고 처리
+대규모 데이터 레코드 스트림을 실시간으로 수집하고 처리
  > + 가속화된 로그 및 데이터 피드 인테이크 및 처리
  > + 실시간 측정치 및 보고
  > + 실시간 데이터 분석
@@ -69,7 +70,7 @@ Athena는 서버리스 서비스이므로 설정하거나 관리할 인프라가
 
 Amazon QuickSight
 --
->  데이터를 사용하여 시각적 객체를 구축하고, 애드혹 분석을 수행하고, 사업과 관련된 통찰을 빠르게 얻을 수 있는 신속한 비즈니스 분석 서비스입니다. Amazon QuickSight는 강력한 인 메모리 엔진(SPICE)을 사용하여 AWS 데이터 원본을 완벽하게 검색하고, 조직이 수십만 명의 사용자까지 규모를 조정할 수 있도록 하며, 속도와 응답성이 뛰어난 쿼리 성능을 제공합니다.
+> 데이터를 사용하여 시각적 객체를 구축하고, 애드혹 분석을 수행하고, 사업과 관련된 통찰을 빠르게 얻을 수 있는 신속한 비즈니스 분석 서비스입니다. Amazon QuickSight는 강력한 인 메모리 엔진(SPICE)을 사용하여 AWS 데이터 원본을 완벽하게 검색하고, 조직이 수십만 명의 사용자까지 규모를 조정할 수 있도록 하며, 속도와 응답성이 뛰어난 쿼리 성능을 제공합니다.
 
 Amazon EMR
 --
@@ -78,7 +79,6 @@ Amazon EMR
 > ### EMR 파일 시스템(EMRFS)
 > + 모든 Amazon EMR 클러스터가 Amazon EMR에서 Amazon S3로 직접 일반 파일을 읽고 쓸 수 있도록 하는 HDFS 구현
 > + EMRFS는 하둡과 함께 사용하기 위해 Amazon S3에 영구 데이터를 저장하는 편리한 기능을 제공하면서 동시에 일관성 보기 및 데이터 암호화 같은 기능도 제공
-
 
 Amazon Redshift
 --

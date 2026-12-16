@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[디자인패턴] 12. 팩토리 메서드 패턴 ( Factory Method Pattern )"
-description: " "
+title: "디자인패턴 12. 팩토리 메서드 패턴 ( Factory Method Pattern )"
+description: "팩토리 메서드 패턴(Factory Method Pattern)은 객체의 생성 코드를 별도의 클래스/메서드로 분리함으로써 객체 생성 변화에 대비하는데 유용한 패턴이다. 프로그램이 제공하는 기능은 상황에 따라 변경될 수 있다."
 date: 2020-04-01
 tags: [디자인패턴]
 comments: true
 share: true
 ---
-
 
 ## 1. 팩토리 메서드 패턴이란?
 
@@ -85,4 +84,3 @@ class B {
 변경하고 `A`, `B`클래스는 변경할 필요가 없게 된다.
 
 ## 2. 팩토리 메서드 패턴 예제 : 여러가지 방식의 엘리베이터 스케줄링 방법 지원하기
-

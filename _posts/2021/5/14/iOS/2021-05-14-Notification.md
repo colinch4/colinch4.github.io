@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[iOS] Notification"
-description: " "
+title: "iOS Notification"
+description: "User Notification 사용을 위한 import 사용자에게 알림 권한을 얻는다 권한을 요청하기 위한 코드로 requestAuthorization 메소드를 사용. 위에 option에서 badge를 제거하면 아래 그림과 같이 앱 위에 뜨는 숫자를 안나오게 할 수 있다."
 date: 2021-05-14
 tags: [ios]
 comments: true
@@ -33,8 +33,8 @@ share: true
 
 내용을 도와주는 클래스는 UNMutableNotificationContent입니다. 이 객체를 만들어 content를 설정. 이 외에도 subtitle 변수를 사용하여 부제목을 설정할 수도 있다.
 
-**4. 알림 트리거 지정**     
-알림이 언제 전송 될지 알려주기 위해서 특정시간, 시간간격, 위치변경을 기반으로 트리거를 설정할 수 있다.   
+**4. 알림 트리거 지정** 
+알림이 언제 전송 될지 알려주기 위해서 특정시간, 시간간격, 위치변경을 기반으로 트리거를 설정할 수 있다. 
 ![f6](https://user-images.githubusercontent.com/45002556/108618989-8366bf80-7465-11eb-891c-d590e60703f8.png)
 
 위 사진처럼 애플 문서에 트리거의 종류가 나와 있다.
@@ -45,8 +45,6 @@ share: true
 
 <img width="376" alt="f8" src="https://user-images.githubusercontent.com/45002556/108619055-a42f1500-7465-11eb-9a04-1c913fff2835.png">
 
-
 가운데 버튼을 누르면 다음과 같이 알람이 오도록 간단하게 push 알림 앱을 구현.
 
 <img width="371" alt="f9" src="https://user-images.githubusercontent.com/45002556/108619060-b1e49a80-7465-11eb-9546-677b54d29c20.png">
-

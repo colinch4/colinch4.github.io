@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[design] 버튼 숨기기 vs 비활성화"
-description: " "
+title: "design 버튼 숨기기 vs 비활성화"
+description: "버튼 또는 컨트롤러의 비활성 상태 (Inactive State)는 두가지로 표현할 수 있다. 버튼을 숨기거나 비활성화 된 상태(disabled)로 표시하는것이다. 명확하다. 현재 진행중인 작업에 필요한 버튼들만 보여준다. 공간을 활용할 수 있다."
 date: 2021-09-09
 tags: [개발]
 comments: true
 share: true
 ---
-
 
 ## 버튼 숨기기 vs 비활성화
 

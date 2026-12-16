@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] Boost.Unit_test_framework 라이브러리"
-description: " "
+title: "C++ Boost.Unit_test_framework 라이브러리"
+description: "Boost.Unittestframework은 다음과 같은 주요 기능을 제공합니다: 테스트 케이스 정의 및 구성 테스트 케이스 실행 및 결과 보고 검증 매크로와 별도의 테스트 수트 정의 테스트 수트 간 병합 및 실행 가능한 테스트 모음 생성."
 date: 2023-12-26
 tags: [c++]
 comments: true

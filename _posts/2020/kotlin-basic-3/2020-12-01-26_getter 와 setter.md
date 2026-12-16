@@ -1,24 +1,20 @@
 ---
 layout: post
-title: "[코틀린기초] 26. getter 와 setter"
-description: " "
+title: "코틀린기초 26. getter 와 setter"
+description: "코틀린에서는 프로퍼티만 선언해줘도 자동적으로 getter와 setter를 생성해준다. 단, 불변형인 val은 getter만 생성해준다. 프로퍼티 밑에 탭을 한칸 넣고 getter와 setter를 지정할 수 있다. field 를 사용하여 프로퍼티를 참조하는 변수로 사용한다."
 date: 2020-12-01
 tags: [kotlin]
 comments: true
 share: true
----  
-  
-  코틀린에서는 프로퍼티만 선언해줘도 자동적으로 getter와 setter를 생성해준다.
-  
-  단, 불변형인 val은 getter만 생성해준다.
-  
+---
+
+코틀린에서는 프로퍼티만 선언해줘도 자동적으로 getter와 setter를 생성해준다.
+ 단, 불변형인 val은 getter만 생성해준다.
 ## getter, setter 지정하기
-  
-  프로퍼티 밑에 탭을 한칸 넣고 getter와 setter를 지정할 수 있다.
+ 프로퍼티 밑에 탭을 한칸 넣고 getter와 setter를 지정할 수 있다.
  
-  **field** 를 사용하여 프로퍼티를 참조하는 변수로 사용한다. 안그러면 무한루프가 발생한다.
-  
-  ```
+ **field** 를 사용하여 프로퍼티를 참조하는 변수로 사용한다. 안그러면 무한루프가 발생한다.
+```kotlin
   class user(_id: Int, _name: String, _age:Int){
     val id: Int = _id
       get() = field   //여기에 id를 사용하게되면 계속 getter가 호출되어 무한루프가 발생!!!! 
@@ -36,11 +32,9 @@ share: true
        }    
   }
 
-  ```
-  
-  임시적인 보조 프로퍼티를 사용하여 구성할 수도 있다.
-  
-  ```
+```
+ 임시적인 보조 프로퍼티를 사용하여 구성할 수도 있다.
+```kotlin
   class user(_id: Int, _name: String, _age:Int){
     val id: Int = _id
     private var tempName:String? = null //  임시 프로퍼티 
@@ -61,15 +55,11 @@ share: true
         field = value + 10    // 커스텀 세터
        }    
   }
-  ```
-  
+```
 ## 프로퍼티 오버라이딩
-  
-  부모의 프로퍼티가 val 인 것을 자식이 var로 오버라이딩 가능
-  
-  그러나 반대의 경우는 불가능!! 
-  
-  ```
+ 부모의 프로퍼티가 val 인 것을 자식이 var로 오버라이딩 가능
+ 그러나 반대의 경우는 불가능!! 
+```kotlin
   open class First{
     open val x : Int = 0    //  오버라이딩 가능
       get(){
@@ -96,6 +86,4 @@ share: true
     println(second.x)   //  오버라이딩된 x
     println(second.y)   //  부모로부터 상속받은 y
   }
-  ```
-
-  
+```

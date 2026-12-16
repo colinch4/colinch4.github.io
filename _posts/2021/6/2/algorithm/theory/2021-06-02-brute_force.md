@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[알고리즘] Brute Force"
-description: " "
+title: "알고리즘 Brute Force"
+description: "알고리즘 Brute Force: 즉, 가능한 모든 경우의 수를 모두 탐색하면서 요구조건에 충족되는 결과만을 가져온다. Brute Force, 가까운 매장 찾기, 비가 내렸을 때 담기는 물의 총량을 계산하기 내용을 정리한다."
 date: 2021-06-02
 tags: [python]
 comments: true
 share: true
 ---
-
 
 ## Brute Force
 
@@ -69,7 +68,6 @@ def trapping_rain(buildings):
         total_height += max(0, upper_bound - buildings[i])
 
     return total_height
-
 
 ## 테스트
 print(trapping_rain([3, 0, 0, 2, 0, 4]))        # 10

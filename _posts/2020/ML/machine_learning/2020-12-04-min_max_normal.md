@@ -1,21 +1,18 @@
 ---
 layout: post
-title: "[머신러닝] Min-Max Normalization"
-description: " "
+title: "머신러닝 Min-Max Normalization"
+description: ">데이터가 가진 feature들의 scale이 심하게 차이나는경우 scale의 조정이 필요하다. >대표적으로 Min-Max Normalization과 Z-Score Normalization이 있지만 Min-Max Normalization에 대해서만 알아보도록 한다."
 date: 2020-12-04
 tags: [머신러닝]
 comments: true
 share: true
 ---
 
-
 ## Min-Max Normalization
 
 >데이터가 가진 feature들의 scale이 심하게 차이나는경우 scale의 조정이 필요하다.
 >
 >대표적으로 **Min-Max Normalization**과 **Z-Score Normalization**이 있지만 **Min-Max Normalization**에 대해서만 알아보도록 한다. **Min-Max Normalization**의 경우 data의 모든 feature들을 0과 1 사이의 scaling로 변환해준다.
-
-
 
 ## 공식
 
@@ -24,8 +21,6 @@ share: true
 > (최댓값=1, 최솟값=0)
 
 ![image-20201005183635131](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201005183635131.png?raw=true)
-
-
 
 ## 코드
 
@@ -77,4 +72,3 @@ print(scaled_data)
 ##  [1.        ]]
 
 ```
-

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[JavaScript] 코멘트 / 디버깅"
-description: " "
+title: "JavaScript 코멘트 / 디버깅"
+description: "JavaScript는 오류가 표시되기 때문에 HTML과 CSS와는 다르게 디버깅이 요긴하다.👏 JavaScript는 문법의 대부분을 Java와 C, C++로부터 차용하고 있으며, Awk, Perl, Python의 영향도 받았다."
 date: 2021-09-09
 tags: [javascript]
 comments: true

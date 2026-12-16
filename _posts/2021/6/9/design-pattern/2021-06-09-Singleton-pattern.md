@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[디자인패턴] Singleton 패턴"
-description: " "
+title: "디자인패턴 Singleton 패턴"
+description: "지장한 클래스의 인스턴스가 '절대로' 1개밖에 존재하지 않는 것을 '보증'하고 싶을 때, 인스턴스가 1개 밖에 존재하지 않는 것을 프로그램상에 표현하고 싶을 때 인스턴스가 한개밖에 존재하지 않는 것을 보증하는 패턴이 Singleton 패턴이다."
 date: 2021-06-09
 tags: [디자인패턴]
 comments: true
@@ -23,6 +23,8 @@ Singleton 패턴
 -	Singleton 패턴의 등장인물
 
 	-	Singleton 패턴에는 Singleton의 역할만 존재한다. Singleton 역할은 유일한 인스턴스를 얻기 위해 static 메소드를 가지고 있다. 이 메소드는 언제나 동일한 인스턴스를 반환한다.
+
+## 예제 코드
 
 ```java
 public class Main {

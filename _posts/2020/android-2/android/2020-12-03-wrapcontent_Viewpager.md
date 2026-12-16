@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[안드로이드] ViewPager에서 WrapContent가 동작하지 않을 때"
-description: " "
+title: "Android ViewPager에서 WrapContent가 동작하지 않을 때"
+description: "뷰페이저로 작업하다보면, wrapContent가 작동하지 않을 때가 있다. wrapContent는 하위뷰의 사이즈를 알아야하는데, 이를 알 수 없기 때문에 wrapContent는 정상작동하지 않고, matchparent로 작동하는 것을 알 수 있다."
 date: 2020-12-03
 tags: [android]
 comments: true
 share: true
 ---
-
 
 뷰페이저로 작업하다보면, wrapContent가 작동하지 않을 때가 있다. wrapContent는 하위뷰의 사이즈를 알아야하는데, 이를 알 수 없기 때문에 wrapContent는 정상작동하지 않고, match_parent로 작동하는 것을 알 수 있다.
 
@@ -18,6 +17,7 @@ share: true
 
 2번은 아래와 같은 코드를 사용하면 된다.
 
+## 예제 코드
 
 ```java
 public class WrapContentViewPager extends ViewPager {

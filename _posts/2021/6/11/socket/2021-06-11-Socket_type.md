@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[socket] A stream socket"
-description: " "
+title: "A stream socket"
+description: "two-way, sequenced, reliable flow of data. The socket type is SOCK\\STREAM, which, in the internet domain, uses Transmission Control Protocol(TCP) TCP."
 date: 2021-06-11
 tags: [network]
 comments: true
@@ -12,7 +12,7 @@ share: true
 
 * two-way, sequenced, reliable flow of data. The socket type is SOCK\_STREAM, which, in the internet domain, uses Transmission Control Protocol(TCP)
 
-* TCP 프로토콜을 사용한다. TCP 프로토콜은 양방향, 순서가 있는, 신뢰적인 프로토콜 방식이고 stream socket은 TCP 프로토콜을 사용한다.  
+* TCP 프로토콜을 사용한다. TCP 프로토콜은 양방향, 순서가 있는, 신뢰적인 프로토콜 방식이고 stream socket은 TCP 프로토콜을 사용한다. 
 * TCP 프로토콜은 상대방이 데이터를 제대로 받았는지 안받았는지(Ack/Nak) 확인할 수 있기 때문에 **신뢰성이 보장**된다.
 
 * TCP는 상대방이 제대로 데이터를 못받을 경우, 제대로 받을때까지 데이터를 재전송한다. 따라서 재전송하는 동안 **시간이 걸리는 단점이 있다. (신속하지 못하다.)**
@@ -38,4 +38,4 @@ UDP는 **신뢰성이 보장되지 않는다!**<br>
 
 ## A sequential packet socket
 ## A raw socket
-=> 두개는 많이 안쓴다. 
+=> 두개는 많이 안쓴다.

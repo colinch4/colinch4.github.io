@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[git] 커밋 수정하기"
-description: " "
+title: "Git 커밋 수정하기"
+description: "작업 후 이미 커밋을 작성했는데 조금 더 수정되거나, 커밋 메시지를 변경하고싶은 경우가 있다. 커밋 메시지를 수정하는 명령어는 아래와 같다. 이 명령은 가장 최근에 작성한 마지막 커밋 메시지를 편집할 수 있도록 텍스트 편집기를 열어준다."
 date: 2021-09-09
 tags: [git]
 comments: true
@@ -32,7 +32,7 @@ $ git add <file-path>
 
  주의할 점은 이미 원격 저장소에 `push` 한 후에는 커밋 내역을 수정해서는 안된다. 다른 작업자들이 내가 올린 사항을 가져갔을 경우 작업 내역이 꼬이게 되기 때문이다. 커밋 수정은 원격 저장소에 올리기 전, 로컬에서 이루어져야 한다.
 
- 만약 혼자 작업하는 저장소라면 커밋 히스토리를 깔끔하게 만들기 위해 아래와 같이  `-f` 옵션으로 올릴 수 있다.
+ 만약 혼자 작업하는 저장소라면 커밋 히스토리를 깔끔하게 만들기 위해 아래와 같이 `-f` 옵션으로 올릴 수 있다.
 
 ```bash
 $ git push -f origin master
@@ -74,7 +74,7 @@ pick a5f4a0d added cat-file
 ## Note that empty commits are commented out
 ```
 
-이 내용은 `git log` 명령어와는 반대로 HEAD 기준 역순으로 커밋을 나열해 보여준다.`rebase`는 명령에 입력된대로  `HEAD~3` 부터 적용하기 때문이다.
+이 내용은 `git log` 명령어와는 반대로 HEAD 기준 역순으로 커밋을 나열해 보여준다.`rebase`는 명령에 입력된대로 `HEAD~3` 부터 적용하기 때문이다.
 
 위 메시지에서 `pick` 이라는 단어를 `edit` 으로 수정하면 그 커밋을 수정할 수 있다. 가장 오래된 커밋을 수정하려면 아래와 같이 편집한다.
 
@@ -110,9 +110,6 @@ $ git commit --amend
 $ git rebase --continue
 ```
 
-
-
 ---
 
 참고자료: [Git - 히스토리 단장하기]([https://git-scm.com/book/ko/v1/Git-%EB%8F%84%EA%B5%AC-%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%8B%A8%EC%9E%A5%ED%95%98%EA%B8%B0](https://git-scm.com/book/ko/v1/Git-도구-히스토리-단장하기))
-

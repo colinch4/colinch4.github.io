@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[Tensorflow] Logistic Regression"
-description: " "
+title: "Tensorflow Logistic Regression"
+description: "TF2.x를 가지고 Logistic Regression 모델을 타이타닉 예제를 통해 구현해 본다. 쓰지 않을 독립변수가 있기 때문에 그러한 독립변수를 제거하고 문자로 표현된것을 숫자로 바꿔주는 작업이 필요하다."
 date: 2020-12-04
 tags: [tensorflow]
 comments: true
@@ -11,8 +11,6 @@ share: true
 ## Logistic Regression
 
 > **TF2.x**를 가지고 **Logistic Regression** 모델을 타이타닉 예제를 통해 구현해 본다.
-
-
 
 ## Library
 
@@ -34,10 +32,6 @@ from sklearn.model_selection import train_test_split
 
 ```
 
-
-
-
-
 ## Feature engineering
 
 > 쓰지 않을 독립변수가 있기 때문에 그러한 독립변수를 제거하고 문자로 표현된것을 숫자로 바꿔주는 작업이 필요하다.
@@ -51,17 +45,13 @@ display(df.head())
 
 ![image-20201015021637370](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201015021637370.png?raw=true)
 
-
-
-* 쓰지 않을 column 제거 : `PassengerId`, `Cabin`, `Ticket`, `Fare`, `Name`  삭제
+* 쓰지 않을 column 제거 : `PassengerId`, `Cabin`, `Ticket`, `Fare`, `Name` 삭제
 
 ```python
 training_data = df.drop(['PassengerId','Cabin','Ticket', 'Fare', 'Name'], axis=1)
 ```
 
 ![image-20201015021841745](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201015021841745.png?raw=true)
-
-
 
 * 결측치 확인 : `innull()` 을 통해 결측치를 확인해 본다.
 
@@ -77,8 +67,6 @@ print(training_data.isnull().sum())
 ## dtype: int64
 ```
 
-
-
 * `Sex` 처리 : `map` 함수를 사용해 처리한다.
 
 ```python
@@ -89,8 +77,6 @@ head
 
 ![image-20201015023532983](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201015023532983.png?raw=true)
 
-
-
 * `SibSp`, ` Parch ` 처리 : 하나의 변수 Family` 로 합쳐준다.
 
 ```python
@@ -99,8 +85,6 @@ training_data = training_data.drop(['SibSp', 'Parch'], axis=1)
 ```
 
 ![image-20201015023640286](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201015023640286.png?raw=true)
-
-
 
 * `Age` 처리 : **median** 값으로 결측치를 바꿔주고 Age binning을 해준다.
 
@@ -117,9 +101,7 @@ training_data.loc[(training_data['Age']>=50),'Age'] = 2
 
 ![image-20201015024431687](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201015024431687.png?raw=true)
 
-
-
-* `Embarked` 처리 :  결측치를 `Q`로 처리 하고 `map` 함수를 이용해 처리한다.
+* `Embarked` 처리 : 결측치를 `Q`로 처리 하고 `map` 함수를 이용해 처리한다.
 
 ```python
 training_data['Embarked'] = training_data['Embarked'].fillna('Q')
@@ -128,8 +110,6 @@ training_data['Embarked'] = training_data['Embarked'].map(embarked_mapping)
 ```
 
 ![image-20201015030014939](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201015030014939.png?raw=true)
-
-
 
 ## Data Split 및 Normalization
 
@@ -156,10 +136,6 @@ x_data_test_norm  = scaler_x.transform(x_data_test)
 del x_data_test
 del x_data_train
 ```
-
-
-
-
 
 ## Tensorflow 구현
 
@@ -197,8 +173,6 @@ print('TF2.0 정확도는 : {}'.format(keras_result))
 ## TF2.0 정확도는 : [0.5316909854091815, 0.78731346]
 ```
 
-
-
 * 그래프 그려보기
 
 ```python
@@ -215,8 +189,6 @@ plt.show()
 
 ![image-20201015032402799](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201015032402799.png?raw=true)
 
-
-
 ## sklearn 과 비교
 
 > 결과를 확인하기 위해 sklearn의 결과와 비교해 본다.
@@ -229,10 +201,6 @@ sklearn_result = sklearn_model.score(x_data_test_norm, t_data_test)
 print('sklearn의 정확도는 : {}'.format(sklearn_result))
 ## sklearn의 정확도는 : 0.7947761194029851
 ```
-
-
-
-
 
 ## 결론
 

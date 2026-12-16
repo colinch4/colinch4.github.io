@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[typescript] 타입스크립트와 GCP의 Firebase Cloud Messaging 연동 방법"
-description: " "
+title: "타입스크립트와 GCP의 Firebase Cloud Messaging 연동 방법"
+description: "GCP(Google Cloud Platform)의 Firebase Cloud Messaging(FCM)은 모바일 애플리케이션을 위한 메시지 전송을 지원하는 기능입니다. 이 기능을 타입스크립트 애플리케이션에 연동하는 방법을 확인합니다."
 date: 2023-12-18
 tags: [typescript]
 comments: true
 share: true
 ---
 
-GCP(Google Cloud Platform)의 Firebase Cloud Messaging(FCM)은 모바일 애플리케이션을 위한 메시지 전송을 지원하는 기능입니다. 이 기능을 타입스크립트 애플리케이션에 연동하는 방법을 살펴보겠습니다.
+GCP(Google Cloud Platform)의 Firebase Cloud Messaging(FCM)은 모바일 애플리케이션을 위한 메시지 전송을 지원하는 기능입니다. 이 기능을 타입스크립트 애플리케이션에 연동하는 방법을 확인합니다.
 
 ## 1. Firebase 프로젝트 설정
 
@@ -62,4 +62,4 @@ admin.messaging().send(message)
 
 위의 코드를 포함한 타입스크립트 애플리케이션을 실행하고, FCM으로 메시지를 성공적으로 전송하는지 확인합니다.
 
-이제 타입스크립트 애플리케이션과 GCP의 Firebase Cloud Messaging이 성공적으로 연동된 것을 확인할 수 있습니다. 만약 어떤 이슈가 발생한다면, [Firebase 문서](https://firebase.google.com/docs/cloud-messaging)를 참고하시기 바랍니다.
+이제 타입스크립트 애플리케이션과 GCP의 Firebase Cloud Messaging이 성공적으로 연동된 것을 확인할 수 있습니다. 만약 어떤 이슈가 발생한다면, [Firebase 문서](https://firebase.google.com/docs/cloud-messaging)를 참고하면 됩니다.

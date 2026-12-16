@@ -1,19 +1,16 @@
 ---
 layout: post
-title: "[머신러닝] Logistic Regression 0"
-description: " "
+title: "머신러닝 Logistic Regression 0"
+description: "Linear Regression과 별개로 Logistic Regression은 연속적인 값을 추록하는것이 아니라 Classification하는 하나의 방법이다."
 date: 2020-12-04
 tags: [머신러닝]
 comments: true
 share: true
 ---
 
-
 ## Logistic Regression 기초
 
 > Linear Regression과 별개로 Logistic Regression은 연속적인 값을 추록하는것이 아니라 **Classification**하는 하나의 방법이다. 
-
-
 
 ## classification (분류)
 
@@ -23,17 +20,15 @@ share: true
 
 * Binary classification : 2개중 1개로 분류한다.
 
-  통상적으로 0.5이상이면 1로 Pass, 0.5미만이면 0으로 Fail로 예측된다.
+ 통상적으로 0.5이상이면 1로 Pass, 0.5미만이면 0으로 Fail로 예측된다.
 
 * Multinomial classification: m개중 1개로 분류한다.
 
 * 예를 들면, 
 
-  E-mail 스팸 여부 예측, MRI 사진 분석 후 악성/일반 종양 여부, 신용카드 도난 카드 여부 등이 있다.
+ E-mail 스팸 여부 예측, MRI 사진 분석 후 악성/일반 종양 여부, 신용카드 도난 카드 여부 등이 있다.
 
 * 알고리즘으로는 SVM, Naive Bayse, Logistic Regression 등이 있다.
-
-
 
 ## Logistic Regression
 
@@ -43,11 +38,9 @@ share: true
 
 * Q. Linear Regression으로 Classification 하도록 학습과 예측을 할 수 있지 않을까?
 
-​        A. 직선이기 때문에 1이상의 값이 도출하는 등의 문제가 발생한다. 
+​ A. 직선이기 때문에 1이상의 값이 도출하는 등의 문제가 발생한다. 
 
 ![image-20201005022930513](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201005022930513.png?raw=true)
-
-
 
 ## Sigmoid 함수
 
@@ -62,8 +55,6 @@ share: true
 > Logistic Regression의 회귀 함수를 정의한다.
 
 ![image-20201005183431592](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201005183431592.png?raw=true)
-
-
 
 ## Cross Entropy
 

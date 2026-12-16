@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[Java8] 람다 표현식"
-description: " "
+title: "Java8 람다 표현식"
+description: "어디에, 어떻게 람다를 사용할까? 람다 활용: 실행 어라운드 패턴 1단계: 동작 파라미터화를 기억하라 2단계: 함수형 인터페이스를 이용해서 동작 전달 함수형 인터페이스와 람다"
 date: 2021-06-09
 tags: [java]
 comments: true
@@ -49,25 +49,25 @@ share: true
 	-	[Function 조합](#function-조합)
 -	[요약](#요약-1)
 
-### 람다란 무엇인가?
+## 람다란 무엇인가?
 
 -	`람다 표현식`은 메서드로 전달할 수 있는 익명함수를 단순화한 것이다.
 
 ![람다 표현식-설명](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzTS1kVXE2UVBPWm8)
 
-### 어디에, 어떻게 람다를 사용할까?
+## 어디에, 어떻게 람다를 사용할까?
 
-#### 함수형 인터페이스
+## 함수형 인터페이스
 
 -	`함수형 인터페이스`는 정확히 하나의 추상 메서드를 지정하는 인터페이스이다.
 -	`전체 표현식을 함수형 인터페이스의 인스턴스로 취급`(기술적으로 따지면 함수형 인터페이스를 concrete 구현한 클래스의 인스턴스)할 수 있다.
 -	`@Functionallnterface`는 함수형 인터페이스임을 가리키는 어노테이션이다.
 
-#### 함수 디스크립터
+## 함수 디스크립터
 
 -	함수형 인터페이스의 추상 메서드 시그너처는 람다 표현식의 시그너처를 가리킨다. 람다 표현식의 시그너처를 서술하는 메서드를 `함수 디스크립터`라고 부른다.
 
-### 람다 활용: 실행 어라운드 패턴
+## 람다 활용: 실행 어라운드 패턴
 
 -	실제 자원을 처리하는 코드를 설정과 정리 두 과정이 둘러싸는 형태를 `실행 어라운드 패턴`이라고 부른다.
 
@@ -82,7 +82,7 @@ public static String processFileLimited() throws IOException {
 }
 ```
 
-#### 1단계: 동작 파라미터화를 기억하라
+## 1단계: 동작 파라미터화를 기억하라
 
 -processFile 메서드만 다른 동작을 수행하도록 할 때 processFile의 동작을 파라미터화하는 것이다.
 
@@ -90,7 +90,7 @@ public static String processFileLimited() throws IOException {
 String twoLines = processFile((BufferedReader b) -> b.readLine() + b.readLine());
 ```
 
-#### 2단계: 함수형 인터페이스를 이용해서 동작 전달
+## 2단계: 함수형 인터페이스를 이용해서 동작 전달
 
 ```java
 @Functionallnterface
@@ -103,7 +103,7 @@ public static String processFile(BufferedReaderProcessor p) throws IOException {
 }
 ```
 
-#### 3단계: 동작 실행!
+## 3단계: 동작 실행!
 
 ```java
 public static String processFile(BufferedReaderProcessor p) throws IOException {
@@ -113,7 +113,7 @@ public static String processFile(BufferedReaderProcessor p) throws IOException {
 }
 ```
 
-#### 4단계:람다 전달
+## 4단계:람다 전달
 
 ```java
 String oneLine = processFile((BufferedReader b) -> b.readLine());
@@ -121,11 +121,11 @@ String oneLine = processFile((BufferedReader b) -> b.readLine());
 String twoLines = processFile((BufferedReader b) -> b.readLine() + b.readLine());
 ```
 
-### 함수형 인터페이스 사용
+## 함수형 인터페이스 사용
 
 -	자바 8 라이브러리 설계자들은 java.util.function 패키지로 여러 가지 새로운 함수형 인터페이스를 제공한다.
 
-#### Predicate
+## Predicate
 
 ```java
 @Functionallnterface
@@ -146,7 +146,7 @@ Predicate<String> nonEmptyStringPredicate = (String s) -> !s.isEmpty();
 List<String> nonEmpty = filter(listOfStrings, nonEmptyStringPredicate);
 ```
 
-#### Consumer
+## Consumer
 
 ```java
 @Functionallnterface
@@ -163,7 +163,7 @@ public static <T> void forEach(List<T> list, Consumer<T> c) {
 forEach( Arrays.asList(1, 2, 3, 4, 5), (Integer i) -> System.out.println(i) );
 ```
 
-#### Function
+## Function
 
 ```java
 @Functionallnterface
@@ -185,26 +185,26 @@ List<Integer> l = map(
                       );
 ```
 
-#### 기본형 특화
+## 기본형 특화
 
 -	자바에서는 기본형을 참조형으로 변환할 수 있는 기능을 제공한다. 이 기능을 `박싱`이라고 한다. 반대로 참조형을 기본형으로 변환하는 것을 `언박싱`이라고 한다.
 -	하지만 이런 변환 과정은 비용이 소모가 되고 자바 8에서는 특별한 버전의 함수형 인터페이스를 제공한다.
 
 ![기본형 특화](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzdlBhbFhEeVhMLWM)
 
-#### 함수형 인터페이스와 람다 요약
+## 함수형 인터페이스와 람다 요약
 
 ![함수형 인터페이스와 람다 요약-1](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzcEgwdDFFRVJJZWc)
 
 ![함수형 인터페이스와 람다 요약-2](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzUTZ4cXJRUmZiVmM)
 
-### 형식 검사, 형식 추론, 제약
+## 형식 검사, 형식 추론, 제약
 
-#### 형식 검사
+## 형식 검사
 
 ![형식 검사](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzUDBLUmFIWGY1QjQ)
 
-#### 같은 람다, 다른 함수형 인터페이스
+## 같은 람다, 다른 함수형 인터페이스
 
 -	하나의 람다 표현식을 다향한 함수형 인터페이스에 사용할 수 있다.
 
@@ -226,7 +226,7 @@ Predicate<String> p = s -> list.add(s);
 Consumer<String> b = s -> list.add(s);
 ```
 
-#### 형식 추론
+## 형식 추론
 
 ```java
 // 형식을 추론하지 않음
@@ -236,18 +236,18 @@ Comparator<Apple> c = (Apple a1, Apple a2) -> a1.getWeight().compareTo(a2.getWei
 Comparator<Apple> c = (a1, a2) -> a1.getWeight().compareTo(a2.getWeight());
 ```
 
-#### 지역 변수 사용
+## 지역 변수 사용
 
 -	람다 표현식에서는 익명 함수가 하는 것처럼 `자유변수`(파라미터로 넘겨진 변수가 아닌 외부에서 정의된 변수)를 활용할 수 있다. 이같은 동작은 `람다 캡처링`이라고 부른다.
 -	하지만 final로 선언되어 있어야 하거나 실질적으로 final로 선언된 변수와 똑같이 사용되어야 한다.
 
-### 메서드 레퍼런스
+## 메서드 레퍼런스
 
-#### 요약
+## 요약
 
 ![메서드 레퍼런스-요약](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzRU0tWVpleU8wNk0)
 
-#### 메서드 레퍼런스를 만드는 방법
+## 메서드 레퍼런스를 만드는 방법
 
 1.	정적 메서드 레퍼런스
 	-	Integer의 parseInt 메서드는 Integer::parseInt
@@ -258,7 +258,7 @@ Comparator<Apple> c = (a1, a2) -> a1.getWeight().compareTo(a2.getWeight());
 
 ![메서드 레퍼런스를 만드는 방법](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzbW9LLU9vMmFKNHc)
 
-#### 생성자 레퍼런스
+## 생성자 레퍼런스
 
 ```java
 Supplier<Apple> c1 = Apple::new;
@@ -291,9 +291,9 @@ public static List<Apple> map(List<Integer> list, Function<Integer, Apple> f) {
 }
 ```
 
-### 람다, 메서드 레퍼런스 활용하기!
+## 람다, 메서드 레퍼런스 활용하기!
 
-#### 1단계: 코드 전달
+## 1단계: 코드 전달
 
 ```java
 public class AppleComparator implements Comparator<Apple> {
@@ -304,7 +304,7 @@ public class AppleComparator implements Comparator<Apple> {
 inventory.sort(new AppleComparator());
 ```
 
-#### 2단계: 익명 클래스 사용
+## 2단계: 익명 클래스 사용
 
 ```java
 inventory.sort(new AppleComparator() {
@@ -314,7 +314,7 @@ inventory.sort(new AppleComparator() {
 });
 ```
 
-#### 3단계: 람다 표현식 사용
+## 3단계: 람다 표현식 사용
 
 ```java
 inventory.sort((Apple al, Apple a2) -> al.getWeight().compareTo(a2.getWeight()));
@@ -329,17 +329,17 @@ Comparator<Apple>) c = Comparator.comparing((Apple a) -> a.getWeight());
 inventory.sort(comparing((a) -> a.getWeight()));
 ```
 
-#### 4단계: 메서드 레퍼런스 사용
+## 4단계: 메서드 레퍼런스 사용
 
 ```java
 inventory.sort(comparing(Apple::getWeight));
 ```
 
-### 람다 표현식을 조합할 수 있는 유용한 메서드
+## 람다 표현식을 조합할 수 있는 유용한 메서드
 
 -	Comparator, Function, Predicate 같은 함수형 인터페이스는 람다 표현식을 조합할 수 있도록 유틸리티 메서드로 `디폴트 메서드`를 제공한다.
 
-#### Comparator 조합
+## Comparator 조합
 
 ```java
 // 정렬
@@ -354,7 +354,7 @@ inventory.sort(comparing(Apple::getWeight)
         .thenComparing(Apple::getCountry));
 ```
 
-#### Predicate 조합
+## Predicate 조합
 
 -	negate, and, or 세가지 메서드 제공한다.
 
@@ -366,7 +366,7 @@ Predicate<Apple> notRedApple = redApple.negate();
 Predicate<Apple> redAndHeavyApple = redApple.and(a -> a.getWeight() > 158) ;
 ```
 
-#### Function 조합
+## Function 조합
 
 ```java
 Function<Integer, Integer> f = x -> x + 1;
@@ -381,7 +381,7 @@ Function<Integer, Integer> h = f.compose(g);
 int result = h.apply(1); // 3반환
 ```
 
-### 요약
+## 요약
 
 -	`람다 표현식`은 익명 함수의 일종이다. 이름은 없지만, 파라미터 리스트, 바디, 반환 형식을 가지며 예외를 던질 수 있다.
 -	람다 표현식으로 간결한 코드를 구현할 수 있다.

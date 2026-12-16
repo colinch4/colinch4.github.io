@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "파이썬 SpaCy를 이용한 언어 모델링(Language Modeling)"
-description: " "
+description: "언어 모델링은 자연어 처리(Natural Language Processing, NLP) 분야에서 매우 중요한 작업입니다. 언어 모델은 특정 텍스트(문장 또는 문서)의 확률을 예측하는 모델입니다."
 date: 2023-09-24
 tags: [spacy]
 comments: true
@@ -10,7 +10,7 @@ share: true
 
 ---
 
-언어 모델링은 자연어 처리(Natural Language Processing, NLP) 분야에서 매우 중요한 작업입니다. 언어 모델은 특정 텍스트(문장 또는 문서)의 확률을 예측하는 모델입니다. 이러한 모델은 기계 번역, 문장 생성, 문법 검사 등 다양한 NLP 작업에 사용됩니다. 이번 포스트에서는 파이썬 라이브러리인 SpaCy를 사용하여 언어 모델링을 수행하는 방법을 알아보겠습니다.
+언어 모델링은 자연어 처리(Natural Language Processing, NLP) 분야에서 중요한 작업입니다. 언어 모델은 특정 텍스트(문장 또는 문서)의 확률을 예측하는 모델입니다. 이러한 모델은 기계 번역, 문장 생성, 문법 검사 등 다양한 NLP 작업에 사용됩니다. 
 
 ## SpaCy 소개
 
@@ -52,5 +52,3 @@ print(next_word)
 위 예제는 간단한 예제일 뿐이며, 실제로는 더 복잡한 문장을 처리하거나 다양한 NLP 작업에 적용할 수 있습니다. SpaCy는 다른 기능들과 함께 언어 모델링을 진행할 수 있는 강력한 NLP 라이브러리입니다.
 
 ---
-
-#NLP #SpaCy

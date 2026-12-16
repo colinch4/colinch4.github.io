@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[pandas] DataFrame 기본"
-description: " "
+title: "pandas DataFrame 기본"
+description: "DataFrame은 Series의 집합으로 구성된다. 각각의 column이 Series에 해당한다. 또한 2차원이다. dictionary의 key값이 column이 된다. 다음의 예를 봐보자. DataFrame을 출력할때 print를 사용하면 형태가 별로 좋지 않다."
 date: 2020-12-04
 tags: [pandas]
 comments: true
@@ -11,8 +11,6 @@ share: true
 ## DataFrame
 
 > `DataFrame`은 `Series`의 집합으로 구성된다. 각각의 `column`이 `Series`에 해당한다. 또한 2차원이다.
-
-
 
 ## Dictionary를 이용한 DataFrame 생성
 
@@ -37,30 +35,27 @@ print(df)
 ## 4  이순신  2017    4.0  
 ```
 
-* `DataFrame`을 출력할때 `print`를 사용하면  형태가 별로 좋지 않다.
+* `DataFrame`을 출력할때 `print`를 사용하면 형태가 별로 좋지 않다.
 
-  `jupyter notebook`에서는 `print` 대신에 `display`  함수를 지원해준다.
+ `jupyter notebook`에서는 `print` 대신에 `display` 함수를 지원해준다.
 
-	```python
+```python
 	display(df)
-	```
+```
 
 ![dict_dataframe](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/dict_dataframe-1599670078274.png?raw=true)
 
 * `DataFrame`은 기본적인 크기속성 `shape`, `size`, `ndim`을 지닌다.
 
-  ```python
+```python
   print(df.shape)     # (5, 3)
   print(df.size)	    # 15
   print(df.ndim)  	# 2
-  ```
-
-
-
+```
 
 * `DataFrame`의 구성요소 `index`, `columns`, `values` 값들을 확인해 볼 수 있다.
 
-  ```python
+```python
   print(df.index)     # RangeIndex(start=0, stop=5, step=1)
   print(df.columns)   # Index(['name', 'year', 'point'], dtype='object')
   print(df.values)
@@ -69,19 +64,17 @@ print(df)
   #  ['홍길동' 2020 2.0]
   #  ['강감찬' 2013 3.4]
   #  ['이순신' 2017 4.0]]
-  ```
+```
 
 * `DataFrame`의 `index`와 `columns`에 `name`속성을 추가할 수 있다.
 
-  ```python
+```python
   df.index.name = "학번"
   df.columns.name = "학생정보"
   display(df)
-  ```
+```
 
   ![dict_dataframe1](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/dict_dataframe1.png?raw=true)
-
-
 
 ## CSV파일을 이용한 DataFrame 생성
 
@@ -93,28 +86,25 @@ print(df)
 
 * `csv` 파일에 다음과 같이 입력한다.
 
-	```csv
+```csv
 	이름,입합연도,성적
 	아이유,2015,1.5
 	김연아,2016,2.0
 	홍길동,2019,3.0
 	강감찬,2020,3.7
 	이순신,2017,3.9
-	```
+```
 
 * jupyter notebook에서 `csv`파일을 `pandas`를 이용해 불러오자.
 
-  ```python
+```python
   import pandas as pd
   
   df = pd.read_csv('./data/student.csv')
   display(df)
-  ```
-  
+```
   ![csv_dataframe](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/csv_dataframe.png?raw=true)
 
 #####  참고 : 자료의 크기가 클때 `display(df.head())`와 `display(df.tail())` 을 이용해 위에서 5개, 아래에서 5개 자료를 확인할 수 있다.
-
-
 
 ## Database를 이용한 DataFrame 생성

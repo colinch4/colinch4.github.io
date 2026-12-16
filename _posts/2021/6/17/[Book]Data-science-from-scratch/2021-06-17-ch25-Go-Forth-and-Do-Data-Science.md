@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[파이썬 속성 강좌] 제 25장 본격적으로 데이터 과학하기"
-description: " "
+title: "파이썬 속성 강좌 제 25장 본격적으로 데이터 과학하기"
+description: "책을 마무리하면서, 저자가 몇가지 공부거리를 정리하였다. Jupyter notebook으로도 알려져 있는데, 대화형으로 프로그램을 작성해 갈 수 있다. 탐색적 발견이 중요한 데이터 과학에서 주요한 도구이다."
 date: 2021-06-17
 tags: [book]
 comments: true
@@ -27,11 +27,15 @@ Jupyter notebook으로도 알려져 있는데, 대화형으로 프로그램을 �
 * NumPy: 수치연산에 있어서 고성능을 보장한다.
 * pandas: 자료처리를 편하게 도와주는 기능. 엑셀의 피봇테이블 같은 역할
 * scikit-learn: 머니러닝 뿐만 아니라 최적화 등 다양한 예시를 포함하고 있다.
-  * [scikit-learn 예시 모음](http://scikit-learn.org/stable/auto_examples/)
+ * [scikit-learn 예시 모음](http://scikit-learn.org/stable/auto_examples/)
 
 ## 시각화
 
-기본적으로 ```matplotlib```, 그리고 R의 ```ggplot``` 수준의 고품질 그래프 라이브러리인 ```seaborn```.
+기본적으로 ```matplotlib```, 그리고 R의 ```ggplot``` 수준의 고품질 그래프 라이브러리인 
+
+```seaborn
+
+```
 
 웹으로 간다면, 딱 하나. 유일한 대안 D3.js. 버전 3부터 시작해서 책도 몇권 사서 읽었는데, 최근 버전 4로 정착해서 마스터하려고 책을 샀더니, 불과 몇일 전에 버전 5가 릴리즈 되었다.
 
@@ -54,3 +58,5 @@ Jupyter notebook으로도 알려져 있는데, 대화형으로 프로그램을 �
 * 해커뉴스 관심 기사 분류기
 * 소방차들 간의 네트워크 분석: [데이터](http://www2.seattle.gov/fire/realtime911/getDatePubTab.asp)와 [분석코드](http://github.com/joelgrus/fire)
 * 티셔츠: 티셔츠 색과 모양으로 남아용/여아용 구분하기. [분석코드](http://github.com/joelgrus/shirts)
+```text
+```

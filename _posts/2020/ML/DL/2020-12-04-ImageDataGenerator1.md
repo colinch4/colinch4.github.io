@@ -1,19 +1,16 @@
 ---
 layout: post
-title: "[DL] ImageDataGenerator의 사용 - 1"
-description: " "
+title: "DL ImageDataGenerator의 사용 - 1"
+description: "TF2.X 에서 이미지 증식을 위해서 사용하는 ImageDataGenerator를 간단히 알아보고 image를 확인해 본다. 사용하는 library들이다. train data와 validation date를 정의한다."
 date: 2020-12-04
 tags: [머신러닝]
 comments: true
 share: true
 ---
 
-
 ## ImageDataGenerator1의 사용(개와 고양이)
 
 > TF2.X 에서 이미지 증식을 위해서 사용하는 ImageDataGenerator를 간단히 알아보고 image를 확인해 본다.
-
-
 
 ## 사용 Library
 
@@ -26,8 +23,6 @@ import matplotlib.pyplot as plt
 
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 ```
-
-
 
 ## 데이터셋
 
@@ -42,8 +37,6 @@ validation_dir = './data/cat_dog_full/validation'
 ## 댕댕이 이미지 validation : 3,000장
 ## 댕댕이 이미지 test       : 2,500장
 ```
-
-
 
 ## ImageDataGenerator
 
@@ -68,8 +61,6 @@ validation_generator = validation_datagen.flow_from_directory(validataion_dir,
                                                               class_mode = 'binary')
 ```
 
-
-
 * x_data, t_data 추출 : `batch_size=20`이므로 20장씩 랜덤으로 무한번 추출된다. 따라서 `break`를 걸어 데이터를 확인한다.
 
 ```python
@@ -80,9 +71,7 @@ for x_data, t_data in train_generator:
     # 0 : 고양이,  1 : 댕댕이
 ```
 
-
-
-* 사진 확인  : `enumerate`를 사용해 확인해 본다. (x_data에 대한 enumerate는 조금 다르다. 맨 앞의 값을 가져오지 않는다.)
+* 사진 확인 : `enumerate`를 사용해 확인해 본다. (x_data에 대한 enumerate는 조금 다르다. 맨 앞의 값을 가져오지 않는다.)
 
 ```python
 fig = plt.figure(figsize=(10, 10))
@@ -96,8 +85,6 @@ for x_data, t_data in train_generator:
 ```
 
 ![image-20201107144516477](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201107144516477.png?raw=true)
-
-
 
 ## data augmentation (데이터 증식)
 
@@ -113,8 +100,6 @@ import matplotlib.pyplot as plt
 from tensorflow.keras.preprocessing import image
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 ```
-
-
 
 * image 확인 : `image.load_img` 을 사용한다.
 

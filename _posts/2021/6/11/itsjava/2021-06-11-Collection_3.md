@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[이것이자바다] chapter 15. 컬렉션 - Map 컬렉션"
-description: " "
+title: "이것이자바다 chapter 15. 컬렉션 - Map 컬렉션"
+description: "Map 컬렉션은 키(key)와 값(value)으로 구성된 Entry 객체를 저장하는 구조를 가지고 있다. 여기서 키와 값은 모두 객체인데, 즉 기본타입(Primitive type)은 키와 값이 될 수 없다."
 date: 2021-06-11
 tags: [이것이자바다]
 comments: true
 share: true
 ---
-
 
 ## chapter15
 ## Map 컬렉션 
@@ -61,7 +60,7 @@ public class KeySetExample {
 }
 ```
 
-entrySet() 메소드로 모든 Map.Entry를 Set 컬렉션으로 얻은 다음, 반복자를 통해 Map.Entry를 하나씩 얻고 getKey()와  getValue() 메소드를 이용해 키와 값 얻기<br>
+entrySet() 메소드로 모든 Map.Entry를 Set 컬렉션으로 얻은 다음, 반복자를 통해 Map.Entry를 하나씩 얻고 getKey()와 getValue() 메소드를 이용해 키와 값 얻기<br>
 ```java
 public class EntrySetExample {
     public static void main(String[] args) {
@@ -218,7 +217,6 @@ public class HahTableExample {
     }
 }
 ```
-
 
 ### Properties
 

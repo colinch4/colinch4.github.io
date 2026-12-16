@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 자료구조"
-description: " "
+title: "Java Apache Commons Collections의 자료구조"
+description: "Apache Commons Collections는 자바 프로그래밍 언어를 위한 확장된 컬렉션 및 자료구조 유틸리티를 제공하는 라이브러리입니다."
 date: 2023-12-26
 tags: [java]
 comments: true
@@ -42,8 +42,6 @@ CollectionUtils.addAll(list1, "a", "b", "c");
 CollectionUtils.addAll(list2, "c", "d", "e");
 ```
 
-## 결론
+## 참고 자료
 
-Apache Commons Collections는 자바 개발자가 다양한 자료구조와 확장된 컬렉션 유틸리티 함수를 사용하여 프로그래밍 효율성을 높일 수 있도록 도와줍니다. 또한, 이 라이브러리는 Apache 라이센스로 배포되어 무료로 이용할 수 있습니다.
-
-더 많은 정보를 원하시면 [Apache Commons Collections 공식 웹사이트](https://commons.apache.org/proper/commons-collections/)를 참고하시기 바랍니다.
+- [Apache Commons Collections 공식 웹사이트](https://commons.apache.org/proper/commons-collections/)

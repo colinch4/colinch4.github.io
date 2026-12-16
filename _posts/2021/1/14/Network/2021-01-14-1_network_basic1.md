@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[네트워크] 컴퓨터 네트워크 기본1"
-description: " "
+title: "컴퓨터 네트워크 기본1"
+description: "두 객체가 어떤 약속을 통해 서로 무언가를 주고받는 것. 문자, 숫자, 화상, 음성 등 컴퓨터 시스템에서의 데이터는 '비트' (이진수) 정해진 규칙(Protocol)에 따라 동선, 광섬유, 혹은 무선링크를 포함하는 전송 매체를 통해 기호나 표시 등을 사용하여 한."
 date: 2021-01-14
 tags: [network]
 comments: true
 share: true
 ---
-
 
 ## 컴퓨터 네트워크 기본1
 ## 데이터 통신 및 네트워크의 개념
@@ -63,14 +62,12 @@ share: true
 전세계의 네트워크가 유기적으로 연결되어 동작하는 통합 네트워크<br>
 공통 기능 : IP(Internet Protocol) - 숫자를 통해 전 세계의 모든 시스템을 unique하게 만듦.<br><br>
 
-
 ## Network Edge
 수행 기능에 따라 시스템을 구분한다.<br>
 - 노드(node) : 인터넷에 연결된 가장 일반적인 용어(라우터, AP ...)<br>
 - 호스트(host) : 컴퓨팅 기능이 있는 시스템(코딩레벨..논리적 레벨..web,email 등)<br>
 - 클라이언트(client) : 서비스를 '요청'하는 시스템<br>
 - 서버(server) : 서비스를 '제공'하는 시스템<br>
-
 
 ### Connection Oriented Service [vs] Connectionless Service
 (해당 내용 차후에 다시 수정 바람)
@@ -96,7 +93,6 @@ TCP : Transmission Control Protocol 의 약자.<br>
 **< TCP 활용 예시 >**<br>
 HTTP(@web), FTP(File Transfer Protocol), Telnet(remote login), SMTP(email) ...
 
-
 #### 2. Connectionless Service : UDP
 UDP : User Datagram Protocol<br>
 비연결지향 프로토콜. 각각의 패킷들이 **독립적으로** 다루어진다.
@@ -110,7 +106,6 @@ UDP : User Datagram Protocol<br>
 - **No Flow Control<br>**
 - **No Congestion(혼잡) Control<br>**<br>
 
-
 ## Network Switching
 데이터를 목적지까지 정확하게 전송하기 위한 중개(제3자로써 두 당사자 사이에 서서 일을 주선하는..) 작업
 
@@ -121,7 +116,6 @@ UDP : User Datagram Protocol<br>
 - 데이터를 전송하기 전에 두 종단 시스템의 연결 경로를 **'사전에'** 설정해놓음. 
 - 모든 데이터가 **'동일한 경로'** 를 통해 전달
 - 고정 대역 할당으로 안정적인 전송률 지원.
-
 
 ### 2. 패킷 교환망 (Packet Switching)
 - 컴퓨터 네트워크에서 발전

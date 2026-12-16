@@ -1,18 +1,17 @@
 ---
 layout: post
-title: "[RxJava] SubscribeOn와 ObserveOn"
-description: " "
+title: "RxJava SubscribeOn와 ObserveOn"
+description: "SubscribeOn : 위치와 상관 없음. 여러 개 있으면 맨 위에꺼만 적용 ObserveOn : 위치 밑에부터 스케쥴러 적용 이 것을 호출한 이후의 다운스트림에만 영향을 미치게 된다!"
 date: 2020-12-03
 tags: [java]
 comments: true
 share: true
 ---
 
-
 SubscribeOn : 위치와 상관 없음. 여러 개 있으면 맨 위에꺼만 적용
 ObserveOn : 위치 밑에부터 스케쥴러 적용
 
-#### observeOn
+## observeOn
 
 이 것을 호출한 이후의 다운스트림에만 영향을 미치게 된다!
 
@@ -20,11 +19,8 @@ ObserveOn : 위치 밑에부터 스케쥴러 적용
 
 가장 쉽게할 수 있는 오해 중 하나는 observeOn또한 업스트림에 영향을 미친다고 생각하지만, 실제로는 다운 스트림에서만 작동한다
 
-
-#### subscribeOn
+## subscribeOn
 이것은 Observable를 Subscribe을 할 때 사용되는 스레드에만 영향을 미치며 다운 스트림에 남아있으며 위치는 중요하지 않다.
-
-
 
 ```java
 just("Some String") // Computation
@@ -34,11 +30,9 @@ just("Some String") // Computation
   .subscribe(number -> Log.d("", "Number " + number));// Computation
 ```
 
-
-#### 다중 subscribeOn
+## 다중 subscribeOn
 
 subscribeOn스트림에 여러 인스턴스가 있는 경우 첫번 째만 유효하다.
-
 
 ```java
 just("Some String")
@@ -47,4 +41,3 @@ just("Some String")
   .subscribeOn(Schedulers.io()) // won’t change the thread to IO
   .subscribe(number -> Log.d("", "Number " + number));
 ```
-

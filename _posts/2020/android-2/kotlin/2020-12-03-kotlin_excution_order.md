@@ -1,23 +1,20 @@
 ---
 layout: post
-title: "[코틀린] Kotlin의 실행 순서"
-description: " "
+title: "Kotlin의 실행 순서"
+description: "코틀린에선 초기화할 때 constructor (생성자)를 이용하거나 init()을 사용하여 객체가 생성될때 필요한 초기화 작업을 할 수 있다. 가장 기본적인 프로퍼티 선언과 동시에 초기화 할 수 있다. function을 콜하거나 by를 통해 delegation도 가능!"
 date: 2020-12-03
 tags: [kotlin]
 comments: true
 share: true
 ---
 
-
-### Constructor 와 init
+## Constructor 와 init
 
 코틀린에선 초기화할 때 constructor (생성자)를 이용하거나 init()을 사용하여 객체가 생성될때 필요한 초기화 작업을 할 수 있다.
 
+## 객체 생성 시 초기화
 
-### 객체 생성 시 초기화
-
-
-#### Property initalizers
+## Property initalizers
 
  가장 기본적인 프로퍼티 선언과 동시에 초기화 할 수 있다. function을 콜하거나 by를 통해 delegation도 가능!
  
@@ -27,7 +24,7 @@ val count : Int = 0
 val data = getData()
 ```
 
-#### Initialize blocks
+## Initialize blocks
 
  보통 객체 상단에 넣으며 여러 개를 넣어도 모두 호출된다.
  
@@ -38,8 +35,7 @@ init{
 
 ```
 
-
-#### Constructor
+## Constructor
 
  생성자 역시 class의 객체 생성시 호출된다.
 
@@ -57,8 +53,7 @@ class Person(val name: String ) { //primary constructor
 }
 ```
 
-
-### Execution order
+## Execution order
 
 호출되는 순서는 다음과 같다, 특이하게도 생성자 내부 블럭 코드가 가장 나중에 수행된다는 점을 유의하면 된다.
 
@@ -66,7 +61,6 @@ class Person(val name: String ) { //primary constructor
 2. 만약 해당 생성자에서 다른 생성자를 호출하고 있다면, 호출된 생성자의 arguments가 초기화
 3. 상단에서부터 차례대로 property와 init 블록들이 초기화
 4. 생성자 블럭 내부의 코드들이 수행
-
 
 ```kotlin
 //Example Code

@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "[c++] Compile-time type checking"
-description: " "
+lang: en
+title: "C++ Compile-time type checking"
+description: "When writing C++ code, it's crucial to ensure that the types used in the code are correct and compatible."
 date: 2023-12-11
 tags: [c++]
 comments: true
@@ -52,6 +53,6 @@ References:
 - [Effective Modern C++ by Scott Meyers](https://www.oreilly.com/library/view/effective-modern-c/9781491908419/)
 
 ---
-# Additional Information
+## Additional Information
 
 Compile-time type checking in C++ is an essential aspect of static typing, which provides strong type safety and helps prevent runtime errors caused by type mismatches. This technique offers significant benefits in terms of early error detection and code reliability.

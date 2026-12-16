@@ -1,17 +1,16 @@
 ---
 layout: post
-title: "[안드로이드] Secure SharedPreferences"
-description: " "
+title: "Android Secure SharedPreferences"
+description: "기존에 손 쉽게 데이터를 저장할 수 있게 도와주는 SharedPreference를 사용할 때 데이터를 안전하게 저장하는 방법을 알아보겠읍니다. 안드로이드 공식 사이트의 저장소 개발 가이드 문서는 데이터를 저장하는 여러 가지 방법을 소개하고 있습니다."
 date: 2020-12-03
 tags: [android]
 comments: true
 share: true
 ---
 
+기존에 손 쉽게 데이터를 저장할 수 있게 도와주는 SharedPreference를 사용할 때 데이터를 안전하게 저장하는 방법을 알아보겠읍니다.
 
- 기존에 손 쉽게 데이터를 저장할 수 있게 도와주는 SharedPreference를 사용할 때 데이터를 안전하게 저장하는 방법을 알아보겠읍니다.
-
-### SharedPreference
+## SharedPreference
 
  안드로이드 공식 사이트의 저장소 개발 가이드 문서는 데이터를 저장하는 여러 가지 방법을 소개하고 있습니다. 그 중 ‘내부 저장소’ 의 다음 특징은 눈여겨볼 만 합니다.
 
@@ -21,15 +20,14 @@ share: true
 
  앱의 데이터는 ```/data/data/com.securecompany.secureapp``` 에 저장되어 있습니다만, 앱을 release 모드로 빌드하면 adb 명령으로도 볼 수 없으니 안전하다고 할 수 있을 겁니다. 하지만 안드로이드는 루팅이 굉장히 쉽기 때문에 release 모드로 빌드하더라도 adb 명령에 접근이 가능해서 내부 데이터를 확인 할 수 있게 됩니다.
 
-### 암호화를 한다면
+## 암호화를 한다면
 
  어차피 보여줄 거라면 암호화하면 될 것같습니다. 하지만 암호화 할 때 중요한 것이 있습니다. 안드로이드는 디컴파일이 매우 쉬운 플랫폼이기 때문에 우리 로직 내에 String형태로 키를 관리하는 방식은 완벽하게 암호화되어 있다고 말 할 수 없습니다.
  여기서 일부 사람들은 JNI를 떠올릴지도 모르겠습니다만, JNI로 컴파일한 .so파일도 objdump 같은명령어로 내용을 다 볼 수 있기 떄문에 안전하다고 볼 수 없습니다. 또한 kotlin 구현처럼 ``` static const``` 형태로 소스코드에 적어두면 공격자 입장에서는 [.data세그먼트](!https://en.wikipedia.org/wiki/Data_segment)만 확인하면 되니 큰일입니다. 여기서 .data 세그먼트를 회피하기 위해서 로직을 키로 생성하여 작성하더라도 숙련된 공격자라면 .text 세그먼트를 찾아서 실마릴 찾을 수 이쓸 겁니다.
  
-### 어쩌라는거야
+## 어쩌라는거야
  
 [Android KeyStore 시스템](!https://developer.android.com/training/articles/keystore) 문서 첫 머리에 적혀있는 글은 다음과 같습니다.
-
 
 > The Android Keystore system lets you store cryptographic keys in a container to make it more difficult to extract from the device. Once keys are in the keystore, they can be used for cryptographic operations with the key material remaining non-exportable. Moreover, it offers facilities to restrict when and how keys can be used, such as requiring user authentication for key use or restricting keys to be used only in certain cryptographic modes.
 
@@ -39,7 +37,7 @@ share: true
  좀더 쉽게 다시 설명하자면, 암호화에 쓸 키를 소스코드 내부 어딘가가 아니라, 시스템만이 접근 가능한 어딘가(컨테이너)에 저장해 문제를 해결해 준다는 뜻입니다. 여기서 키가 저장되는 ‘컨테이너’ 는 기기별로 구현이 다를 수 있습니다만 핵심은 사용자 어플리케이션이 그 영역에 접근할 수 없다는 점입니다. 이 때문에 KeyStore 를 사용해서 키를 안전하게 저장할 수 있습니다.
  
  
-### Secure SharedPreferences 구현하기
+## Secure SharedPreferences 구현하기
 
  앞서 설명드렸던 KeyStore 를 사용해 SharedPreferences 의 내용을 암호화하는 로직입니다. 소스 코드의 길이가 꽤 길기에, github gist 링크로 대신합니다. 
 
@@ -47,15 +45,13 @@ share: true
 
 [SecureSharedPreferences.kt](!https://gist.github.com/FrancescoJo/8753a63e1c6888c5d07ceb552c98104c) - AndroidCipherHelper 가 문자열 위주로 암호화하므로, 모든 입력값을 문자 형태로 변환 후 입출력한다.
 
-
-### 그럼 이제 안전한거야?
+## 그럼 이제 안전한거야?
 
 다시 Android KeyStore 시스템의 설명으로 돌아가 봅시다.
 
 >Key material of Android Keystore keys is protected from extraction using two security measures:
 >…
 >Key material may be bound to the secure hardware (e.g., Trusted Execution Environment (TEE), Secure Element (SE)) of the Android device. When this feature is enabled for a key, its key material is never exposed outside of secure hardware.
-
 
 >Android KeyStore 는 키의 추출을 방지하기 위해 두 가지 보안 조치를 사용합니다.
 >…

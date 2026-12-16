@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[swift] SkyFloatingLabelTextField 입력한 텍스트 밑줄 사이 간격 조절하기"
-description: " "
+title: "Swift SkyFloatingLabelTextField 입력한 텍스트 밑줄 사이 간격 조절하기"
+description: "SkyFloatingLabelTextField은 Swift에서 많이 사용되는 UITextField의 확장 라이브러리입니다. 이 라이브러리는 입력한 텍스트에 아름답게 애니메이션과 스타일을 적용할 수 있는 기능을 제공합니다."
 date: 2023-11-24
 tags: [swift]
 comments: true
 share: true
 ---
 
-SkyFloatingLabelTextField은 Swift에서 많이 사용되는 UITextField의 확장 라이브러리입니다. 이 라이브러리는 입력한 텍스트에 아름답게 애니메이션과 스타일을 적용할 수 있는 기능을 제공합니다. 이번에는 SkyFloatingLabelTextField에서 입력한 텍스트의 밑줄 사이 간격을 조절하는 방법에 대해 알아보겠습니다.
+SkyFloatingLabelTextField은 Swift에서 많이 사용되는 UITextField의 확장 라이브러리입니다. 이 라이브러리는 입력한 텍스트에 아름답게 애니메이션과 스타일을 적용할 수 있는 기능을 제공합니다. 이번에는 SkyFloatingLabelTextField에서 입력한 텍스트의 밑줄 사이 간격을 조절하는 방법에 대해 정리합니다.
 
 ## Step 1: SkyFloatingLabelTextField 가져오기
 
@@ -46,9 +46,6 @@ class ViewController: UIViewController {
 
 앱을 빌드하고 실행하여 SkyFloatingLabelTextField가 정상적으로 화면에 표시되는지 확인합니다. 텍스트를 입력하고 밑줄 사이의 간격이 조절되는 것을 확인할 수 있습니다.
 
-## 결론
+## 참고 자료
 
-SkyFloatingLabelTextField 라이브러리를 사용하여 입력한 텍스트의 밑줄 사이 간격을 조절하는 방법에 대해 알아보았습니다. 위의 단계를 따라하고 원하는 간격으로 밑줄 사이 간격을 조절해보세요.
-
-관련 레퍼런스:
 - [SkyFloatingLabelTextField GitHub 레포지토리](https://github.com/Skyscanner/SkyFloatingLabelTextField)

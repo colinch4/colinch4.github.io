@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "[안드로이드] ContextCompat"
-description: " "
+title: "Android ContextCompat"
+description: "ContextCompat은 Resource에서 값을 가져오거나 퍼미션을 확인할 때 사용할 때 SDK버전을 고려하지 않아도 되도록 (내부적으로 SDK버전을 처리해둔) 클래스입니다. 예를들면 아래와 같이 처리되어 있다."
 date: 2020-12-03
 tags: [android]
 comments: true
 share: true
 ---
 
-
 ContextCompat은 Resource에서 값을 가져오거나 퍼미션을 확인할 때 사용할 때 SDK버전을 고려하지 않아도 되도록 (내부적으로 SDK버전을 처리해둔) 클래스입니다. 예를들면 아래와 같이 처리되어 있다.
 
+## 예제 코드
 
 ```java
     public static int getColor(@NonNull Context context, @ColorRes int id) {

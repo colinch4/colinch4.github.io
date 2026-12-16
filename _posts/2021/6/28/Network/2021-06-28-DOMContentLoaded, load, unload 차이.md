@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[네트워크] DOMContentLoaded, load, unload"
-description: " "
+title: "네트워크 DOMContentLoaded, load, unload"
+description: "DOMContentLoaded - HTML 이 모두 로드되고, DOM 트리가 완성되었지만, 외부 리소스(img etc) 가 아직 로드되어지지 않았을 때 DOMContentLoaded - DOM 이 준비 상태이기 때문에, DOM 노드를 제어할 수 있다."
 date: 2021-06-28
 tags: [network]
 comments: true
@@ -14,15 +14,15 @@ share: true
 
 - DOMContentLoaded - HTML 이 모두 로드되고, DOM 트리가 완성되었지만, 외부 리소스(img etc) 가 아직 로드되어지지 않았을 때
 
-  - DOMContentLoaded - DOM 이 준비 상태이기 때문에, DOM 노드를 제어할 수 있다.
+ - DOMContentLoaded - DOM 이 준비 상태이기 때문에, DOM 노드를 제어할 수 있다.
 
 - load - 브라우저에 모든 리소스(img, style, script, etc) 가 로드되었을 때
 
-  - load - 모든 리소스가 로드된 시점이기에, image 사이즈와 같은 것들을 얻을 수 있다.
+ - load - 모든 리소스가 로드된 시점이기에, image 사이즈와 같은 것들을 얻을 수 있다.
 
 - beforeunload / unload - 페이지를 떠날 때
 
-  - beforeunload / unload - 변화에 따른 저장 여부 및 페이지 이탈 여부를 확인할 수 있다.
+ - beforeunload / unload - 변화에 따른 저장 여부 및 페이지 이탈 여부를 확인할 수 있다.
 
 > 대부분 load 보다 ready 또는 DOMContentLoaded 를 사용하는 이유는 무엇인가?
 

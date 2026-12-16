@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[javascript] 함수형 프로그래밍(@JavaScript) 정리"
-description: " "
+title: "함수형 프로그래밍(@JavaScript) 정리"
+description: "잠시 당신이 나무꾼이라고 가정해보자. 당신은 숲에서 가장 좋은 도끼를 가지고 있고, 그래서 가장 일 잘하는 나무꾼이다. 그런데 어느 날 누가 나타나서 나무를 자르는 새로운 패러다임인 전기톱을 알리고 다닌다."
 date: 2021-01-14
 tags: [javascript]
 comments: true
@@ -28,7 +28,6 @@ share: true
 - 함수형 언어에서 모든 것은 객체이다.
 - ⭐️ 코드를 간결하게 하고 가독성을 높여 구현할 로직에 집중 시키자.
 - 동시성 작업을 보다 쉽게 안전하게 구현 하자.
-
 
 ## Map
 
@@ -149,8 +148,6 @@ console.log(loopTotal); // 17
 let funcTotal = subjects.reduce(addLength, 0);
 console.log(funcTotal);  // 17
 ```
-
-
 
 ### 참고 URL
 [Functional Programming in Javascript](http://dev-momo.tistory.com/entry/Functional-Programming-in-Javascript)

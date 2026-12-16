@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[server] Vultr 서버 GUI 환경 구축하기"
-description: " "
+title: "server Vultr 서버 GUI 환경 구축하기"
+description: "구글 OAuth 인증을 받는 과정에서 해당 서버에서 접속을 해야하는 것으로 착각하는 바람에, 서버 환경에서 브라우저를 써야 한다고 생각했다. 터미널에서 웹에 접속할 수 있는 lynx, curl 등을 이용해 보았으나, 원할하지 않았다."
 date: 2021-06-17
 tags: [web]
 comments: true

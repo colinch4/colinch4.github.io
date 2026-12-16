@@ -1,19 +1,16 @@
 ---
 layout: post
-title: "[알고리즘] STL Container"
-description: " "
+title: "알고리즘 STL Container"
+description: "Container 목록 및 특징은 완성될 때 까지 수시로 추가합니다. STL은 Standard Template Library의 약자로, 알고리즘, 컨테이너, 함수, 이터레이터 로 이루어져 있다. 자료형 pair를 사용하면 두 자료형 V1, V2를 한꺼번에 묶을 수 있다."
 date: 2021-01-14
 tags: [c++]
 comments: true
 share: true
 ---
 
-
 Container 목록 및 특징은 완성될 때 까지 수시로 추가합니다.
 
 STL은 Standard Template Library의 약자로, **알고리즘, 컨테이너, 함수, 이터레이터** 로 이루어져 있다.
-
-
 
 ## Pair
 
@@ -43,8 +40,6 @@ cout << p3.first.first << ' ' << p3.first.second; // 10 20
 cout << p3.second.first << ' ' << p3.second.second; // 30 forty
 ```
 
-
-
 ## Tuple
 
 기존의 Pair가 두 개의 자료형을 묶을 수 있었다면 Tuple은 여러 개를 묶을 수 있다.
@@ -59,8 +54,6 @@ cout << get<2>t1; // 3
 
 // 주의!!! get<> 의 꺽새 사이에 변수는 넣을 수 없다. 따라서 for문을 돌리는 것이 불가능하다.
 ```
-
-
 
 ## Vector
 
@@ -106,7 +99,6 @@ int main() {
 }
 ```
 
-
 ```cpp
 vector<int> v1 = {1,2,3,4};
 cout << "size : " << v1.size(); // 4
@@ -141,8 +133,6 @@ v3.erase(a.begin()+2); // 1 2 4 5 6 7
 v3.erase(a.begin()+1, a.begin()+3); // 1 5 6 7 왜냐하면 [begin, end) 이기 때문이다..
 ```
 
-
-
 ## MAP
 
  [https://github.com/Shinye/Algorithm-Study/blob/master/cracking_1_5_v1.cpp](https://github.com/Shinye/Algorithm-Study/blob/master/cracking_1_5_v1.cpp) map을 이용해 푼 알고리즘 문제
@@ -174,4 +164,3 @@ for(auto p : m3){
   */
 }
 ```
-

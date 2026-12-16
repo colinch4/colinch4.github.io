@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[javascript] Node.JS와 Express 1"
-description: " "
+title: "Node.JS와 Express 1"
+description: "필요한 모듈들을 다운받을 수 있는 NPM 설치. Node.js로 프로젝트를 하면 자연히 npm을 사용하게 되고 의존모듈들을 npm으로 설치해서 사용하게 되기 때문이다. 프로젝트를 진행할 디렉토리를 만든 후 npm init 명령어를 작성한다. Express 를 설치한다."
 date: 2021-01-14
 tags: [javascript]
 comments: true
@@ -12,17 +12,7 @@ share: true
 
 ## nodeJS란?
 
-
-
-
-
 ## Express란?
-
-
-
-
-
-
 
 ## 실습 내용
 
@@ -37,10 +27,6 @@ share: true
 4. `Express` 를 설치한다. `npm install --save` 명령어로!<br>이 때, --save 는 **현재 설치한 내역을 `package.json` 파일에 등록하라는 뜻**이다. 프로젝트 소스가 모듈에 의존하고 있기 때문에 모듈의 버전에 따라서 문제가 생길 여지가 있기 때문에 의존성 모듈의 버전관리를 해줄 필요가 있다. npm은 프로젝트에 대한 설정을 package.json이라는 파일에 의존하고 있고, 이 파일에 JSON형식으로 작성해서 프로젝트에 대한 관리를 할 수 있다. <br> `dependencies` 항목에서 설치된 모듈들의 버전을 확인할 수 있다.
 
    ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwb3RDejF2UE5ESnc](https://drive.google.com/uc?id=0B3Or0Wv2t1xwb3RDejF2UE5ESnc)
-
-
-
-
 
 **app.js**
 
@@ -82,30 +68,26 @@ app.post('/ajax_send_email', function(req,res){
 
 1. **Express에서의 라우팅**
 
-   클라이언트로부터 특정 URI(또는 경로)와 특정 HTTP method에 대한 요청이 들어왔을 때, 애플리케이션이 응답하는 방법을 결정해 주는 것. 각 라우터는 하나 이상의 핸들러 함수를 가질 수 있다.
+ 클라이언트로부터 특정 URI(또는 경로)와 특정 HTTP method에 대한 요청이 들어왔을 때, 애플리케이션이 응답하는 방법을 결정해 주는 것. 각 라우터는 하나 이상의 핸들러 함수를 가질 수 있다.
 
-   라우터에는 다음과 같은 정의가 필요하다 : `app.METHOD(PATH, HANDLER)` 
+ 라우터에는 다음과 같은 정의가 필요하다 : `app.METHOD(PATH, HANDLER)` 
 
-   1) app은 Express의 인스턴스이다.<br>2) METHOD는 HTTP 메소드<br>3) PATH는 서버에서의 경로이다. 특정 URL(또는 경로)의 내용을 가져온다. <br> 4) HANDLER는 라우트가 일치할 때 실행되는 함수. 애플리케이션이 요청에 응답하는 방법에 대해 작성한다.
+ 1) app은 Express의 인스턴스이다.<br>2) METHOD는 HTTP 메소드<br>3) PATH는 서버에서의 경로이다. 특정 URL(또는 경로)의 내용을 가져온다. <br> 4) HANDLER는 라우트가 일치할 때 실행되는 함수. 애플리케이션이 요청에 응답하는 방법에 대해 작성한다.
 
-   ​
+ ​
 
 2. **Express에서 정적 파일 사용**
 
+ CSS, JavaScript, 이미지, 기타 파일 등의 정적 파일을 제공하려면 Express의 기본 제공 미들웨어 함수인 `express.static()` 함수를 사용하면 된다. 이걸 사용하면 굳이 URL 라우팅을 사용하지 않아도 된다. 예를 들면, 다음과 같은 코드를 이용하여 `public`이라는 이름의 디렉토리에 포함된 이미지, CSS 파일 및 JavaScript 파일을 라우팅 없이 사용하면 된다.
 
-   CSS, JavaScript, 이미지, 기타 파일 등의 정적 파일을 제공하려면 Express의 기본 제공 미들웨어 함수인 `express.static()` 함수를 사용하면 된다. 이걸 사용하면 굳이 URL 라우팅을 사용하지 않아도 된다. 예를 들면, 다음과 같은 코드를 이용하여 `public`이라는 이름의 디렉토리에 포함된 이미지, CSS 파일 및 JavaScript 파일을 라우팅 없이 사용하면 된다.
-
-   ```javascript
+```javascript
    app.use(express.static('public'));
    app.use(express.static('file'));
-   ```
+```
 
 3. **그 외**
 
-   express가 제공하는 미들웨어 함수의 변수 중 `__dirname` 은 현재 파일의 디렉토리 위치를 알려준다. 
-
-
-
+ express가 제공하는 미들웨어 함수의 변수 중 `__dirname` 은 현재 파일의 디렉토리 위치를 알려준다. 
 
 **form.html**
 
@@ -163,44 +145,41 @@ app.post('/ajax_send_email', function(req,res){
 
 1. **EventTarget.addEventListener('액션명', '해당 액션이 실행됐을 시 작동되는 함수')**
 
-   EventTarget에서 불려질 특성 리스너를 등록하는 것이다. 해당 EventTarget에 들어갈 수 있는 종류로는
+ EventTarget에서 불려질 특성 리스너를 등록하는 것이다. 해당 EventTarget에 들어갈 수 있는 종류로는
 
-   - Element
-   - Document
-   - Window
-   - XMLHttpRequest()
+ - Element
+ - Document
+ - Window
+ - XMLHttpRequest()
 
-   등이 있다. XMLHttpRequest에 적용할 수 있는 액션명으로는 abort, error, load, loaded, loadstart, progress, timeout이 있다고 한다.
+ 등이 있다. XMLHttpRequest에 적용할 수 있는 액션명으로는 abort, error, load, loaded, loadstart, progress, timeout이 있다고 한다.
 
-   ​
+ ​
 
 2. **Ajax 적용 프로세스**
 
-   `XMLHttpRequest 객체` 는 클라이언트 측 자바스크립트가 웹 서버로 HTTP 요청을 보내고 응답을 받을 수 있도록 하는데 특화되었다.
+ `XMLHttpRequest 객체` 는 클라이언트 측 자바스크립트가 웹 서버로 HTTP 요청을 보내고 응답을 받을 수 있도록 하는데 특화되었다.
 
-   Ajax를 적용한 웹 애플리케이션의 핵심적인 특징은, http를 조작해 페이지를 다시 불러오지 않고도 웹서버와 데이터를 교환할 수 있다는 점이다. 페이지를 다시 로드하지 않아도 서버에 request를 전달하는 프로세스는 다음과 같다.
+ Ajax를 적용한 웹 애플리케이션의 핵심적인 특징은, http를 조작해 페이지를 다시 불러오지 않고도 웹서버와 데이터를 교환할 수 있다는 점이다. 페이지를 다시 로드하지 않아도 서버에 request를 전달하는 프로세스는 다음과 같다.
 
-   `요청방식, URL 지정 -> 요청헤더 지정 -> 요청본문 순서 -> req/res가 성공적으로 이뤄졌는지 확인`
+ `요청방식, URL 지정 -> 요청헤더 지정 -> 요청본문 순서 -> req/res가 성공적으로 이뤄졌는지 확인`
 
-   *xhr : XMLHttpRequest의 인스턴스
+ *xhr : XMLHttpRequest의 인스턴스
 
-   1) xhr.**open(METHOD, url)**
+ 1) xhr.**open(METHOD, url)**
 
-   URL과 요청방식을 지정하여 open()메소드를 호출한다. 우선, open 함수의 첫 번째 인자에는 서버에 보낼 request 방식인 http method를 작성한다. 두 번째 인자로는 요청을 보낼 주소를 작성한다.
+ URL과 요청방식을 지정하여 open()메소드를 호출한다. 우선, open 함수의 첫 번째 인자에는 서버에 보낼 request 방식인 http method를 작성한다. 두 번째 인자로는 요청을 보낼 주소를 작성한다.
 
-   2) xhr.**setRequestHeader('string 헤더에 포함되는 변수명', 'string 값')**
+ 2) xhr.**setRequestHeader('string 헤더에 포함되는 변수명', 'string 값')**
 
-   추가적인 요청 매개변수를 지정할 필요가 있다면 setRequestHeader() 를 호출한다.
+ 추가적인 요청 매개변수를 지정할 필요가 있다면 setRequestHeader() 를 호출한다.
 
-   3) xhr.**send(body)**
+ 3) xhr.**send(body)**
 
-   웹 서버로 준비된 HTTP 요청을 보내기 위한 send() 메서드를 호출한다. 이전에 open() 메서드를 호출한 적이 없거나, 더 일반적인 경우로 readyState가 1이 아니라면, send() 메서드는 예외를 발생시킨다.
+ 웹 서버로 준비된 HTTP 요청을 보내기 위한 send() 메서드를 호출한다. 이전에 open() 메서드를 호출한 적이 없거나, 더 일반적인 경우로 readyState가 1이 아니라면, send() 메서드는 예외를 발생시킨다.
 
-   이 메서드에 전달인자는 http request 메세지 중 body 부분을 넘긴다. 만약 `GET`의 경우 처럼 body 부분에 전달 인자가 없는 경우에는, 인자를 비우거나 null로 보내도 된다.
+ 이 메서드에 전달인자는 http request 메세지 중 body 부분을 넘긴다. 만약 `GET`의 경우 처럼 body 부분에 전달 인자가 없는 경우에는, 인자를 비우거나 null로 보내도 된다.
 
-   4) **xhr.addEventListener('load', function(){…})**
+ 4) **xhr.addEventListener('load', function(){…})**
 
-   본래 XMLHttpRequest 객체는 `onreadystatechange`라는 단 하나의 이벤트 핸들러 프로퍼티만 정의되어있었다.<br>하지만 최근 나온 XHR2에서는 훨씬 사용이 간편한 progress 이벤트 핸들러를 포함해 프로퍼트 목록을 확장했다. EventTarget 객체의 메서드를 사용함으로써 핸들러를 등록할 수 있다. XMLHttpRequest 이벤트는 항상 이 XHR 객체 자체에서만 발생된다. 
-
-
-
+ 본래 XMLHttpRequest 객체는 `onreadystatechange`라는 단 하나의 이벤트 핸들러 프로퍼티만 정의되어있었다.<br>하지만 최근 나온 XHR2에서는 훨씬 사용이 간편한 progress 이벤트 핸들러를 포함해 프로퍼트 목록을 확장했다. EventTarget 객체의 메서드를 사용함으로써 핸들러를 등록할 수 있다. XMLHttpRequest 이벤트는 항상 이 XHR 객체 자체에서만 발생된다.

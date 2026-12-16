@@ -1,55 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?>
-<?xml-stylesheet type="text/xsl" href="/res/preview.xsl"?>
-<rss version="2.0">
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  {% assign feed_path = "/rss.xml" %}
   <channel>
-    <title>Colin's Blog</title>
-    <link>https://colinch4.github.io</link>
-    <description><![CDATA[Colin's Blog]]></description>
-    <lastBuildDate>Tue, 14 Sep 2021 05:03:38 GMT</lastBuildDate>
-    <generator>Feed43 Proxy/1.0 (www.feed43.com)</generator>
-    <ttl>360</ttl>
-
-<item>
-<guid isPermaLink="false">713540481ade6a6061c3f0141b527884</guid>
-<pubDate>Tue, 14 Sep 2021 05:03:38 GMT</pubDate>
-<title>[VSCode] Vscode Keyboard Shortcuts</title>
-<link>https://colinch4.github.io</link>
-<description><![CDATA[<p><sub><i>-- Delivered by <a href="http://feed43.com/">Feed43</a> service</i></sub></p>
-]]></description>
-</item>
-<item>
-<guid isPermaLink="false">2d48d5f9875ff4856a122f66161fa007</guid>
-<pubDate>Tue, 14 Sep 2021 05:03:37 GMT</pubDate>
-<title>[VSCode] vscode 단축키 오류 해결하기</title>
-<link>https://colinch4.github.io/2021-09-09/resolve-vscode-shortcut-err/</link>
-<description><![CDATA[<p><sub><i>-- Delivered by <a href="http://feed43.com/">Feed43</a> service</i></sub></p>
-]]></description>
-</item>
-<item>
-<guid isPermaLink="false">4227f1e63ca77a308326c459155ca030</guid>
-<pubDate>Tue, 14 Sep 2021 05:03:36 GMT</pubDate>
-<title>[VSCode] VSCode로 Sass 컴파일하기</title>
-<link>https://colinch4.github.io/2021-09-09/compiling-sass-with-vscode/</link>
-<description><![CDATA[<p><sub><i>-- Delivered by <a href="http://feed43.com/">Feed43</a> service</i></sub></p>
-]]></description>
-</item>
-<item>
-<guid isPermaLink="false">b55b8c81983e7d1922291cc76c62d5a5</guid>
-<pubDate>Tue, 14 Sep 2021 05:03:35 GMT</pubDate>
-<title>[sketch] 스케치 작업 환경 설정하기</title>
-<link>https://colinch4.github.io/2021-09-09/workplace-hygiene-in-sketch/</link>
-<description><![CDATA[<p><sub><i>-- Delivered by <a href="http://feed43.com/">Feed43</a> service</i></sub></p>
-]]></description>
-</item>
-<item>
-<guid isPermaLink="false">4571647eb23a401a15c4b75412d61017</guid>
-<pubDate>Tue, 14 Sep 2021 05:03:34 GMT</pubDate>
-<title>[sketch] 레이어 복제시 자동으로 붙는 Copy 해제하기</title>
-<link>https://colinch4.github.io/2021-09-09/unset-duplicated-layer-named-copy/</link>
-<description><![CDATA[<p><sub><i>-- Delivered by <a href="http://feed43.com/">Feed43</a> service</i></sub></p>
-]]></description>
-</item>
-
-
+    <title>{{ site.title | xml_escape }}</title>
+    <description>{{ site.description | xml_escape }}</description>
+    <link>{{ '/' | absolute_url }}</link>
+    <atom:link href="{{ feed_path | absolute_url }}" rel="self" type="application/rss+xml"/>
+    <language>ko</language>
+    <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
+    <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+    <generator>Jekyll v{{ jekyll.version }}</generator>
+    {% for post in site.posts limit:50 %}
+      {%- assign item_summary = post.description | strip -%}
+      <item>
+        <title>{{ post.title | xml_escape }}</title>
+        <description>{% if item_summary != '' and item_summary != nil %}{{ item_summary | xml_escape }}{% else %}{{ post.excerpt | strip_html | normalize_whitespace | truncate: 200 | xml_escape }}{% endif %}</description>
+        <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+        <link>{{ post.url | absolute_url }}</link>
+        <guid isPermaLink="true">{{ post.url | absolute_url }}</guid>
+        {% for tag in post.tags %}
+        <category>{{ tag | xml_escape }}</category>
+        {% endfor %}
+      </item>
+    {% endfor %}
   </channel>
 </rss>

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[함수형프로그래밍] Higher Order Function (고차 함수)"
-description: " "
+title: "함수형프로그래밍 Higher Order Function (고차 함수)"
+description: "이 내용은 곰튀김님 Swift로 함수형 프로그래밍 시작하기 강의를 보고 정리한 것임을 알려드립니다. 1급 객체: 프로그래밍 언어에서 함수의 파라미터로 전달되거나 리턴값으로 전달 될 수 있는 객체 함수형 프로그래밍에서는 함수를 1급 객체로 취급한다."
 date: 2021-06-11
 tags: [swift]
 comments: true

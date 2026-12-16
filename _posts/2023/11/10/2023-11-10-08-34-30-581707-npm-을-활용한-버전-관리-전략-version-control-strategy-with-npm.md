@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "npm 을 활용한 버전 관리 전략 (Version control strategy with npm)"
-description: " "
+description: "npm(Node Package Manager)은 JavaScript 프로젝트에서 종속성 관리와 버전 관리에 필수적인 도구입니다. 버전 관리는 소프트웨어 개발과 관련된 모든 변경 사항에 대해 일련의 버전 번호를 할당하여 추적하는 프로세스를 말합니다."
 date: 2023-11-10
 tags: [npm]
 comments: true
@@ -10,7 +10,7 @@ share: true
 
 ![npm logo](https://www.npmjs.com/static/images/touch-icons/apple-touch-icon-192x192.png)
 
-npm(Node Package Manager)은 JavaScript 프로젝트에서 종속성 관리와 버전 관리에 필수적인 도구입니다. 이번 글에서는 npm을 활용하여 프로젝트의 버전 관리 전략에 대해 알아보겠습니다.
+npm(Node Package Manager)은 JavaScript 프로젝트에서 종속성 관리와 버전 관리에 필수적인 도구입니다. 
 
 ## 1. 버전 관리란?
 
@@ -20,7 +20,7 @@ npm(Node Package Manager)은 JavaScript 프로젝트에서 종속성 관리와 �
 
 npm에서는 Semantic Versioning(유의적 버전) 시맨틱 버전 표기 방식을 이용하여 버전을 관리합니다. 시맨틱 버전은 버전 번호를 세 부분(메이저, 마이너, 패치)으로 구분하여 표기합니다.
 
-```
+```text
 <major>.<minor>.<patch>
 ```
 
@@ -93,6 +93,6 @@ $ npm uninstall <패키지명> --save
 
 ## 마치며
 
-이번 글에서는 npm을 활용한 버전 관리 전략에 대해 알아보았습니다. 정적 버전 관리와 합의적 버전 관리 방식을 적절히 선택하여 프로젝트의 안정성과 최신 버전의 기능을 유지하는 것이 중요합니다. npm을 잘 활용하여 프로젝트를 효과적으로 관리해보세요!
+ 정적 버전 관리와 합의적 버전 관리 방식을 적절히 선택하여 프로젝트의 안정성과 최신 버전의 기능을 유지하는 것이 중요합니다. npm을 잘 활용하여 프로젝트를 효과적으로 관리해 볼 수 있습니다.
 
 [#npm](https://www.npmjs.com/) [#versioncontrol](https://en.wikipedia.org/wiki/Version_control_system)

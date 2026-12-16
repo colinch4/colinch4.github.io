@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 소팅 방법"
-description: " "
+title: "Java Apache Commons Collections의 데이터 소팅 방법"
+description: "Apache Commons Collections는 자바 언어를 위한 유용한 라이브러리 중 하나입니다. 이 라이브러리는 다양한 유형의 컬렉션 및 유틸리티를 제공하여 개발 작업을 간편하게 해줍니다."
 date: 2023-12-26
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Collections는 자바 언어를 위한 유용한 라이브러리 중 하나입니다. 이 라이브러리는 다양한 유형의 컬렉션 및 유틸리티를 제공하여 개발 작업을 간편하게 해줍니다. 이번 포스트에서는 Apache Commons Collections를 사용하여 데이터를 소팅하는 방법에 대해 살펴보겠습니다.
+Apache Commons Collections는 자바 언어를 위한 유용한 라이브러리 중 하나입니다. 이 라이브러리는 다양한 유형의 컬렉션 및 유틸리티를 제공하여 개발 작업을 간편하게 해줍니다. 
 
 ## Apache Commons Collections 라이브러리 추가
 

@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[RxJava] Oper - onErrorResumeNext"
-description: " "
+title: "RxJava Oper - onErrorResumeNext"
+description: "onErrorResumeNext.. 이건 옛날에도 알았지만 안쓰고 정리도 안하니까 까먹었다가 케빈덕분에 (고마워요 케빈웨건!) 생각나서 생각난김에 정리하려고 한다."
 date: 2020-12-03
 tags: [java]
 comments: true
 share: true
 ---
-
 
 onErrorResumeNext.. 이건 옛날에도 알았지만 안쓰고 정리도 안하니까 까먹었다가 케빈덕분에 (고마워요 케빈웨건!) 생각나서 생각난김에 정리하려고 한다.
 
@@ -15,10 +14,9 @@ onErrorResumeNext는 Rx에서 Observable이나 Completable,Single(노올랍구�
 
 데이터 가져올 때 메모리에 있는 친구 가져오고 없으면 리모트에서 가져오는 등의 코드에서 쓰기 적합하당
 
-#### OnErrorResumeNext
+## OnErrorResumeNext
 
 예제는 아래 코드와 같은데 memory에서 data를 가져올 때 없으면 remote에서 가져오는 코드이다. 
-
 
 ```kotlin
  fun getData(success : (result : Result) -> Unit, error : (it: Throwable) -> Unit) : Disposable{
@@ -32,9 +30,7 @@ onErrorResumeNext는 Rx에서 Observable이나 Completable,Single(노올랍구�
  }
 ```
 
-
 간단하게 알아보기 쉽게 번호로 정리하자면 이렇게 나올 수 있다.
-
 
 ```java
 1(success) -> 3 -> done
@@ -42,9 +38,7 @@ onErrorResumeNext는 Rx에서 Observable이나 Completable,Single(노올랍구�
 1(error) -> 2(error) -> 4 -> done
 ```
 
-
-
-##### 유사제품
+## 유사제품
 
 * onError : Exception을 받을 수 있다
 * onErrorReturn : Exceptioin이 던져진 경우에 대신할 데이터를 흘릴 수 있다

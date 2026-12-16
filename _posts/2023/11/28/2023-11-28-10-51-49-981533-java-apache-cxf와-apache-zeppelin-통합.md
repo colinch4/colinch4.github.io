@@ -1,24 +1,22 @@
 ---
 layout: post
-title: "[java] Java Apache CXF와 Apache Zeppelin 통합"
-description: " "
+title: "Java Apache CXF와 Apache Zeppelin 통합"
+description: "Apache CXF는 Java 기반의 웹 서비스 프레임워크로, SOAP 및 RESTful 서비스를 만들고 통합할 수 있습니다. CXF는 강력한 스프링 통합을 제공하며, 마이크로서비스 아키텍처와의 통합에 유용합니다."
 date: 2023-11-28
 tags: [java]
 comments: true
 share: true
 ---
 
-이 블로그 포스트에서는 Java에서 Apache CXF와 Apache Zeppelin을 통합하는 방법에 대해 알아보겠습니다.
+## Apache CXF란?
 
-### Apache CXF란?
+Apache CXF는 Java 기반의 웹 서비스 프레임워크로, SOAP 및 RESTful 서비스를 만들고 통합할 수 있습니다. CXF는 강력한 스프링 통합을 제공하며, 마이크로서비스 아키텍처와의 통합에 유용합니다.
 
-Apache CXF는 Java 기반의 웹 서비스 프레임워크로, SOAP 및 RESTful 서비스를 만들고 통합할 수 있습니다. CXF는 강력한 스프링 통합을 제공하며, 마이크로서비스 아키텍처와의 통합에 매우 유용합니다.
-
-### Apache Zeppelin이란?
+## Apache Zeppelin이란?
 
 Apache Zeppelin은 대화형 데이터 분석 및 시각화 도구입니다. Zeppelin은 다양한 데이터 소스를 지원하며, Scala, Python, Spark 등 다양한 언어를 사용하여 데이터를 쿼리하고 시각적으로 표현할 수 있습니다.
 
-### Apache CXF와 Apache Zeppelin 통합하기
+## Apache CXF와 Apache Zeppelin 통합하기
 
 1. 먼저, Maven 또는 Gradle을 사용하여 CXF와 Zeppelin의 종속성을 추가합니다.
 
@@ -30,12 +28,7 @@ Apache Zeppelin은 대화형 데이터 분석 및 시각화 도구입니다. Zep
 
 5. 코드를 실행하여 CXF 서비스의 데이터를 가져와 Zeppelin에서 시각화합니다. Zeppelin은 강력한 시각화 도구를 제공하기 때문에 데이터를 효과적으로 표현할 수 있습니다.
 
-### 결론
+## 참고 자료
 
-이렇게 Apache CXF와 Apache Zeppelin을 통합하여 Java에서 웹 서비스를 구현하고 시각화할 수 있습니다. CXF의 강력한 기능과 Zeppelin의 대화형 데이터 분석 도구를 활용하여 데이터 중심의 애플리케이션을 개발할 수 있습니다.
-
----
-
-참고:
 - [Apache CXF 공식 웹사이트](https://cxf.apache.org/)
 - [Apache Zeppelin 공식 웹사이트](https://zeppelin.apache.org/)

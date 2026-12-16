@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 유틸리티"
-description: " "
+title: "Java Apache Commons Collections의 데이터 유틸리티"
+description: "Apache Commons Collections는 Java 프로그래밍 언어용 유틸리티 라이브러리로, 자주 사용되는 Collection 및 데이터 구조를 보다 효율적으로 다룰 수 있도록 도와줍니다."
 date: 2023-12-26
 tags: [java]
 comments: true
@@ -12,7 +12,7 @@ Apache Commons Collections는 Java 프로그래밍 언어용 유틸리티 라이
 
 ## 데이터 유틸리티 소개
 
-Apache Commons Collections는 다양한 유틸리티들을 제공하여 데이터 구조와 관련된 많은 작업들을 간소화합니다. 몇 가지 주목할만한 기능을 살펴보겠습니다.
+Apache Commons Collections는 다양한 유틸리티들을 제공하여 데이터 구조와 관련된 많은 작업들을 간소화합니다. 몇 가지 주목할만한 기능을 확인합니다.
 
 ### 1. Collection 처리
 
@@ -33,8 +33,6 @@ List<Integer> evenNumbers = CollectionUtils.select(numbers, number -> number % 2
 
 또한, Apache Commons Collections는 **List**, **Set**, **Bag** 등과 같은 자료구조에 대한 다양한 유틸리티도 포함하고 있습니다.
 
-## 결론
+## 참고 자료
 
-Apache Commons Collections는 다양한 데이터 유틸리티 기능을 제공하여 Java 언어의 Collection 및 데이터 구조를 보다 쉽게 다룰 수 있도록 도와줍니다. 프로젝트에서 데이터 구조를 다룰 때 Apache Commons Collections을 활용하여 코드를 간소화하는 것을 고려해보세요. 
-
-더 많은 정보를 원하시면 [Apache Commons Collections 공식 웹사이트](https://commons.apache.org/proper/commons-collections/)를 참조하실 수 있습니다.
+- [Apache Commons Collections 공식 웹사이트](https://commons.apache.org/proper/commons-collections/)

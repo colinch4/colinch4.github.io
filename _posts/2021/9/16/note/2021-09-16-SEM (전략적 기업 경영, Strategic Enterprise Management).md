@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[용어정리] SEM (전략적 기업 경영, Strategic Enterprise Management)"
-description: " "
+title: "개발 용어 SEM (전략적 기업 경영, Strategic Enterprise Management)"
+description: "가. SEM(Strategic Enterprise Management)의 개념 \\- 기업의 경영 정보를 보다 정확히 판단하여 최고 경영진 및 임원으로 하여금 가치 중심의 경영을 전사적으로 구현할 수 있게 해주는 일련의 통합 경영 관리 체계 \\- 기업의 각종 정보를."
 date: 2021-09-16
 tags: [개발]
 comments: true
@@ -17,8 +17,6 @@ share: true
 \- 기업의 각종 정보를 정확히 분석하고 파악하여 경영진이 가치 중심 경영을 전사적으로 구현할 수 있도록 지원하는 시스템
 
 \- 기업이 수립한 비전/목표/전략을 효과적으로 실행시키는데 기업의 자원을 집중시키는 경영전략 
-
-
 
 **나. SEM의 등장 배경**
 

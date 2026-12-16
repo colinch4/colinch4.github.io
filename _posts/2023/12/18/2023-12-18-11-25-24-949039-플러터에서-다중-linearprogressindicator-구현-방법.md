@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[flutter] 플러터에서 다중 LinearProgressIndicator 구현 방법"
-description: " "
+title: "플러터에서 다중 LinearProgressIndicator 구현 방법"
+description: "플러터(Flutter) 앱을 개발하다 보면 여러 작업의 진행 상황을 동시에 볼 수 있게 하고 싶을 때가 있습니다. 이때 다중 LinearProgressIndicator를 사용하여 여러 작업의 진행률을 한 눈에 확인할 수 있습니다."
 date: 2023-12-18
 tags: [flutter]
 comments: true
@@ -10,11 +10,11 @@ share: true
 
 플러터(Flutter) 앱을 개발하다 보면 여러 작업의 진행 상황을 동시에 볼 수 있게 하고 싶을 때가 있습니다. 이때 **다중 LinearProgressIndicator**를 사용하여 여러 작업의 진행률을 한 눈에 확인할 수 있습니다.
 
-다중 LinearProgressIndicator를 플러터에서 구현하는 방법을 알아보겠습니다.
+다중 LinearProgressIndicator를 플러터에서 구현하는 방법을 정리합니다.
 
 ## 1. 다중 LinearProgressIndicator 위젯 만들기
 
-우선, 코드 상에서 다중 LinearProgressIndicator 위젯을 만들어보겠습니다. 
+우선, 코드 상에서 다중 LinearProgressIndicator 위젯을 만듭니다. 
 
 ```dart
 import 'package:flutter/material.dart';

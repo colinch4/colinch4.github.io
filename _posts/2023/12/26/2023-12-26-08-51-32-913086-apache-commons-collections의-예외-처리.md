@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 예외 처리"
-description: " "
+title: "Java Apache Commons Collections의 예외 처리"
+description: "Apache Commons Collections은 Java 언어를 위한 유용한 라이브러리입니다. 이 라이브러리를 사용하면 컬렉션과 컬렉션 관련 유용한 클래스를 쉽게 다룰 수 있습니다. 하지만 때로는 이 라이브러리를 사용하는 과정에서 예외 처리에 주의해야 합니다."
 date: 2023-12-26
 tags: [java]
 comments: true
@@ -10,7 +10,7 @@ share: true
 
 Apache Commons Collections은 Java 언어를 위한 유용한 라이브러리입니다. 이 라이브러리를 사용하면 **컬렉션과 컬렉션 관련 유용한 클래스를 쉽게 다룰** 수 있습니다. 하지만 때로는 이 라이브러리를 사용하는 과정에서 **예외 처리에 주의**해야 합니다. 
 
-Apache Commons Collections을 사용하다가 발생할 수 있는 일부 일반적인 예외와 그에 따른 처리 방법에 대해 알아보겠습니다.
+Apache Commons Collections을 사용하다가 발생할 수 있는 일부 일반적인 예외와 그에 따른 처리 방법에 대해 정리합니다.
 
 ## 1. ConcurrentModificationException
 

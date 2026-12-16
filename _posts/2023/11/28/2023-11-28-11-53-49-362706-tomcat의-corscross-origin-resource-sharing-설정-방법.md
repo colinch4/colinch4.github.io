@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Tomcat의 CORS(Cross-Origin Resource Sharing) 설정 방법"
-description: " "
+title: "Java Tomcat의 CORS(Cross-Origin Resource Sharing) 설정 방법"
+description: "CORS는 웹 애플리케이션이 다른 도메인에서 리소스를 요청하는 것을 허용하는 보안 메커니즘입니다. 자바로 작성된 웹 애플리케이션인 Tomcat에서 CORS를 설정하는 방법에 대해 정리합니다. web.xml 파일을 사용하여 Tomcat에서 CORS를 설정할 수 있습니다."
 date: 2023-11-28
 tags: [java]
 comments: true
 share: true
 ---
 
-CORS는 웹 애플리케이션이 다른 도메인에서 리소스를 요청하는 것을 허용하는 보안 메커니즘입니다. 자바로 작성된 웹 애플리케이션인 Tomcat에서 CORS를 설정하는 방법에 대해 알아보겠습니다.
+CORS는 웹 애플리케이션이 다른 도메인에서 리소스를 요청하는 것을 허용하는 보안 메커니즘입니다. 자바로 작성된 웹 애플리케이션인 Tomcat에서 CORS를 설정하는 방법에 대해 정리합니다.
 
 ## 1. web.xml을 사용하는 방법
 

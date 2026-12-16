@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[flutter] 플러터 Riverpod와 SharedPreferences의 비교"
-description: " "
+title: "플러터 Riverpod와 SharedPreferences의 비교"
+description: "플러터(Flutter)는 사용자 인터페이스를 개발하기 위한 훌륭한 프레임워크입니다. 그러나 앱에서 상태 관리나 데이터 저장이 필요할 때에는 추가적인 도구나 패키지를 사용해야 합니다."
 date: 2023-11-30
 tags: [flutter]
 comments: true
 share: true
 ---
 
-플러터(Flutter)는 사용자 인터페이스를 개발하기 위한 훌륭한 프레임워크입니다. 그러나 앱에서 상태 관리나 데이터 저장이 필요할 때에는 추가적인 도구나 패키지를 사용해야 합니다. 이번 포스트에서는 Riverpod와 SharedPreferences라는 두 가지 접근 방식을 비교해보고, 각각의 특징과 장단점을 알아보겠습니다.
+플러터(Flutter)는 사용자 인터페이스를 개발하기 위한 훌륭한 프레임워크입니다. 그러나 앱에서 상태 관리나 데이터 저장이 필요할 때에는 추가적인 도구나 패키지를 사용해야 합니다. 
 
 ## Riverpod
 
@@ -16,7 +16,7 @@ Riverpod는 플러터 프레임워크의 상태 관리 솔루션 중 하나로, 
 
 Riverpod의 장점은 다음과 같습니다:
 - Provider 패턴을 사용하여 상태를 관리하기 때문에 코드가 간결하고 읽기 쉽습니다.
-- 앱 전역에서 상태를 공유하고 업데이트할 수 있으므로, 다른 위젯들 간에 손쉽게 데이터를 전달할 수 있습니다.
+- 앱 전역에서 상태를 공유하고 업데이트할 수 있으므로, 다른 위젯들 간에 간단히 데이터를 전달할 수 있습니다.
 - Provider 패턴의 장점인 의존성 주입(Dependency Injection)을 활용하여 유연하게 상태를 관리할 수 있습니다.
 
 Riverpod의 단점은 다음과 같습니다:

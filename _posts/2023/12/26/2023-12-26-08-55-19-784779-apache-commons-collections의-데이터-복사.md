@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 복사"
-description: " "
+title: "Java Apache Commons Collections의 데이터 복사"
+description: "Apache Commons Collections 라이브러리는 Java 언어를 사용하여 데이터를 다루는 데 유용한 도구들을 제공합니다. 이 라이브러리를 사용하여 객체와 컬렉션의 복사를 쉽게 할 수 있습니다."
 date: 2023-12-26
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Collections 라이브러리는 Java 언어를 사용하여 데이터를 다루는 데 유용한 도구들을 제공합니다. 이 라이브러리를 사용하여 객체와 컬렉션의 복사를 쉽게 할 수 있습니다. 이 문서에서는 Apache Commons Collections를 사용하여 데이터를 복사하는 방법을 살펴보겠습니다.
+Apache Commons Collections 라이브러리는 Java 언어를 사용하여 데이터를 다루는 데 유용한 도구들을 제공합니다. 이 라이브러리를 사용하여 객체와 컬렉션의 복사를 쉽게 할 수 있습니다. 이 문서에서는 Apache Commons Collections를 사용하여 데이터를 복사하는 방법을 확인합니다.
 
 ## Apache Commons Collections 라이브러리 추가
 
@@ -48,8 +48,6 @@ CollectionUtils.copy(sourceArray, targetArray);
 
 위 예제에서 `sourceArray`의 내용이 `targetArray`로 복사됩니다. 마찬가지로, 리스트나 맵 등의 컬렉션에도 동일한 방법으로 데이터를 복사할 수 있습니다.
 
-## 결론
+## 참고 자료
 
-Apache Commons Collections 라이브러리를 사용하면 데이터를 쉽게 복사할 수 있습니다. 이를 통해 객체와 컬렉션의 복사를 간단히 수행할 수 있으며, 코드의 가독성과 유지보수성을 향상시킬 수 있습니다.
-
-더 많은 정보는 [Apache Commons Collections 공식 웹사이트](https://commons.apache.org/proper/commons-collections/)에서 확인할 수 있습니다.
+- [Apache Commons Collections 공식 웹사이트](https://commons.apache.org/proper/commons-collections/)

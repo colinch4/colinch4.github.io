@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[JavaScript] 객체"
-description: " "
+title: "JavaScript 객체"
+description: "Object. 중요하고도 어려운 것... 여러 특성 중 하나의 기능에 집중해 코끼리 더듬듯 익혀 나가는것이 좋다. 정리정돈의 수단. 함수가 많아지다보면 그와 관계된 변수들이 증가하고 그 둘이 늘어나다보면 결국 그 둘을 다시 정리정돈이 필요해진다."
 date: 2021-09-09
 tags: [javascript]
 comments: true
 share: true
 ---
-
 
 ## 객체
 
@@ -189,4 +188,3 @@ var Body = {
 ```
 
 객체의 함수(메소드)들은 여러개 선언이 가능하며, 콤마 `,` 로 구분한다.
-

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[ios] App Sandbox"
-description: " "
+title: "iOS App Sandbox"
+description: "iOS Swift입문 - Sandbox unix - chroot : chroot 환경에서 실행되는 프로그램은 현재의 디렉토리를 root로 인식한다."
 date: 2021-06-11
 tags: [ios]
 comments: true

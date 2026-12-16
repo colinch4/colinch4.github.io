@@ -1,18 +1,18 @@
 ---
 layout: post
-title: "[코틀린] FindViewById"
-description: " "
+title: "Kotlin FindViewById"
+description: "API 레벨 26이상은 사용 방법이 약간 다르다. 자세한건 여기 여기를 참조하십시오.따라서 결과 findViewById)에서 확인할 수 있다. 또 이렇게 하나하나 findviewbyid대신 kotlin extention을 사용하면된다."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
 share: true
 ---
 
-
-
 API 레벨 26이상은 사용 방법이 약간 다르다. 자세한건 [여기](https://developer.android.com/preview/api-overview.html#fvbi-signatureView.findViewById() 여기를 참조하십시오.따라서 결과 findViewById)에서 확인할 수 있다.
 
 1. 변경
+
+## 예제 코드
 
 ```kotlin
 val listView = findViewById(R.id.list) as ListView 에
@@ -39,7 +39,6 @@ dependencies {
 ```
 
 이렇게 모듈 빌드스크립트에 추가해줘야 한다. 
-
 
 ```kotlin 
 

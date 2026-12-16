@@ -1,13 +1,14 @@
 ---
 layout: post
-title: "[안드로이드 기초] Glide vs Picasso 매우 간단 비교"
-description: " "
+title: "안드로이드 기초 Glide vs Picasso 매우 간단 비교"
+description: "Picasso는 Bitmap포맷을 ARGB8888로 사용하고 Glide는 Bitmap포맷을 RGB565를 사용한다. RGB565는 ARGB8888에 비해서 화질은 떨어지지만 메모리 용량을 50% 적게 사용한다."
 date: 2020-12-01
 tags: [android]
 comments: true
 share: true
 ---
 
+## 핵심 정리
 
 - Picasso는 Bitmap포맷을 ARGB_8888로 사용하고 Glide는 Bitmap포맷을 RGB_565를 사용한다.
 - RGB_565는 ARGB_8888에 비해서 화질은 떨어지지만 메모리 용량을 50% 적게 사용한다.

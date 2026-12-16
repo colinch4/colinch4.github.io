@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)를 통한 시뮬레이션 실험 설계"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)를 통한 시뮬레이션 실험 설계"
+description: "ODE (Open Dynamics Engine)는 물리 엔진 라이브러리로, 다양한 시뮬레이션 실험에 활용됩니다. ODE는 3차원의 객체들 간의 물리적 상호작용을 시뮬레이션하는 데 사용되는 오픈 소스의 고성능 물리 엔진 라이브러리입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
 ---
 
-ODE (Open Dynamics Engine)는 물리 엔진 라이브러리로, 다양한 시뮬레이션 실험에 활용됩니다. 이번 글에서는 ODE를 사용하여 간단한 시뮬레이션 실험을 설계하는 방법에 대해 알아보겠습니다.
+ODE (Open Dynamics Engine)는 물리 엔진 라이브러리로, 다양한 시뮬레이션 실험에 활용됩니다. 
 
 ## ODE란 무엇인가요?
 
@@ -73,4 +73,4 @@ int main() {
 
 위의 예제를 기반으로 ODE를 이용한 시뮬레이션 실험을 직접 설계하고 실행해보면서 물리 엔진 라이브러리의 다양한 활용 방법을 익힐 수 있을 것입니다.
 
-시뮬레이션 실험에 관심이 있는 분들에게는 ODE가 매우 유용한 도구임을 알 수 있을 것입니다.
+시뮬레이션 실험에 관심이 있는 분들에게는 ODE가 유용한 도구임을 알 수 있을 것입니다.

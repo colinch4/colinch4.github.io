@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[디자인패턴] Factory method 패턴"
-description: " "
+title: "디자인패턴 Factory method 패턴"
+description: "Factory method 패턴 인스턴스를 생성하는 공장을 Template Method 패턴으로 구성한 것이 Factory Method 패턴이다. 자바에서는 new 연산자를 사용한 단순한 방법으로 객체의 인스턴스를 생성할 수 있다."
 date: 2021-06-09
 tags: [디자인패턴]
 comments: true
@@ -19,6 +19,8 @@ Factory method 패턴
 -	예제
 
 ![Factory method 패턴 예제](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzR3VrVGlwdlJoVms)
+
+## 예제 코드
 
 ```java
 public abstract class Factory {

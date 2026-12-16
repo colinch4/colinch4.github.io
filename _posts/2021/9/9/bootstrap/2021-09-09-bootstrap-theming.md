@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[bootstrap] Bootstrap 테마 설정"
-description: " "
+title: "Bootstrap 테마 설정"
+description: "테마와 구성 요소의 변경을 쉽게 하기 위한 글로벌 스타일 설정이 가능합니다. 새로운 빌트인 Sass 변수를 사용하여 Bootstrap 4를 정의하세요."
 date: 2021-09-09
 tags: [css]
 comments: true
@@ -26,7 +26,7 @@ Sass 파일의 variables, maps, mixins 등 장점을 활용하세요. 빌드시 
 
 가능한 경우 Bootstrap의 코어 파일을 수정하지 마십시오. Sass의 경우 부트스트랩을 가져와서 스타일 시트를 수정하고 확장할 수 있다는 것을 의미합니다. npm과 같은 패키지 관리자를 사용한다고 가정하면 다음과 같은 파일 구조가됩니다.
 
-```
+```css
 your-project/
 ├── scss
 │   └── custom.scss
@@ -38,7 +38,7 @@ your-project/
 
 만약 파일을 다운로드 했지만 패키지 매니저를 사용하지 않는 경우, 부트스트랩의 소스 파일을 사용자 자신의 것과 별도로 유지하며 해당 구조와 비슷한 구조를 수동으로 설정해야 합니다.
 
-```
+```css
 your-project/
 ├── scss
 │   └── custom.scss
@@ -201,7 +201,7 @@ Bootstrap은 우리가 이것을 사용하고 확장할 때 Sass 맵 내에 특�
 
 ### Color contrast
 
-Bootstrap에 포함 된 또 하나의 기능은 색상 대비 기능인 `color-yiq`입니다.  [YIQ color space](https://en.wikipedia.org/wiki/YIQ) 를 사용하여 지정된 기본 색상을 기반으로 밝은 색상 (`#fff`) 또는 어두운 색상 (`#111`)을 자동으로 반환합니다. 이 함수는 여러 클래스를 생성하는 믹스 또는 루프에 특히 유용합니다.
+Bootstrap에 포함 된 또 하나의 기능은 색상 대비 기능인 `color-yiq`입니다. [YIQ color space](https://en.wikipedia.org/wiki/YIQ) 를 사용하여 지정된 기본 색상을 기반으로 밝은 색상 (`#fff`) 또는 어두운 색상 (`#111`)을 자동으로 반환합니다. 이 함수는 여러 클래스를 생성하는 믹스 또는 루프에 특히 유용합니다.
 
 예를 들어, `$theme-colors` 맵에서 색상 견본을 생성하려면 다음을 수행하십시오.
 
@@ -334,7 +334,7 @@ Bootstrap의 많은 구성 요소는 base-modifier(기본-수정자) 클래스 �
 
 ## CSS variables
 
-Bootstrap4에는 컴파일된 CSS에  [CSS 사용자 정의 속성 (variables)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) 이 약 2 더즌 포함되어 있습니다. 브라우저의 Inspector, 코드 샌드박스 또는 일반적인 프로토 타이핑에서 작업할 때 테마 색상, 브레이크 포인트 및 기본 글꼴 스택과 같이 일반적으로 사용되는 값에 쉽게 액세스할 수 있습니다.
+Bootstrap4에는 컴파일된 CSS에 [CSS 사용자 정의 속성 (variables)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) 이 약 2 더즌 포함되어 있습니다. 브라우저의 Inspector, 코드 샌드박스 또는 일반적인 프로토 타이핑에서 작업할 때 테마 색상, 브레이크 포인트 및 기본 글꼴 스택과 같이 일반적으로 사용되는 값에 쉽게 액세스할 수 있습니다.
 
 ### Available variables
 
@@ -388,7 +388,7 @@ a {
 
 ### Breakpoint variables
 
-우리는 원래 CSS 변수에 브레이크 포인트를 포함시켰지만(예 : `--breakpoint-md`) **이는 미디어 쿼리에서 지원되지 않습니다.** 하지만  미디어 쿼리의 룰셋에서는 계속 사용할 수 있습니다. 이러한 브레이크포인트 변수는 Javascript에서 사용할 수있는 하위 호환성을 위해 컴파일 된 CSS에 남아 있습니다. [Spec에서 자세히 알아보세요.](https://www.w3.org/TR/css-variables-1/#using-variables)
+우리는 원래 CSS 변수에 브레이크 포인트를 포함시켰지만(예 : `--breakpoint-md`) **이는 미디어 쿼리에서 지원되지 않습니다.** 하지만 미디어 쿼리의 룰셋에서는 계속 사용할 수 있습니다. 이러한 브레이크포인트 변수는 Javascript에서 사용할 수있는 하위 호환성을 위해 컴파일 된 CSS에 남아 있습니다. [Spec에서 자세히 알아보세요.](https://www.w3.org/TR/css-variables-1/#using-variables)
 
 **지원되지 않는 기능**의 예는 다음과 같습니다.
 
@@ -407,7 +407,5 @@ a {
   }
 }
 ```
-
-
 
 > 테마 변경 기능을 지원하는 Sass구조를 찾기 위해 시작한 스터디이다. 기존에 내가 하던 방식은 특정한 컬러 혹은 값에 변수를 선언해두고 테마별로 해당 리스트를 작성해두었다가 import하는 경로를 수정해주며 테마를 적용하는 방식이었다. 대부분의 큰 규모의 디자인 시스템(carbon design system…)은 map과 loop 기능을 활용해 테마를 변경하고 있다. 위 내용중 Sass options 섹션 이하는 도큐멘트만으로 이해가 안된다. 실제 예제를 찾아봐야지!

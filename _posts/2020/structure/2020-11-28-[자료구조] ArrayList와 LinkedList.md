@@ -1,18 +1,16 @@
 ---
 layout: post
-title: "[자료구조] ArrayList와 LinkedList"
-description: " "
+title: "자료구조 ArrayList와 LinkedList"
+description: "ArrayList는 자바의 List 중 하나이다. 기본적으로 배열을 내장하고 있어 일정 크기가 정해져있다. 배열을 기반으로 하기 때문에 검색 속도는 기본 주소로부터의 오프셋으로 계산할 수 있어 빠르고, 삽입, 삭제 연산 시에는 처음이나 중간에서 연산을 진행할 경우."
 date: 2020-11-28
 tags: [개발]
 comments: true
 share: true
 ---
 
-
-
 ## ArrayList ([링크](https://github.com/forceson/DataStructure-Study/blob/master/src/com/company/util/ArrayList.java))
 
-![](https://beginnersbook.com/wp-content/uploads/2013/12/Adding_Element_ArrayList_diagram.png)
+![Adding Element ArrayList diagram](https://beginnersbook.com/wp-content/uploads/2013/12/Adding_Element_ArrayList_diagram.png)
 
 ArrayList는 자바의 List 중 하나이다. 기본적으로 배열을 내장하고 있어 일정 크기가 정해져있다. 배열을 기반으로 하기 때문에 검색 속도는 기본 주소로부터의 오프셋으로 계산할 수 있어 빠르고, 삽입, 삭제 연산 시에는 처음이나 중간에서 연산을 진행할 경우 값을 당겨오거나 밀어주는 과정에서 시간이 소요되고 추가나 삭제시 복사에 관련된 연산이 발생할 수 있기 때문에 또한 시간이 소요된다.
 
@@ -30,7 +28,7 @@ ArrayList는 자바의 List 중 하나이다. 기본적으로 배열을 내장�
 
 ## LinkedList
 
-![](https://beginnersbook.com/wp-content/uploads/2013/12/singly_linkedlist.png)
+![singly linkedlist](https://beginnersbook.com/wp-content/uploads/2013/12/singly_linkedlist.png)
 
 LinkedList는 데이터의 집합을 저장하기 위해 사용되는 데이터 구조인데, 이 역시 자바의 List 중 하나로 구현되어있다. 배열을 사용하지 않고 포인터를 사용하는게 특징이다. 연속되는 항목들이 포인터로 연결되고 마지막 항목은 NULL을 포인트한다. 프로그램이 수행되는 동안 크기가 커지거나 작아질 수 있다. 시스템 메모리가 허용하는 한 필요한 만큼 길어질 수 있다. 배열에 비해 메모리의 공간을 낭비하지 않지만 추가적으로 포인터를 위한 추가 메모리가 필요하다.
 

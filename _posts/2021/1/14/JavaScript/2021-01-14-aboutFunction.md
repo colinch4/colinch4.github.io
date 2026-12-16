@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[javascript] Function 정리"
-description: " "
+title: "JavaScript Function 정리"
+description: "함수는 독립적으로 분리된 로직으로서 프로그램 수준에서 미리 정의되어 있거나 사용자정의에 의해 만들어진 실행단위를 일컫는 말이다. 함수는 Function 키워드를 통해 정의될 수 있다."
 date: 2021-01-14
 tags: [javascript]
 comments: true
@@ -10,7 +10,7 @@ share: true
 
 ## Function Declration(함수선언) & Function Expressions(함수표현)
 
-함수는 독립적으로 분리된 로직으로서 프로그램 수준에서 미리 정의되어 있거나 사용자정의에 의해 만들어진 실행단위를 일컫는 말이다. 함수는  `Function` 키워드를 통해 정의될 수 있다.
+함수는 독립적으로 분리된 로직으로서 프로그램 수준에서 미리 정의되어 있거나 사용자정의에 의해 만들어진 실행단위를 일컫는 말이다. 함수는 `Function` 키워드를 통해 정의될 수 있다.
 
 자바스크립트의 함수선언과 함수표현에 대해 설명하기 앞서 알아야 할 사실은, 자바스크립트의 함수는 `객체` 라는 점이다.<br>정확히는 `First-Class-Object` 이다. First class object(1급 객체)의 특징에 대해 간단히 설명하자면 다음과 같다. 
 
@@ -30,11 +30,7 @@ share: true
 
 등이 있다.
 
-
-
 자바스크립트에서 함수를 작성하는 방식에는 크게 두 가지 특징이 있다.
-
-
 
 ## 함수 선언(Function Declration)
 
@@ -52,8 +48,6 @@ function foo(){
 ![https://drive.google.com/uc?id=0B3Or0Wv2t1xweC1ZTjg2elZycHM](https://drive.google.com/uc?id=0B3Or0Wv2t1xweC1ZTjg2elZycHM)
 
 다음의 결과와 같이 아무런 실행 결과도 나타나지 않음을 알 수 있다.
-
-
 
 ## 함수 표현 (Function Expression)
 
@@ -84,33 +78,27 @@ var foo = function AFunc(){
 
    ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwbjB1Y3JJbHprWTg](https://drive.google.com/uc?id=0B3Or0Wv2t1xwbjB1Y3JJbHprWTg)
 
-   일반적으로 프로그래밍 언어에서 ` ();` 를 사용하면 실행구문이 되어버린다고 한다. 따라서 익명함수가 할당된 변수 뒤에 ()를 붙이면 그 함수가 실행된 결과 값이 출력된다.
+ 일반적으로 프로그래밍 언어에서 ` ();` 를 사용하면 실행구문이 되어버린다고 한다. 따라서 익명함수가 할당된 변수 뒤에 ()를 붙이면 그 함수가 실행된 결과 값이 출력된다.
 
 2. Named Function Expression의 경우 조금 특이하다. 우리가 흔히 알고 있는 Function Expression과는 달리 변수 foo에 이름(AFunc) 있는 함수를 할당하고 있다. 하지만 이 함수에는 한가지 특징이 있는데, 바로 해당 함수의 이름(AFunc)는 이 함수 밖에선 사용할 수 없다는 사실이다. 따라서 재귀호출을 위한 경우가 아니면 딱히 쓸모가 없다.
 
-   ```javascript
+```javascript
    var foo = function AFunc(){
      console.log("hello world");
    };
 
    AFunc(); // Syntax Error
-   ```
+```
 
-   ​
+ ​
 
 3. Self Invoking Function Expression
 
-   자기호출함수를 이용하여 콘솔에서 실행해보면 곧장 실행결과를 출력할 수 있다.
+ 자기호출함수를 이용하여 콘솔에서 실행해보면 곧장 실행결과를 출력할 수 있다.
 
    ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwOFN0UzdwR2VURUU](https://drive.google.com/uc?id=0B3Or0Wv2t1xwOFN0UzdwR2VURUU)
 
-
-
-
-
-이렇게 함수 표현과 함수 선언 방식을 보았는데, 방식 면에서만 볼 때는 이 특징들을 나누는게 큰 의미가 없어보인다.<br>하지만 자바스크립트에서 아주 중요한 개념 중 하나인  `호이스팅(Hoisting)` 개념을 생각한다면 이 두 특징의 차이가 두드러지게 보인다.
-
-
+이렇게 함수 표현과 함수 선언 방식을 보았는데, 방식 면에서만 볼 때는 이 특징들을 나누는게 큰 의미가 없어보인다.<br>하지만 자바스크립트에서 아주 중요한 개념 중 하나인 `호이스팅(Hoisting)` 개념을 생각한다면 이 두 특징의 차이가 두드러지게 보인다.
 
 ## 호이스팅(Hoisting)
 
@@ -120,7 +108,7 @@ var foo = function AFunc(){
 
 즉, Global 영역에 선언된 변수 또는 함수는 자바스크립트 엔진이 가장 먼저 해석하게 되고 해당 Scope의 최상단에 호이스팅 한다. 단, 할당( `=` 연산자를 사용한 ) 구문은 런타임 과정에서 이루어지기 때문에 hoisting되지 않는다.
 
-다시 말하자면, 자바스크립트의 인터프린터가 코드를 해석하며 코드 작성 순서에 상관 없이 Global 영역에 '선언'된 함수나 변수를  먼저 수집하여 해당 scope의 전역객체의 속성으로 등록시켜준다는 것이다. 
+다시 말하자면, 자바스크립트의 인터프린터가 코드를 해석하며 코드 작성 순서에 상관 없이 Global 영역에 '선언'된 함수나 변수를 먼저 수집하여 해당 scope의 전역객체의 속성으로 등록시켜준다는 것이다. 
 
 이 호이스팅에서 가장 중요하게 여겨야 할 것은, `Statement` (선언) 구문은 호이스팅이 가능하지만 `=` 연산자를 사용한 할당 구문은 호이스팅 되지 않는다는 점이다. 따라서 위에서 살펴본 함수 형식의 차이가 중요하다는 것이다.
 
@@ -145,8 +133,6 @@ var foo = function(){
 예제1의 함수선언의 경우 함수선언 코드블럭이 호이스팅 되어 scope의 최상단으로 간다. 따라서 첫째줄의 foo(); 가 무리 없이 실행될 수 있었다. 하지만 예제2의 경우 함수표현 코드블럭은 변수 foo에 할당되었으므로 호이스팅이 일어나지 않는다. 따라서 에러가 난다.
 
 이처럼 코드 안에 많은 선언문으로 호이스팅이 자주 일어나게 된다면 코드의 가독성이 떨어질 수 있으므로 설계에 신경쓸 필요가 있다고 한다.
-
-
 
 ### 호이스팅 예제
 
@@ -182,11 +168,7 @@ foo();
 
 ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwekt4MEE3Nkk4UFE](https://drive.google.com/uc?id=0B3Or0Wv2t1xwekt4MEE3Nkk4UFE)
 
-
-
 ## 내부 함수 / 함수를 리턴하는 함수
-
-
 
 ## 내부함수
 
@@ -200,11 +182,9 @@ foo();
 
 ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwa3ZESmx2Y1FwREU](https://drive.google.com/uc?id=0B3Or0Wv2t1xwa3ZESmx2Y1FwREU)
 
-위 예제에서 parent() 함수가 호출되면, inner 변수에 child변수에 담긴 함수가 전달되고, child 변수는 내부함수의 참조값을 가진다. 결론적으로 inner도 내부 함수를 참조할 수 있게 된다.
+위 예제에서 parent() 함수가 호출되면, inner 변수에 child변수에 담긴 함수가 전달되고, child 변수는 내부함수의 참조값을 가진다. inner도 내부 함수를 참조할 수 있게 된다.
 
 inner()를 호출하면 parent() 스코프 밖에서도 내부함수 child()가 호출된다. a변수가 정의되어 있지 않아, 스코프 체이닝으로 부모함수에 a가 정의되어 있는지 확인하고, a를 출력한다. 이와 같은 형태를 `클로져` 라고 한다.
-
-
 
 ## 함수를 리턴하는 함수
 
@@ -212,13 +192,8 @@ inner()를 호출하면 parent() 스코프 밖에서도 내부함수 child()가 
 
 ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwem9lUl8zaFlfbHM](https://drive.google.com/uc?id=0B3Or0Wv2t1xwem9lUl8zaFlfbHM)
 
-
-
 다음의 예시와 같이 함수를 재정의 할 수도 있다.
-
-
 
 ### 참고 URL
 
 [[스터디_자바스크립트] 13. 함수의 다양한 형태](http://programmer-seva.tistory.com/26)<br>[MDN-함수](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/%ED%95%A8%EC%88%98#함수_표현)<br>[Function Declarations(함수선언) vs Function Expressions(함수표현)](http://insanehong.kr/post/javascript-function/)
-

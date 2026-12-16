@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[디자인패턴] Visitor 패턴"
-description: " "
+title: "디자인패턴 Visitor 패턴"
+description: "Visitor 패턴의 목적은 처리를 데이터 구조에서 분리하는 일이다. 데이터 구조는 요소를 집합으로 정리하거나, 요소 사이를 연결해주는 중요한 역할을 한다. 그러나 구조를 유지하는 것과 구조를 기초로 한 처리를 기술하는 것과는 별개이다."
 date: 2021-06-09
 tags: [디자인패턴]
 comments: true
@@ -34,6 +34,8 @@ Visitor 패턴
 -	예제
 
 ![Visitor 패턴-예제](http://drive.google.com/uc?export=view&id=0ByLqiEM75qEzcV9wdDFwUUtqemc)
+
+## 예제 코드
 
 ```java
 public class Main {

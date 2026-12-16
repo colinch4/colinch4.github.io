@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "[python] FastAPI와 AWS SNS(Simple Notification Service) 연동"
-description: " "
+title: "Python FastAPI와 AWS SNS(Simple Notification Service) 연동"
+description: "FastAPI 는 Python 3.7 이상을 지원하는 웹 API 프레임워크 로, 고성능 및 기능성을 갖추고 있습니다. FastAPI 는 빠른 속도, 현대적인 자동 문서화, 강력한 데이터 유효성 확인을 특징으로 하며, 비동기 및 병렬 코드 지원으로 대규모 시스템에도 적합합니다."
 date: 2023-12-18
 tags: [python]
 comments: true
 share: true
 ---
-
-이번 포스트에서는 **FastAPI** 웹 프레임워크와 **AWS SNS(Simple Notification Service)** 를 연동하여 푸시 알림을 보내는 방법을 살펴보겠습니다. 
 
 ## FastAPI란 무엇인가?
 

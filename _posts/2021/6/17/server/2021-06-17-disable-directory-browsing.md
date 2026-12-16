@@ -1,11 +1,12 @@
 ---
 layout: post
-title: "[server] 웹서버에서 디렉토리 보이는 것 감추기"
-description: " "
+title: "server 웹서버에서 디렉토리 보이는 것 감추기"
+description: "apache 설정파일에서 Indexes 옵션을 지우고, apache를 다시 시작한다. 출처: (stackoverflow) How do I disable directory browsing?"
 date: 2021-06-17
 tags: [web]
 comments: true
 share: true
+noindex: true
 ---
 
 ## 웹서버에서 디렉토리 보이는 것 감추기

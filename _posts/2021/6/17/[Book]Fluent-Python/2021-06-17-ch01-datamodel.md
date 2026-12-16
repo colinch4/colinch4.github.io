@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[Fluent Python] 1장 파이썬 데이터 모델"
-description: " "
+title: "Fluent Python 1장 파이썬 데이터 모델"
+description: "아래와 같은 형식으로 튜플에 이름을 붙여서 레코드처럼 사용할 수 있다. 책에서 정확한 출력결과를 가져오기 위해서 코드를 사용하면서 doctest를 통과하기 위한 지시자로 이용했다고 하나, 이해가 잘 안된다. 책에서는 %연산자와 str.format()를 둘 다 이용함."
 date: 2021-06-17
 tags: [book]
 comments: true
 share: true
 ---
-
 
 ## 1장 파이썬 데이터 모델
 

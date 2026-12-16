@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 변환"
-description: " "
+title: "Java Apache Commons Collections의 데이터 변환"
+description: "Apache Commons Collections는 유용한 자료구조, 컬렉션 클래스, 변환 및 유틸리티 기능을 제공하는 라이브러리입니다. 이번 블로그에서는 Apache Commons Collections를 사용하여 데이터를 변환하는 방법에 대해 정리합니다."
 date: 2023-12-26
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Collections는 유용한 자료구조, 컬렉션 클래스, 변환 및 유틸리티 기능을 제공하는 라이브러리입니다. 이번 블로그에서는 Apache Commons Collections를 사용하여 데이터를 변환하는 방법에 대해 알아보겠습니다.
+Apache Commons Collections는 유용한 자료구조, 컬렉션 클래스, 변환 및 유틸리티 기능을 제공하는 라이브러리입니다. 이번 블로그에서는 Apache Commons Collections를 사용하여 데이터를 변환하는 방법에 대해 정리합니다.
 
 ## 1. 데이터 변환을 위한 Apache Commons Collections
 
@@ -54,4 +54,4 @@ System.out.println(outputList);
 
 이와 같이 Apache Commons Collections를 사용하여 데이터를 변환하는 여러 가지 방법을 알아보았습니다. 이러한 유연한 기능을 통해 데이터 처리를 보다 간편하고 효율적으로 수행할 수 있습니다. Apache Commons Collections의 다양한 기능을 활용하여 자신의 프로젝트나 업무에 적용해 보시기 바랍니다.
 
-더 많은 정보를 원하시면 [Apache Commons 공식 문서](https://commons.apache.org/proper/commons-collections/)를 참고하시기 바랍니다.
+더 많은 정보를 원하시면 [Apache Commons 공식 문서](https://commons.apache.org/proper/commons-collections/)를 참고하면 됩니다.

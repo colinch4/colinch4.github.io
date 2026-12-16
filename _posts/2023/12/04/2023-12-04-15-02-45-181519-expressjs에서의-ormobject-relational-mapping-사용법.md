@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[javascript] Express.js에서의 ORM(Object-Relational Mapping) 사용법"
-description: " "
+title: "Express.js에서의 ORM(Object-Relational Mapping) 사용법"
+description: "ORM(Object-Relational Mapping)은 관계형 데이터베이스와 객체 지향 프로그래밍 간의 데이터 변환을 자동화해주는 도구입니다. js에서 ORM을 사용하는 방법을 정리합니다."
 date: 2023-12-04
 tags: [javascript]
 comments: true
 share: true
 ---
 
-ORM(Object-Relational Mapping)은 관계형 데이터베이스와 객체 지향 프로그래밍 간의 데이터 변환을 자동화해주는 도구입니다. 이번 포스트에서는 Express.js에서 ORM을 사용하는 방법을 알아보겠습니다.
+ORM(Object-Relational Mapping)은 관계형 데이터베이스와 객체 지향 프로그래밍 간의 데이터 변환을 자동화해주는 도구입니다. js에서 ORM을 사용하는 방법을 정리합니다.
 
 ## 1. ORM 라이브러리 선택
 
@@ -18,7 +18,7 @@ Express.js에서 ORM을 사용하기 위해서는 먼저 적절한 ORM 라이브
 
 선택한 ORM 라이브러리를 설치해야 합니다. npm을 이용하면 간단하게 설치할 수 있습니다. 예를 들어 Sequelize를 사용한다면 다음 명령을 사용하여 설치할 수 있습니다:
 
-```
+```bash
 npm install sequelize
 ```
 
@@ -115,13 +115,9 @@ module.exports = {
 };
 ```
 
-```
+```bash
 npx sequelize-cli db:migrate
 ```
-
-## 마무리
-
-이제 Express.js에서 ORM을 사용하는 기본적인 방법을 알아보았습니다. ORM을 사용하면 객체 지향적으로 데이터베이스를 다룰 수 있으며, 데이터베이스 스키마 관리를 쉽게 할 수 있습니다. 다양한 ORM 라이브러리를 비교해보고, 프로젝트에 알맞은 ORM을 선택하여 사용해보세요.
 
 ## 참고 자료
 

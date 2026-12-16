@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[알고리즘] Pointer"
-description: " "
+title: "알고리즘 Pointer"
+description: "포인터 : 변수의 주소를 저장하는 특수한 변수 위의 예제 코드 중 5~7번째 줄을 보자. 위의 개념과 같이, 포인터 변수(ptra)는 다른 변수(a)의 위치를 가리키는 것이 역할이다. 위치를 가리키는 방법으로 그 다른 변수(a)의 주소 값을 저장한다. 공부하다"
 date: 2021-01-14
 tags: [c++]
 comments: true
 share: true
 ---
-
 
 포인터 : 변수의 **주소**를 저장하는 특수한 변수
 
@@ -41,13 +40,11 @@ int main(){
 
 공부하다 보면 문득, 포인터변수를 선언하는 과정에서 포인터변수의 자료형을 꼭 내가 가리킬 변수와 동일한 자료형을 써야하는지 의문이 들 때가 있었다. 확인해본 결과 동일한 자료형을 쓰지 않으면 오류가 발생하는 것을 알 수 있다.
 
-![](https://68.media.tumblr.com/2fadd1c8976cf3cbfdd6a329b29f4f47/tumblr_okucnsRik71v80c66o1_540.png)<br>
+![tumblr okucnsRik71v80c66o1 540](https://68.media.tumblr.com/2fadd1c8976cf3cbfdd6a329b29f4f47/tumblr_okucnsRik71v80c66o1_540.png)<br>
 
-![](https://68.media.tumblr.com/991ea3b2ab915d8036b5becdfe7672c6/tumblr_okucnsRik71v80c66o2_1280.png) <br> ptr_test의 자료형을 int로 바꿔보았을 때, 자료형이 서로 맞지 않는다는 오류가 발생함을 확인할 수 있다.
+![tumblr okucnsRik71v80c66o2 1280](https://68.media.tumblr.com/991ea3b2ab915d8036b5becdfe7672c6/tumblr_okucnsRik71v80c66o2_1280.png) <br> ptr_test의 자료형을 int로 바꿔보았을 때, 자료형이 서로 맞지 않는다는 오류가 발생함을 확인할 수 있다.
 
-![](https://68.media.tumblr.com/ace08db0cd7d7ba594b841ba063bc2ff/tumblr_okucnsRik71v80c66o3_540.png)<br>
-
-
+![tumblr okucnsRik71v80c66o3 540](https://68.media.tumblr.com/ace08db0cd7d7ba594b841ba063bc2ff/tumblr_okucnsRik71v80c66o3_540.png)<br>
 
 *의 역할은 포인터변수를 처음 선언할 때도 쓰이고, 선언 후에도 쓰일 수 있는데 이 경우에는 조금 다른 용도로 쓰인다.
 
@@ -55,13 +52,9 @@ int main(){
 
 더 나아가 응용해보자면 `&*ptr_a == ptr_a` 임을 알 수 있다. 
 
-```
+```cpp
 &*ptr_a == &a == ptr_a
 ```
-
-
-
-
 
 ## 참조변수
 
@@ -73,22 +66,14 @@ int main(){
 
 이와 같이 참조변수는 원래 변수와 똑같은 값(메모리)을 공동으로 사용하는 별명이다.
 
-![](https://68.media.tumblr.com/e2992410b40615c140f29bcd75922c01/tumblr_okxzxfLOXx1v80c66o1_540.png)
-
-
+![tumblr okxzxfLOXx1v80c66o1 540](https://68.media.tumblr.com/e2992410b40615c140f29bcd75922c01/tumblr_okxzxfLOXx1v80c66o1_540.png)
 
 참조변수는 함수를 사용하는 과정에서 참조에 의한 호출(Call By Reference)을 할 때 사용된다.
-
-
-
-
 
 ## Call By Value, Call By Reference, Call By Address
 
 - **Call by value** : 함수가 호출될 때 변수의 값을 함수의 매개변수로 전달.<br> 함수의 인자로 사용될 때 변수의 **값을 그대로 복사** 하여 사용하고, 함수가 닫히면 그 값을 사라진다. 함수 안에서 선언된 지역변수는 그 함수 내부가 사용범위이기에 자신이 선언된 함수가 종료되면 자신도 종료된다.
-- **Call by reference** : 함수가 호출될 때 변수의 주소를 함수의 매개변수로 전달.<br>  함수의 인자로 사용될 때 포인터를 사용해 주소를 가진 참조변수를 이용한다.
-
-
+- **Call by reference** : 함수가 호출될 때 변수의 주소를 함수의 매개변수로 전달.<br> 함수의 인자로 사용될 때 포인터를 사용해 주소를 가진 참조변수를 이용한다.
 
 이해를 돕기 위해 swap코드를 각 경우에 맞게 사용해보자.
 
@@ -111,11 +96,7 @@ int main(){
 }
 ```
 
-![](https://68.media.tumblr.com/47f251a82a4e333339d4b94fb0201364/tumblr_okwgz7QjLx1v80c66o1_400.png)
-
-
-
-
+![tumblr okwgz7QjLx1v80c66o1 400](https://68.media.tumblr.com/47f251a82a4e333339d4b94fb0201364/tumblr_okwgz7QjLx1v80c66o1_400.png)
 
 ### Call By Address
 
@@ -144,8 +125,6 @@ int main(){
 
 swap함수의 매개변수 int *x와 int *y에 각각 &a와 &b를 대입해 (int *x = &a / int *y = &b 와 같은 셈) swap 함수 안에서 *x와 *y를 쓰면 메인함수 안의 변수 a와 b의 값을 직접 수정할 수 있는 것이 된다.
 
-
-
 ### Call By Reference
 
 함수가 호출이 되는 시기에 매개변수인 참조 변수(&x)가 받아오는 변수의 별명으로서 초기화가 이루어진다. 즉 이 레퍼런스 변수는 메모리 공간을 할당 받는것이 아닌, 원본 변수의 별명으로써 존재하는 것이다. 참조 변수는 그 변수 자체를 참조하여 값을 변경이 가능하기 때문에 함수내에서 값을 변경을 해도 원본 변수의 값 역시 바뀌는 성질을 가지고 있다.
@@ -170,9 +149,7 @@ int main(){
 }
 ```
 
-swap함수의 매개변수 int &x와 int &y에 각각 a와 b를 대입해 ( int &x = a / int &y = b 와 같은 셈 ) swap함수 안에서 참조변수 x와 y를  쓰면 메인함수의 안의 변수 a와 b의 값을 직접 수정할 수 있는 것이 된다.
-
-
+swap함수의 매개변수 int &x와 int &y에 각각 a와 b를 대입해 ( int &x = a / int &y = b 와 같은 셈 ) swap함수 안에서 참조변수 x와 y를 쓰면 메인함수의 안의 변수 a와 b의 값을 직접 수정할 수 있는 것이 된다.
 
 ## Call By Address vs Call By Reference
 
@@ -202,11 +179,7 @@ int main(void){
 
  결과값이 다음과 같이 성공적으로 나옴을 알 수 있다.
 
-![](https://68.media.tumblr.com/bb49c8604d0f257e0e3a9f80a521b6b0/tumblr_oky300qqSR1v80c66o1_1280.png)
-
-
-
-
+![tumblr oky300qqSR1v80c66o1 1280](https://68.media.tumblr.com/bb49c8604d0f257e0e3a9f80a521b6b0/tumblr_oky300qqSR1v80c66o1_1280.png)
 
 ## 배열과 포인터의 관계
 
@@ -225,11 +198,9 @@ arr+1 == &arr[0]+1 == &arr[1]
 arr+i = &arr[i]
 ```
 
-![](https://68.media.tumblr.com/a24b96ef00c44a56f296e05326bf504a/tumblr_oky53cl86w1v80c66o1_1280.png)
+![tumblr oky53cl86w1v80c66o1 1280](https://68.media.tumblr.com/a24b96ef00c44a56f296e05326bf504a/tumblr_oky53cl86w1v80c66o1_1280.png)
 
 (예시 스크린샷 안의 배열그림의 주소 100은 편의를 위해 임의의 주소를 나타낸 것이다.)
-
-
 
 위의 개념을 종합해보면, 다음의 세 for문 모두 동일한 결과를 출력한다 (1,2,3,4 .. 9,10)
 
@@ -249,15 +220,9 @@ for(int *ptr=arr; ptr<arr+10; ptr++){
 }
 ```
 
-
-
 앞서 살펴본 Call By Address로써도 활용 역시 가능하다.
 
-![](https://68.media.tumblr.com/b5d9d2e78d73d1c0b430e3623ee5ac29/tumblr_oky5kbMadK1v80c66o1_1280.png)
-
-
-
-
+![tumblr oky5kbMadK1v80c66o1 1280](https://68.media.tumblr.com/b5d9d2e78d73d1c0b430e3623ee5ac29/tumblr_oky5kbMadK1v80c66o1_1280.png)
 
 ### 참조 URL
 

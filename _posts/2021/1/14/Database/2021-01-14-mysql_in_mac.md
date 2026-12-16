@@ -1,17 +1,14 @@
 ---
 layout: post
-title: "[데이터베이스] 맥에서 MySQL 설치 후 환경설정하기"
-description: " "
+title: "데이터베이스 맥에서 MySQL 설치 후 환경설정하기"
+description: "에 접속해서 다운받는 방법이 있지만, 이렇게 다운받으면 환경변수 설정 등 비교적 번거로움이 있어 homebrew를 통한 설치를 하고자 한다."
 date: 2021-01-14
 tags: [sql]
 comments: true
 share: true
 ---
 
-
 [http://dev.mysql.com/downloads/mysql/](http://dev.mysql.com/downloads/mysql/) 에 접속해서 다운받는 방법이 있지만, 이렇게 다운받으면 환경변수 설정 등 비교적 번거로움이 있어 homebrew를 통한 설치를 하고자 한다. (공식 홈페이지를 통한 자세한 설치 방법은 http://palpit.tistory.com/871 여기에 잘 설명되어 있다.)
-
-
 
 ## Homebrew를 통한 MySQL 설치
 
@@ -21,30 +18,28 @@ share: true
 
    ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwQmJuMUM1d0l4clE](https://drive.google.com/uc?id=0B3Or0Wv2t1xwQmJuMUM1d0l4clE)
 
-   이전에 HomeBrew로 설치한적이 있다면 위와 같은 정보를 확인할수있다. mysql을 미리 띄워놓지않고 필요할때만 서버를 띄워서 개발하는 편이라면 아래 후술 할 `mysql.server start` 명령어를 사용하면 좋다. 아래에도 이어서 설명이 나오겠지만 HomeBrew의 강점중에 하나는 /usr/local/Cellar 폴더에 패키지를 설치한후 심볼릭 링크를 알아서 만들어주기 때문에 어디서든 명령어만 입력하면 된다. 즉 설치한 경로를 늘 일일이 다 입력하지 않아도 되는 장점이 있다.
+ 이전에 HomeBrew로 설치한적이 있다면 위와 같은 정보를 확인할수있다. mysql을 미리 띄워놓지않고 필요할때만 서버를 띄워서 개발하는 편이라면 아래 후술 할 `mysql.server start` 명령어를 사용하면 좋다. 아래에도 이어서 설명이 나오겠지만 HomeBrew의 강점중에 하나는 /usr/local/Cellar 폴더에 패키지를 설치한후 심볼릭 링크를 알아서 만들어주기 때문에 어디서든 명령어만 입력하면 된다. 즉 설치한 경로를 늘 일일이 다 입력하지 않아도 되는 장점이 있다.
 
 3. MySQL 시작 : `$ mysql.server start`
 
 4. root 비밀번호 설정 : `$ mysql_secure_installation`
 
-   - `Would you like to setup VALIDATE PASSWORD plugin?` : 비밀번호 가이드. 복잡한 비밀번호를 사용하도록 제한하고, 비밀번호를 보안성 높게 설정하도록 가이드라인을 주는 플러그인을 사용하려면 `yes`, 그냥 쓰던 비밀번호 제한받지 않고 쓰고 싶다면 `no`. (근데 본인이 원래 비밀번호 복잡하게 만드는 사람이라면 굳이 yes안해도 되는듯...)
-   - `Remove anonymous users?` : 익명사용자 삭제할지/계속 사용할지 여부. `no` 하면 `$ mysql -uroot`가 아니라 `$ mysql`만으로도 접속 가능. `yes`하면 `-u` 옵션 필수.
-   - `Disallow root login remotely?` : localhost외에 다른 ip에서 root 아이디로 원격접속 가능하게 할지. `yes`하면 원격 접속 불가.
-   - `Remove test database and access to it?` : mysql에 기본적으로 설정된 test 디비 삭제 여부.
-   - `Reload privilege tables now?` : 하나라도 권한 변경을 했다면 `yes` 해서 하는 게 정신건강에 좋을 것입니다.
+ - `Would you like to setup VALIDATE PASSWORD plugin?` : 비밀번호 가이드. 복잡한 비밀번호를 사용하도록 제한하고, 비밀번호를 보안성 높게 설정하도록 가이드라인을 주는 플러그인을 사용하려면 `yes`, 그냥 쓰던 비밀번호 제한받지 않고 쓰고 싶다면 `no`. (근데 본인이 원래 비밀번호 복잡하게 만드는 사람이라면 굳이 yes안해도 되는듯...)
+ - `Remove anonymous users?` : 익명사용자 삭제할지/계속 사용할지 여부. `no` 하면 `$ mysql -uroot`가 아니라 `$ mysql`만으로도 접속 가능. `yes`하면 `-u` 옵션 필수.
+ - `Disallow root login remotely?` : localhost외에 다른 ip에서 root 아이디로 원격접속 가능하게 할지. `yes`하면 원격 접속 불가.
+ - `Remove test database and access to it?` : mysql에 기본적으로 설정된 test 디비 삭제 여부.
+ - `Reload privilege tables now?` : 하나라도 권한 변경을 했다면 `yes` 해서 하는 게 정신건강에 좋을 것입니다.
 
 5. charset 설정 : `$ mysql -uroot -p`로 로그인하고, `> status;`로 charset 확인.
 
-   - 기본적으로 charset 4개가 모두 utf8이어서 그대로 두면 됨!
-   - 혹시나 latin등 다른 값이 있다면 utf8로 바꿔주기.
+ - 기본적으로 charset 4개가 모두 utf8이어서 그대로 두면 됨!
+ - 혹시나 latin등 다른 값이 있다면 utf8로 바꿔주기.
 
 6. 데몬 실행하고 싶다면 `$ brew services start mysql` ([참고](https://robots.thoughtbot.com/starting-and-stopping-background-services-with-homebrew))
 
-   - 로그인시 데몬 자동 실행 (To have launchd start mysql at login): `$ ln -sfv/usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
+ - 로그인시 데몬 자동 실행 (To have launchd start mysql at login): `$ ln -sfv/usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
 
 7. 고맙게도 brew로 설치한다면 환경변수 설정은 필요없다!
-
-
 
 ## MySQL 시작하기
 
@@ -53,8 +48,6 @@ share: true
 ```shell
 $ mysql -uroot -p
 ```
-
-
 
 ### 사용할 DB 만들기
 
@@ -77,8 +70,6 @@ mysql> show create database testdb;
 1 row in set (0.00 sec)
 ```
 
-
-
 ### DB 생성 및 생성된 DB 사용자 추가하기
 
 권한을 추가하는 방법은 여러가지가 있지만 그냥 쉬운 grant 명령을 이용하자.
@@ -90,8 +81,6 @@ mysql> grant all privileges on testdb.* to dev@localhost identified by 'password
 // 원격 접속도 허용하는 devguest 유저 계정 생성 
 mysql> grant all privileges on testdb.* to devguest@'%' identified by 'password123';
 ```
-
-
 
 dev라는 계정을 만들고 이 계정으로 사용할 testdb도 지정해줬으므로 이제 root가 아닌 dev 계정으로 로그인해서 사용할수있는 DB가 보이는지 확인해보자.
 
@@ -112,8 +101,6 @@ mysql> show databases;
 ```
 
 여기 까지 mysql로 개발할때 필요한 기본적인 과정이다.
-
-
 
 ### 참고 URL
 

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 데이터 연산"
-description: " "
+title: "Java Apache Commons Collections의 데이터 연산"
+description: "Apache Commons Collections는 Java 언어로 작성된 유용한 라이브러리 중 하나입니다. 이 라이브러리는 다양한 유형의 데이터 구조 및 연산을 제공하여 개발자들이 더 효율적으로 코드를 작성할 수 있도록 도와줍니다."
 date: 2023-12-26
 tags: [java]
 comments: true
@@ -48,4 +48,4 @@ public class DataManipulationExample {
 
 ## 참고 자료
 
-Apache Commons Collections 라이브러리에 대한 자세한 내용은 [공식 웹사이트](https://commons.apache.org/proper/commons-collections/)를 참고하시기 바랍니다.
+Apache Commons Collections 라이브러리에 대한 자세한 내용은 [공식 웹사이트](https://commons.apache.org/proper/commons-collections/)를 참고하면 됩니다.

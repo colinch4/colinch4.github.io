@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[ios] SFSafariViewController의 사용 사례"
-description: " "
+title: "iOS SFSafariViewController의 사용 사례"
+description: "iOS 개발에서 사용자가 웹 콘텐츠를 간편하게 볼 수 있도록 하려면 Safari와 같은 브라우저 앱을 열 필요가 있을 때가 있습니다."
 date: 2023-12-26
 tags: [ios]
 comments: true
 share: true
 ---
 
-iOS 개발에서 사용자가 웹 콘텐츠를 간편하게 볼 수 있도록 하려면 Safari와 같은 브라우저 앱을 열 필요가 있을 때가 있습니다. 이때 SFSafariViewController를 사용하면 사용자가 앱을 떠나지 않고 내장 Safari 브라우저를 통해 웹 콘텐츠를 확인할 수 있습니다. 이 글에서는 SFSafariViewController를 사용하는 방법에 대해 다루겠습니다.
+iOS 개발에서 사용자가 웹 콘텐츠를 간편하게 볼 수 있도록 하려면 Safari와 같은 브라우저 앱을 열 필요가 있을 때가 있습니다. 이때 SFSafariViewController를 사용하면 사용자가 앱을 떠나지 않고 내장 Safari 브라우저를 통해 웹 콘텐츠를 확인할 수 있습니다. 
 
 ## SFSafariViewController란?
 
@@ -40,13 +40,6 @@ SFSafariViewController는 다양한 상황에서 사용할 수 있습니다. 예
 - **로그인 및 웹 기반 활동** : 사용자의 편의를 위해 로그인 등 웹 기반 활동을 처리할 때에도 SFSafariViewController를 사용할 수 있습니다.
 
 이렇게하면 사용자가 앱 내에서 더 편리하게 웹 콘텐츠를 확인하고 상호 작용할 수 있게 됩니다.
-
-## 결론
-
-SFSafariViewController는 사용자가 느끼는 편리성과 보안성을 유지하면서도 앱 내부에서 웹 콘텐츠를 표현할 수 있는 강력한 도구입니다. 
-내장 브라우저의 이점을 살려 사용자와의 상호 작용을 원활하게 만들어주는 SFSafariViewController를 적절히 활용하여 앱 사용자 경험을 더 개선할 수 있습니다.
-
-이상으로 SFSafariViewController의 사용 사례에 대해 알아보았습니다.
 
 ## 참고 자료
 - [Apple Developer Documentation - SFSafariViewController](https://developer.apple.com/documentation/safariservices/sfsafariviewcontroller)

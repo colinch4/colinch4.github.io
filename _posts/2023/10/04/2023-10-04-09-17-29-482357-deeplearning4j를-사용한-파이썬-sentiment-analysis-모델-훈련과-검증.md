@@ -1,18 +1,16 @@
 ---
 layout: post
 title: "Deeplearning4j를 사용한 파이썬 Sentiment analysis 모델 훈련과 검증"
-description: " "
+description: "Sentiment analysis는 텍스트 데이터를 분석하여 해당 텍스트에서 나타나는 감정을 판별하는 기술입니다. 이 기술은 소셜 미디어나 온라인 리뷰 등에서 사용자들의 감정과 의견을 이해하는 데에 널리 사용됩니다."
 date: 2023-10-04
 tags: [python]
 comments: true
 share: true
 ---
 
-## 소개
-
 Sentiment analysis는 텍스트 데이터를 분석하여 해당 텍스트에서 나타나는 감정을 판별하는 기술입니다. 이 기술은 소셜 미디어나 온라인 리뷰 등에서 사용자들의 감정과 의견을 이해하는 데에 널리 사용됩니다.
 
-Deeplearning4j는 자바로 구현된 딥러닝 라이브러리로, 신경망 모델을 효과적으로 구축하고 훈련시킬 수 있습니다. 이번 가이드에서는 Deeplearning4j를 사용하여 파이썬에서 Sentiment Analysis 모델을 훈련하고 검증하는 방법을 알아보겠습니다.
+Deeplearning4j는 자바로 구현된 딥러닝 라이브러리로, 신경망 모델을 효과적으로 구축하고 훈련시킬 수 있습니다. 이번 가이드에서는 Deeplearning4j를 사용하여 파이썬에서 Sentiment Analysis 모델을 훈련하고 검증하는 방법을 정리합니다.
 
 ## 준비물
 
@@ -20,7 +18,6 @@ Deeplearning4j는 자바로 구현된 딥러닝 라이브러리로, 신경망 �
 2. Deeplearning4j 1.0.0-beta7 이상의 버전
 3. Numpy 1.19.5 이상의 버전
 4. Pandas 1.1.5 이상의 버전
-
 
 ## 데이터 수집 및 전처리
 
@@ -98,12 +95,11 @@ model.fit(trainData)
 accuracy = model.evaluate(testData)
 ```
 
-
 ## 결론
 
-이제 Deeplearning4j를 사용하여 파이썬에서 Sentiment Analysis 모델을 훈련하고 검증하는 과정에 대해 알아보았습니다. Deeplearning4j의 강력한 기능과 다양한 알고리즘을 통해 정확한 감정 분류 모델을 만들 수 있습니다. 이러한 기술은 소셜 미디어에서 사용자의 의견을 이해하고 제품 평가, 브랜드 분석, 마케팅 전략 등 다양한 분야에 적용할 수 있습니다.
+이제 Deeplearning4j를 사용하여 파이썬에서 Sentiment Analysis 모델을 훈련하고 검증하는 과정에 대해 알아보았습니다. Deeplearning4j의 주요 기능과 다양한 알고리즘을 통해 정확한 감정 분류 모델을 만들 수 있습니다. 이러한 기술은 소셜 미디어에서 사용자의 의견을 이해하고 제품 평가, 브랜드 분석, 마케팅 전략 등 다양한 분야에 적용할 수 있습니다.
 
-더 많은 딥러닝 및 Sentiment Analysis 관련 자료는 Deeplearning4j의 공식 문서와 예제를 참고하시기 바랍니다.
+더 많은 딥러닝 및 Sentiment Analysis 관련 자료는 Deeplearning4j의 공식 문서와 예제를 참고하면 됩니다.
 
-#deeplearning #sentimentanalysis
+```python
 ```

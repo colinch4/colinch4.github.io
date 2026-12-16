@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[알고리즘] Recursive Algorithm"
-description: " "
+title: "알고리즘 Recursive Algorithm"
+description: "하나의 함수에서 자신을 다시 호출하여 작업을 수행 하는 함수 Recursive case : 현 문제가 너무 커서, 같은 형태의 더 작은 부분 문제를 재귀적으로 푸는 경우 Base case : 이미 문제가 충분히 작아서, 더 작은 부분 문제로 나누지 않고도 바로 답을."
 date: 2021-06-02
 tags: [python]
 comments: true
@@ -54,7 +54,6 @@ def triangle_number(n):
     else:
         return triangle_number(n - 1) + n
 
-
 ## Test
 for i in range(1, 11):
     print(triangle_number(i))
@@ -76,7 +75,6 @@ def sum_digits(n):
         return (n % 10) + sum_digits(n // 10)
 
 ## 코드를 작성하세요.
-
 
 ## 테스트
 print(sum_digits(22541))    # 14
@@ -134,8 +132,6 @@ def binary_search(element, some_list, start_index=0, end_index=None):
         return binary_search(element, some_list, start_index=mid_idx + 1, end_index=end_index)
 
     return None
-
-
 
 print(binary_search(2, [2, 3, 5, 7, 11]))   # 0
 print(binary_search(0, [2, 3, 5, 7, 11]))   # None

@@ -1,22 +1,20 @@
 ---
 layout: post
-title: "[코틀린] Kotlin’s hidden costs - Part.2"
-description: " "
+title: "Kotlin’s hidden costs - Part.2"
+description: "Kotlin의 숨겨진 코스트들이 뭐가 있는지 정리해보자 2탄의 글은 여기 있다. local funciton이란 다른 function 내부에 선언된 function을 말하며 function 내부에서만 접근할 수 있다."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
 share: true
 ---
 
-
-Kotlin의 숨겨진 코스트들이 뭐가 있는지 정리해보자  2탄의 글은 [여기](https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-2-324a4a50b70) 있다.
-
+Kotlin의 숨겨진 코스트들이 뭐가 있는지 정리해보자 2탄의 글은 [여기](https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-2-324a4a50b70) 있다.
 
 ## Local functions
  
  local funciton이란 다른 function 내부에 선언된 function을 말하며 function 내부에서만 접근할 수 있다.
  
- ```kotlin
+```kotlin
 //example 1
  
 fun someMath(a: Int): Int {
@@ -25,13 +23,13 @@ fun someMath(a: Int): Int {
     return sumSquare(1) + sumSquare(2)
 }
 
- ```
+```
  
  local function의 가장 큰 문제점은 local function은 inline으로 선언할 수 없고, local function을 포함한 function도 inline으로 선언할 수 없습니다. 이 문제는 해결할 수 없습니다.
  
  컴파일 후에 local function들은 ```Function``` Object로 변환되고, 람다와 마찬가지로 inline이 아닌 함수와 관련해서 [이전 설명](https://github.com/sk392/TIL/blob/master/kotlin/kotlin_hidden_costs.md)에서 설명한 것과 같은 제한이 생깁니다. Java로 Decompile하면 다음과 같습니다.
  
- ```java
+```java
  //example 1 - Decompile
 
  public static final int someMath(final int a) {
@@ -49,13 +47,13 @@ fun someMath(a: Int): Int {
    return sumSquare$.invoke(1) + sumSquare$.invoke(2);
 }
 
- ```
+```
  
- 이런 방법은 실제 function의 인스턴스가 caller를 알고 있기 때문에 synthetic method 대신에 특정 method를 바로 호출할 수 있어서 Lambda에 비해서 method call이  1회 더 적습니다.
+ 이런 방법은 실제 function의 인스턴스가 caller를 알고 있기 때문에 synthetic method 대신에 특정 method를 바로 호출할 수 있어서 Lambda에 비해서 method call이 1회 더 적습니다.
  
  즉, 외부에서 local function을 호출할 때 primitive Type의 casting이나 boxing이 발생하지 않는다는 것을 의미합니다. 바이트코드로 보면 다음과 같습니다.
  
- ```java
+```java
  ALOAD 1
 ICONST_1
 INVOKEVIRTUAL be/myapplication/MyClassKt$someMath$1.invoke (I)I
@@ -64,11 +62,11 @@ ICONST_2
 INVOKEVIRTUAL be/myapplication/MyClassKt$someMath$1.invoke (I)I
 IADD
 IRETURN
- ```
+```
  
 위 코드를 보면 2번 호출되는걸 볼 수 있는데, int를 인풋으로 받고 또 int를 리턴하는걸 볼 수 있습니다. 그리고 그 과정에서 unboxing하는 동작없이 즉시 수행되는 것을 알 수 있습니다.
 
-하지만 여전히 각 메서드가 호출 될 때마다 ```Function``` Object가 생성되는 비용이 있고,   함수를 수정함으로서 capturing되지 않게 회피할 수 있습니다.
+하지만 여전히 각 메서드가 호출 될 때마다 ```Function``` Object가 생성되는 비용이 있고, 함수를 수정함으로서 capturing되지 않게 회피할 수 있습니다.
 
 ```kotlin
 //example 2
@@ -80,7 +78,7 @@ fun someMath(a: Int): Int {
 }
 ```
 
-위와 같이 수정한다면 같은 Function Instance를 재사용하는 것을 알 수 있습니다. 이런 경우  local function의 패널티는 다른 function에 비해서 몇 개의 method가 있는 extra class를 사용한다는 것을 알 수 있습니다.
+위와 같이 수정한다면 같은 Function Instance를 재사용하는 것을 알 수 있습니다. 이런 경우 local function의 패널티는 다른 function에 비해서 몇 개의 method가 있는 extra class를 사용한다는 것을 알 수 있습니다.
 
 ```java
 //example 2 - Decompile
@@ -95,10 +93,9 @@ public final class MyClass {
 
 > local function은 outer function(local function을 감싸는 function)의 local vaiables에 접근할 수 있다는 장점이 있고, 그 이점은 outer function을 콜할 때마다 ```Function``` object를 만든다는 비용이 들고 그로 인해서 non-capturing 방식의 local function을 선호합니다.
 
-
 ## Null Safety
 
- kotlin은 nullable 과 non-null을 명확하게 분리하는 언어이며 null이나 nullable변수를 non-null형태의 변수에 넣지 못하도록 막음으로서 runtime중에  compiler가 예기치 못한 ```NullpointerException```이 발생하는걸 방지할 수 있습니다.
+ kotlin은 nullable 과 non-null을 명확하게 분리하는 언어이며 null이나 nullable변수를 non-null형태의 변수에 넣지 못하도록 막음으로서 runtime중에 compiler가 예기치 못한 ```NullpointerException```이 발생하는걸 방지할 수 있습니다.
  
  
 ### Non-null arguments runtime checks
@@ -123,7 +120,7 @@ public final class MyClass {
 }
 ```
 
-kotlin의 non-null type은  @NotNull annotation을 붙여서 Java에서 해당 function을 호출할 때에 warning을 노출해서 null value가 넘어오지 않도록 방지합니다.
+kotlin의 non-null type은 @NotNull annotation을 붙여서 Java에서 해당 function을 호출할 때에 warning을 노출해서 null value가 넘어오지 않도록 방지합니다.
 
 하지만 annotation로 null safety를 보장하기는 충분하지 않습니다. 그래서 compiler는 맨 앞에 null check하는 static method를 추가시켜 IllegalArgumentException을 발생시킵니다. null check를 통해서 빠르게 고칠 수 있도록 추후에 발생 가능한 NullPointerException보다 빠르게 에러를 뱉어줍니다.
 
@@ -156,7 +153,6 @@ fun add(a: Int?, b: Int?): Int {
 
 >nullable을 보다 non-null primitive type을 사용할 때 더 코드는 명확해지고 더 나은 퍼포먼스를 보여줄 수 있습니다.
 
-
 ### About arrays
 
 kotlin에는 3가지 type의 arrays가 있는데요,
@@ -165,10 +161,7 @@ kotlin에는 3가지 type의 arrays가 있는데요,
 * ```Array<T>``` : non-null object references로 array가 구성되며 primitive type의 경우 boxing이 진행된다.
 * ```Array<T?>``` : nullable object refrences로 array가 구성되고 primitive type의 경우 위와 같이 boxing이 진행된다.
 
-
 > 만약 non-null primitive의 리스트가 필요하다면 IntArray가 Array<Int>보다 더 좋은 퍼포먼스를 낼 수 있다. 
-
-
 
 ## Varargs
 
@@ -216,7 +209,6 @@ printDouble(Arrays.copyOf(values, values.length));
 원래 있던 array를 copy해서 넣는 것을 볼 수 있습니다. 물론 이 경우에 코드가 더 안전하다고 볼 수 있습니다. function 내부의 변경에 따라 arguments를 넣어주는 곳의 값이 바뀌지 않기 때문인데, 이것은 추가적인 메모리를 사용을 발생시킵니다.
 
 > 위 처럼 java에서 짜여진 코드를 kotlin으로 호출한다면 같은 효과가 있습니다.
-
 
 3. **Passing a mix of arrays and arguments**
 

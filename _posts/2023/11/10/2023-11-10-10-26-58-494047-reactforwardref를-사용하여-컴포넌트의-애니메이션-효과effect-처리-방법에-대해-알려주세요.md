@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "React.forwardRef()를 사용하여 컴포넌트의 애니메이션 효과(Effect) 처리 방법에 대해 알려주세요."
-description: " "
+description: "React는 대부분의 개발자들이 애니메이션 효과를 구현하는 데 사용하는 인기 있는 JavaScript 라이브러리입니다. 이러한 애니메이션 효과를 적용하기 위해 React.forwardRef()를 사용하여 컴포넌트의 애니메이션 효과를 처리할 수 있습니다."
 date: 2023-11-10
 tags: [reactjs]
 comments: true
@@ -57,6 +57,4 @@ const ParentComponent = () => {
 
 > 참고자료:
 > - [React 공식 문서 - forwardRef](https://ko.reactjs.org/docs/forwarding-refs.html)
-> - [React.forwardRef를 이용한 다른 컴포넌트 내부 메서드 사용하기](https://www.vobour.com/react-forwardref%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%8B%A4%EB%A5%B8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%82%B4%EB%B6%80-%EB%A9%94%EC%84%9C%EB%93%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0) 
-
-#React #애니메이션
+> - [React.forwardRef를 이용한 다른 컴포넌트 내부 메서드 사용하기](https://www.vobour.com/react-forwardref%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%8B%A4%EB%A5%B8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%82%B4%EB%B6%80-%EB%A9%94%EC%84%9C%EB%93%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)

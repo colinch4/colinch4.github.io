@@ -1,20 +1,20 @@
 ---
 layout: post
-title: "[안드로이드] DialogFragment안에서 Fragment 사용하기"
-description: " "
+title: "Android DialogFragment안에서 Fragment 사용하기"
+description: "Fragment 안에 Fragment가 일부분 들어가지 못한다. 코딩을 할 때는 표준을 지켜야 되며, 여기서 표준이란 여기도 돌아가고 저기도 돌아가는 것을 의미한다. Fragment안에 Fragment는 getChildFragmentManager()메서드를 이용하여야 한다."
 date: 2020-12-03
 tags: [android]
 comments: true
 share: true
 ---
 
-
-
 Fragment 안에 Fragment가 일부분 들어가지 못한다. 코딩을 할 때는 표준을 지켜야 되며, 여기서 표준이란 여기도 돌아가고 저기도 돌아가는 것을 의미한다.
 
 Fragment안에 Fragment는 getChildFragmentManager()메서드를 이용하여야 한다.
 
 아래와 같은 오류가 발생되었을 때
+
+## 예제 코드
 
 ```java
 IllegalStateException: Fragment does not have a view

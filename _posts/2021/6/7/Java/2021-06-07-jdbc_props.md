@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[java] Properties 파일을 이용한 JDBC"
-description: " "
+title: "Java Properties 파일을 이용한 JDBC"
+description: "- 자바 프로그래밍 내부적으로 커넥션을 설정하는 방법 외에 properties파일을 이용해서 JDBC를 사용하는 방법!"
 date: 2021-06-07
 tags: [java]
 comments: true
@@ -11,7 +11,7 @@ share: true
 ## 🏗 Properties 파일을 이용한 JDBC
 
 > - 자바 프로그래밍 내부적으로 커넥션을 설정하는 방법 외에
->   properties파일을 이용해서 JDBC를 사용하는 방법!
+> properties파일을 이용해서 JDBC를 사용하는 방법!
 > - 설정파일을 외부로 빼서 유지보수와 수정을 쉽게 할 수 있음
 
 <br >
@@ -20,17 +20,17 @@ share: true
 
 **[생성위치]** : 프로젝트 src와 같은 위치
 
-![위치](./imgs/path.png)
+![위치](/assets/images/legacy/296a3830-path.png)
 
 <br>
 
 [properties 설정 파일]
 
-    db.driver=oracle.jdbc.OracleDriver
-    db.url=jdbc:oracle:thin:@127.0.0.1:1521:xe
-    db.user=hr
-    db.pass=hr
-    db.sql=select * from departments
+ db.driver=oracle.jdbc.OracleDriver
+ db.url=jdbc:oracle:thin:@127.0.0.1:1521:xe
+ db.user=hr
+ db.pass=hr
+ db.sql=select * from departments
 
 <br >
 
@@ -69,7 +69,6 @@ public class JDBCUsingProps {
 
             //props.getProperty() 매소드를 통해 properties파일 내부의 설정을 받아옴
 
-
 		}catch(IOException io) {
 			io.printStackTrace();
 		}finally {
@@ -106,7 +105,6 @@ try {
 	ResultSetMetaData md = rs.getMetaData();
 	for(int i=1; i <= md.getColumnCount();i++)
 		System.out.print(md.getColumnLabel(i) + " / ");
-
 
 	    while(rs.next()) {
             for(int i=1; i <= md.getColumnCount(); i++)

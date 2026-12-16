@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[python] PyCharm과 Visual Studio Code에서의 Git 연동 방법"
-description: " "
+title: "Python PyCharm과 Visual Studio Code에서의 Git 연동 방법"
+description: "Git은 협업 개발과 버전 관리를 위해 널리 사용되는 도구입니다. PyCharm은 Git과의 연동이 내장되어 있어서 사용자가 따로 설정할 필요가 없습니다. Git 저장소에서 프로젝트를 가져오거나 새로운 저장소를 생성하는 등의 기본적인 Git 작업을 편리하게 할 수 있습니다."
 date: 2023-12-21
 tags: [python]
 comments: true
 share: true
 ---
 
-Git은 협업 개발과 버전 관리를 위해 널리 사용되는 도구입니다. 이 글에서는 파이썬으로 개발할 때 PyCharm과 Visual Studio Code에서 Git을 어떻게 연동하는지 알아보겠습니다.
+Git은 협업 개발과 버전 관리를 위해 널리 사용되는 도구입니다. 
 
 ## PyCharm에서의 Git 연동
 

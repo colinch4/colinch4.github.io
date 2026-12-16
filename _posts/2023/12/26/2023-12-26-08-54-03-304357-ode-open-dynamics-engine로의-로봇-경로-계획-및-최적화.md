@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)로의 로봇 경로 계획 및 최적화"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)로의 로봇 경로 계획 및 최적화"
+description: "로봇 공학 및 자율주행에 관심이 있는 많은 사람들은 로봇의 운동을 제어하고 시뮬레이션하기 위해 ODE (Open Dynamics Engine)를 사용하고 있습니다. ODE는 실시간 물리 시뮬레이션 및 로봇 운동 제어에 사용되는 오픈 소스의 물리 엔진입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
 ---
 
-로봇 공학 및 자율주행에 관심이 있는 많은 사람들은 로봇의 운동을 제어하고 시뮬레이션하기 위해 ODE (Open Dynamics Engine)를 사용하고 있습니다. 이 글에서는 ODE를 활용하여 로봇의 경로를 계획하고 최적화하는 방법에 대해 알아보겠습니다.
+로봇 공학 및 자율주행에 관심이 있는 많은 사람들은 로봇의 운동을 제어하고 시뮬레이션하기 위해 ODE (Open Dynamics Engine)를 사용하고 있습니다. 
 
 ## ODE(Open Dynamics Engine)란?
 
@@ -55,11 +55,7 @@ int main() {
 }
 ```
 
-## 결론
-
-ODE를 사용하여 로봇의 경로를 계획하고 최적화하는 방법에 대해 알아보았습니다. ODE는 물리 시뮬레이션 및 로봇 제어에 유용한 도구로서 다양한 로봇 및 운동 제어 알고리즘의 개발을 지원합니다.
-
-더 많은 정보를 원하시면 다음 참고 자료를 확인해 보세요.
+## 참고 자료
 
 - [ODE 공식 홈페이지](https://www.ode.org/)
 - [ODE 레퍼런스 매뉴얼](https://ode.org/ode-latest-userguide.html)

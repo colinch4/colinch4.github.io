@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[python] PyCharm과 Visual Studio Code에서의 코드 실행 시간 측정 방법"
-description: " "
+title: "Python PyCharm과 Visual Studio Code에서의 코드 실행 시간 측정 방법"
+description: "효율적인 코드를 작성하려면 실행 시간을 측정하여 코드의 성능을 분석해야 합니다. PyCharm은 내장된 'timeit' 모듈을 사용하여 코드 실행 시간을 간단하게 측정할 수 있습니다. 다음은 코드 실행 시간을 측정하는 예제입니다."
 date: 2023-12-21
 tags: [python]
 comments: true
 share: true
 ---
 
-효율적인 코드를 작성하려면 실행 시간을 측정하여 코드의 성능을 분석해야 합니다. 이 글에서는 Python 개발 환경인 PyCharm과 Visual Studio Code에서의 코드 실행 시간을 측정하는 방법을 살펴보겠습니다.
+효율적인 코드를 작성하려면 실행 시간을 측정하여 코드의 성능을 분석해야 합니다. 
 
 ## PyCharm에서의 코드 실행 시간 측정
 

@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Collections의 설치 및 설정 방법"
-description: " "
+title: "Java Apache Commons Collections의 설치 및 설정 방법"
+description: "Apache Commons Collections는 자바 개발자들이 자주 사용하는 유용한 라이브러리입니다. 이 라이브러리는 다양한 자료구조와 유틸리티 메서드를 제공하여 개발 작업을 간편하게 만들어 줍니다."
 date: 2023-11-30
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Collections는 자바 개발자들이 자주 사용하는 유용한 라이브러리입니다. 이 라이브러리는 다양한 자료구조와 유틸리티 메서드를 제공하여 개발 작업을 간편하게 만들어 줍니다. 이번 블로그 포스트에서는 Apache Commons Collections의 설치 및 설정 방법을 알아보겠습니다.
+Apache Commons Collections는 자바 개발자들이 자주 사용하는 유용한 라이브러리입니다. 이 라이브러리는 다양한 자료구조와 유틸리티 메서드를 제공하여 개발 작업을 간편하게 만들어 줍니다. 
 
 ## 1. 다운로드
 
@@ -60,10 +60,6 @@ public class Main {
 
 위의 예제 코드에서는 Apache Commons Collections의 `ListUtils` 클래스를 이용하여 리스트를 뒤집는(reverse) 예제를 보여줍니다.
 
-## 결론
-
-Apache Commons Collections은 자바 개발을 간편하게 해주는 매우 유용한 라이브러리입니다. 위의 설치 및 설정 방법을 따라가면 여러분도 손쉽게 이 라이브러리를 사용할 수 있을 것입니다. 자세한 사용 방법은 공식 문서나 다른 참고 자료를 참고하시기 바랍니다.
-
-### 참고 자료
+## 참고 자료
 - Apache Commons Collections 공식 웹사이트: https://commons.apache.org/proper/commons-collections/
 - Apache Commons Collections 문서: https://commons.apache.org/proper/commons-collections/javadocs/api-4.4/

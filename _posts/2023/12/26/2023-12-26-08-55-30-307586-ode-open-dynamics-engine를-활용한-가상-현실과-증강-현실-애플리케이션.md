@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)를 활용한 가상 현실과 증강 현실 애플리케이션"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)를 활용한 가상 현실과 증강 현실 애플리케이션"
+description: "가상 현실(VR)과 증강 현실(AR)은 현실과 상호작용하며 사용자 경험을 향상시키는 기술적 혁신으로 인기를 얻고 있습니다. ODE (Open Dynamics Engine)는 이러한 애플리케이션을 개발하는 데 유용한 오픈 소스 물리 엔진입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
@@ -70,13 +70,6 @@ int main() {
 
 ODE와 연동하여 시뮬레이션 결과를 시각적으로 표현하고 사용자에게 피드백을 제공합니다.
 
-## 결론
+## 참고 자료
 
-ODE를 활용하여 가상 현실과 증강 현실 애플리케이션을 개발하면 현실적인 물리적 시뮬레이션을 구현하여 사용자 경험을 향상시킬 수 있습니다. 이러한 기술은 게임, 교육, 시뮬레이션 및 기타 다양한 분야에서 적용 가능한 가치 있는 도구로 인정받고 있습니다.
-
-참고 문헌:
-
-1. ODE 공식 웹사이트: [https://www.ode.org/](https://www.ode.org/)
-2. "Learning ODE (Open Dynamics Engine) for game development" - Sampath Kumar, 2013
-
-이상으로 ODE를 활용한 VR 및 AR 애플리케이션에 대한 소개를 마치겠습니다.
+- [https://www.ode.org/](https://www.ode.org/)

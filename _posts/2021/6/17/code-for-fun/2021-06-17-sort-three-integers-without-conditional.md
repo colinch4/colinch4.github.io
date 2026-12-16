@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[알고리즘]] 조건문 쓰지 않고 정수 3개 정렬하기"
-description: " "
+title: "알고리즘 ] 조건문 쓰지 않고 정수 3개 정렬하기"
+description: "트위터에서 \"c언어에서 제어문 및 추가 함수 호출 없이 int 변수 3개 정렬하는 문제\"라는 걸 풀어놓은 걸 보고, 다른 방법은 없을까 하고 찾아보았다."
 date: 2021-06-17
 tags: [c++]
 comments: true

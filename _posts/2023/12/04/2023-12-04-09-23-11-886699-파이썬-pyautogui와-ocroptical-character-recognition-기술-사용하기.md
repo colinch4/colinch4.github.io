@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "[python] 파이썬 pyautogui와 OCR(optical character recognition) 기술 사용하기"
-description: " "
+title: "파이썬 pyautogui와 OCR(optical character recognition) 기술 사용하기"
+description: "pyautogui는 파이썬으로 작성된 자동화 라이브러리로, 컴퓨터 화면의 마우스 및 키보드 동작을 자동화할 수 있습니다. 이 라이브러리를 사용하면 특정 위치를 클릭하거나 키를 누르는 등의 작업을 파이썬 코드로 자동화할 수 있습니다."
 date: 2023-12-04
 tags: [python]
 comments: true
 share: true
 ---
-
-이번 포스팅에서는 파이썬의 pyautogui 라이브러리와 OCR 기술을 함께 사용하여 컴퓨터 화면에서 텍스트를 인식하는 방법에 대해 알아보겠습니다.
 
 ## pyautogui란?
 
@@ -16,7 +14,7 @@ pyautogui는 파이썬으로 작성된 자동화 라이브러리로, 컴퓨터 �
 
 pyautogui의 설치는 다음과 같이 pip 명령어를 통해 진행할 수 있습니다.
 
-```python
+```bash
 pip install pyautogui
 ```
 
@@ -28,7 +26,7 @@ OCR을 사용하는 라이브러리 중에는 Tesseract라는 라이브러리가
 
 Tesseract의 설치는 다음과 같은 명령어로 진행할 수 있습니다.
 
-```python
+```bash
 pip install pytesseract
 ```
 
@@ -57,7 +55,7 @@ print(text)
 
 ## 마무리
 
-이번 포스팅에서는 파이썬의 pyautogui와 OCR 기술을 함께 사용하여 컴퓨터 화면의 텍스트를 인식하는 방법에 대해 알아보았습니다. 이러한 기술을 응용하면 웹 스크래핑, 자동 문서 처리 등 다양한 자동화 작업에 활용할 수 있습니다.
+ 이러한 기술을 응용하면 웹 스크래핑, 자동 문서 처리 등 다양한 자동화 작업에 활용할 수 있습니다.
 
 더 자세한 내용을 알고 싶다면 pyautogui와 pytesseract의 공식 문서를 참조해보세요. 
 

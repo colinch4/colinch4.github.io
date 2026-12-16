@@ -1,12 +1,14 @@
 ---
 layout: post
-title: "[java] HttpClient를 사용하여 POST 요청 시에 Request Body에 데이터 보내는 방법은?"
-description: " "
+title: "Java HttpClient를 사용하여 POST 요청 시에 Request Body에 데이터 보내는 방법은?"
+description: "Java HttpClient를 사용하여 POST 요청 시에 Request Body에 데이터 보내는 방법은? 구현 예제와 주요 동작을 정리한다. 위 코드에서는 HttpClient 및 관련 클래스를 사용하여 POST 요청을 보내는 방법을 보여줍니다."
 date: 2023-11-16
 tags: [java]
 comments: true
 share: true
 ---
+
+## 핵심 내용
 
 ```java
 import org.apache.http.client.HttpClient;

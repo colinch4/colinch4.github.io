@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[안드로이드] Moshi"
-description: " "
+title: "Android Moshi"
+description: "Moshi를 검토하게 된 이유가 Gson을 잘 쓰다가 kotlin도 지원되고, 좋다는 얘기를 많이 들어서 한번 검토해보려고 간을 보고 있는 와중에 Gson에서 IncompatibleClassChangeError라는 익셉션이 발생했는데 Reflection을 사용해서."
 date: 2020-12-03
 tags: [android]
 comments: true
@@ -11,7 +11,6 @@ share: true
 ## Moshi 적용 검토하기.
 
 Moshi를 검토하게 된 이유가 Gson을 잘 쓰다가 kotlin도 지원되고, 좋다는 얘기를 많이 들어서 한번 검토해보려고 간을 보고 있는 와중에 Gson에서 IncompatibleClassChangeError라는 익셉션이 발생했는데 Reflection을 사용해서 발생한거라 code gen 을 활용하는 Moshi로 이동해보려고 [Moshi](https://github.com/square/moshi) 와[Gson](https://github.com/google/gson)의 특징과 차이를 정리해봐야겠다.
-
 
 ## Moshi
 
@@ -26,8 +25,7 @@ Moshi를 검토하게 된 이유가 Gson을 잘 쓰다가 kotlin도 지원되고
 
 ### Custom Type Adapter
 
-또 모쉬의 다른 특징으로는 함수에 ```@ToJson``` , ```@FromJson```을 지정해서  원하는 클래스의 Adpter를 원하는대로 구성할 수 있다.
-
+또 모쉬의 다른 특징으로는 함수에 ```@ToJson``` , ```@FromJson```을 지정해서 원하는 클래스의 Adpter를 원하는대로 구성할 수 있다.
 
 ```java
 class CardAdapter {
@@ -50,7 +48,6 @@ class CardAdapter {
 }
 ```
 
-
 ```java
 Moshi moshi = new Moshi.Builder()
     .add(new CardAdapter())
@@ -59,26 +56,24 @@ Moshi moshi = new Moshi.Builder()
 
 https://gist.github.com/swankjesse/61354fd0a20bf56072f6a1d0c82fb9fc
 
-
-
 ### Adapter convenience methods
 
 Moshi에 Adapter에서는 또 편의성을 위한 함수들이 여러가지가 존재하는데 리스트는 아래와 같다.
 
 * nullSafe()
  : Adapter에서 제공해주는 fromJson / toJson에 대한 결과가 null을 허용해준다. 기본적으로 nullsafe이다.
- ```val item = itemAdapter.nullSafe().toJson(null) // result is null ```
- ```val item = itemAdapter.nullSafe().toJson(null) // result is null ```
+ `val item = itemAdapter.nullSafe().toJson(null) // result is null `
+ `val item = itemAdapter.nullSafe().toJson(null) // result is null `
  
 * nonNull()
  : Adapter에서 제공해주는 fromJson / toJson에 대한 결과가 null을 허용하지 않는다.
- ```val item = itemAdapter.nullSafe().toJson(null) // exception ```
+ `val item = itemAdapter.nullSafe().toJson(null) // exception `
  
 * lenient()
- : Json의 형식을 느슨하게 바꿔줍니다. 기존은  [여기](https://www.ietf.org/rfc/rfc7159.txt)에 서술되어 있는 기본만 적용되지만 lenient로 사용할 경우 모든 타입의 최상위 값을 사용할 수 있고(기본은 반드시 객체거나 배열이어야함) 숫자는 Double에 NaN이나 Infinite도 허용됩니다.
+ : Json의 형식을 느슨하게 바꿔줍니다. 기존은 [여기](https://www.ietf.org/rfc/rfc7159.txt)에 서술되어 있는 기본만 적용되지만 lenient로 사용할 경우 모든 타입의 최상위 값을 사용할 수 있고(기본은 반드시 객체거나 배열이어야함) 숫자는 Double에 NaN이나 Infinite도 허용됩니다.
  
 * failOnUnknown()
- : 아래와 같은 코드가 있을때 기본적으론 알 수 없는 변수가 나오면 SkipName이나 SkipValue로 넘어가는데, 요걸 사용하면 exception이 떨어진다. ```adatper.fromJson(testJson)``` 을 호출하면 null이 떨어지고  ``` adatper.failOnUnknown().fromJson(testJson)```를 호출하면 exception이 떨어진다.
+ : 아래와 같은 코드가 있을때 기본적으론 알 수 없는 변수가 나오면 SkipName이나 SkipValue로 넘어가는데, 요걸 사용하면 exception이 떨어진다. ```adatper.fromJson(testJson)``` 을 호출하면 null이 떨어지고 ``` adatper.failOnUnknown().fromJson(testJson)```를 호출하면 exception이 떨어진다.
 
 ```kotlin
 @JsonClass(generateAdapter = true)
@@ -94,7 +89,7 @@ val testJson = """{
  : ```adapter.toJson()```을 호출할 때 읽기 쉽게 indent를 추가해준다.
  
 * serializeNulls()
- :  ```adapter.toJson()```호출할 때 null도 직렬화가 됩니다.
+ : ```adapter.toJson()```호출할 때 null도 직렬화가 됩니다.
 
 ### Fails Gracefully
 
@@ -104,13 +99,11 @@ val testJson = """{
 
 Moshi는 @Json(name = "name")을 활용해서 json에 이름과 변수의 이름을 다르게 설정하고 매핑할 수 있습니다. ```@Json(name = "closed_issues") val closedCount: Long``` 
 
-
 ### @JsonQualifier
 
 커스텀 어댑터를 사용할때 같은 타입의 값에 대한 특별한 처리를 하고 싶을 때 @JsonQualifier를 활용하시면 된다. (e.g. color값을 int로 받기)
 
 아래와 같이 colorItem에 다같은 int값인데 다르게 처리하고 싶을 때 CustomAdapter를 만들어서 Moshi빌드할 때 넣어주고 adapter를 빼면 된다. 여기서 헷갈릴 수 있는게 CustomAdapter가 ColorItem에 대한 encoding이나 decoding을 해주는 것이 아니고 하나의 어노테이션에 대해서만 특별하게 처리해준다.
-
 
 ```java
 @JsonClass(generateAdapter = true)
@@ -137,11 +130,9 @@ val itemAdapter = moshi.adapter(ColorItem::class.java)
 val item = itemAdapter.fromJson(colorJson)
 ```
 
-
 ### 생략하고 싶은 필드가 있다면 사용해보아요 @transient
 
 특정 모델들은 데이터를 json에 포함시키고 싶지 않은 값들이 있을 수 있습니다 그럴 때 ```@Transient```를 활용한다면 해결할 수 있어요! fromeJson이나 toJson할 때 해당 값을 Skip하게되고 만약 ```@Trasient``` 어노테이션이 달렸음에도 불구하고 Json에 해당 값이 있다면(원랜 toJson할때 스킵되서 없는게 정상) FailOnUnknown로 adapter로 부르면 크래시가 난다. 모델에 데이터를 채워줄 때는 fromJson할때는 기본 값을 얻습니다. 그래서 ```@Trasient```가 달렸다면 반드시 default Value를 선언해줘야한다.
-
 
 ## 기본 사용 법.
 
@@ -212,20 +203,19 @@ class CardAdapter {
 		...
 ```
 
-
 ## Migration from Gson (feat. kotlin)
 
 1. Gson은 Json으로 전환할 때 컨스트럭터에 있는 값만 convert해주고, Moshi는 내부에 있는 멤버변수까지 컨버팅해준다.
 2. 1.번에 연장인데, Moshi는 private 멤버변수를 convert해주지 못한다. (code generation)
-3. 멤버 변수일 때  var일때 Moshi는 toJson에 들어가며 val일 때는 안들어가는데, gson은 무조건 안들어간다.
+3. 멤버 변수일 때 var일때 Moshi는 toJson에 들어가며 val일 때는 안들어가는데, gson은 무조건 안들어간다.
 4. JsonObject -> mutalbeMap , map, HashMap, 어떤 객체를 사용하던, Type은 Map::class.java를 넣어줘야한다.
 5. 4번과 마찬가지로 JsonArray는 -> List로 변환해주면 된다.
 6. private 변수는 컨버팅이 안되므로 @Transient를 달아줘야 하는데, get() / set()을 오버라이드 한 경우면 불가능하다.
-7. private 하고 싶으면  @Trasient 달아야하는데 get() / set()오버라이드 된 경운 안달린다.
+7. private 하고 싶으면 @Trasient 달아야하는데 get() / set()오버라이드 된 경운 안달린다.
 8. primary type의 경우에 값이 내려오지 않는 경우 널러블로 바꿔주거나, default값을 내려줘야 한다.
 9. nullable에 값이 내려오지 않으면 null이다
 10. Moshi를 통해 Retrofit에 Generic을 사용할 경우 결과 타입에서 형태를 정해서 사용하거나 아니면 사용하지 않아야 한다. 런타임중에 알 수 없기 때문
-11.  codeGen타입은 리플렉션이 아니기 때문에 private으로 된 멤버 변수는 사용할 수 없다. @Trasient 어노테이션을 달거나 함수로 빼야하는데, @Trasient어노테이션을 달기 위해선 get() / set()에 대한 오버라이드가 있는 경우 사용할 수 없어서 함수로 대체. 
+11. codeGen타입은 리플렉션이 아니기 때문에 private으로 된 멤버 변수는 사용할 수 없다. @Trasient 어노테이션을 달거나 함수로 빼야하는데, @Trasient어노테이션을 달기 위해선 get() / set()에 대한 오버라이드가 있는 경우 사용할 수 없어서 함수로 대체. 
 12. Generic이 포함된 상속 타입에서는 retrofit에서 찾아줄 수 없다 (
 13. JsonObject to Map with @JvmSuppressWildcards
 
@@ -243,8 +233,6 @@ fun getApiResult() : Single<A>
 fun getApiResult() : Single<B<C>>
 ```
 
-
-
 ## 기타사항 정리
 
 1. Enum엔 @JsonClass(generateAdapter = true)를 사용할 수 없다.
@@ -255,7 +243,6 @@ fun getApiResult() : Single<B<C>>
 6. get(),set() override는 컨버팅하는데 이상이 없다.
 7. val일경우 toJson할 때 사용하지 않는다.
 8. private val / pirvate set 등다 안된다.
-
 
 ## 제약 사항
 
@@ -272,10 +259,7 @@ There are currently some restrictions on which types that can be used with gener
 4. All properties must be public, protected, or internal.
 5. All properties must be either non-transient or have a default value.
 
-
-
 ## 대체 가능한지 고려사항
 
 1. private 변수는 toJson / fromJson을 사용할 수 없음. @Trasient를 달아주면 되는데 결국 json convert는 불가능.
-2. 제네릭 타입 사용 제한 retrofit에서는 
-
+2. 제네릭 타입 사용 제한 retrofit에서는

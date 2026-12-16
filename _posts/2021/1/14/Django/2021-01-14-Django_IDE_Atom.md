@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[Django] Atom을 Python 개발 툴로 사용하기 (OS x)"
-description: " "
+title: "Django Atom을 Python 개발 툴로 사용하기 (OS x)"
+description: "Django프로젝트를 진행할 때 Atom이라는 IDE를 활용하기로 하였다. 가상환경 안에서의 원활한 작업을 위하여 터미널에서 해당 디렉토리나 특정 파일을 텍스트 에디터로 바로 열고자 할 때 사용할 수 있는 방법이다."
 date: 2021-01-14
 tags: [django]
 comments: true
@@ -33,7 +33,6 @@ $ atom . #"."은 현재 폴더를 프로젝트로 오픈한다는 의미
 
 Atom의 기본 설정으로는 코드를 실행할 수 없기 때문에 패키지에서 `script`를 설치하여 코드를 실행할 수 있도록 한다.<br>
 또한, 파이썬의 자동완성을 위해 `autocomplete-python` 패키지를 설치하면 도움이 된다.
-
 
 ### 참고URL<br>
 [https://xho95.github.io/editor/atom/markdown/python/2016/09/27/Using-Atom-Editor.html#fn:stackoverflow](https://xho95.github.io/editor/atom/markdown/python/2016/09/27/Using-Atom-Editor.html#fn:stackoverflow)

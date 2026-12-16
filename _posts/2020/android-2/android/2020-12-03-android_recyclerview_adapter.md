@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[안드로이드] RecyclerView Adapter"
-description: " "
+title: "Android RecyclerView Adapter"
+description: "함께 일하게된 인턴분이 여쭤보셔서 찾아보게된 RecyclerView에서 Mutli ViewType을 사용할 때 else를 없앨 수 있는 깔끔한 방법에 대해 예제를 짜보았다. Android Developers 공식 문서"
 date: 2020-12-03
 tags: [android]
 comments: true
@@ -12,7 +12,6 @@ share: true
 
 함께 일하게된 인턴분이 여쭤보셔서 찾아보게된 RecyclerView에서 Mutli ViewType을 사용할 때 else를 없앨 수 있는 깔끔한 방법에 대해 예제를 짜보았다.
 
-
 ```kotlin
 package net.daum.android.daum.home
 
@@ -21,7 +20,6 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import net.daum.android.daum.R
-
 
 /**
  * Created by Latte on 2020-01-07.
@@ -65,9 +63,7 @@ class CustomAdapter(
         return items[position].customViewType.ordinal
     }
 
-
 }
-
 
 enum class CustomViewType(val resId: Int) {
     TypeA(R.layout.layout_emoticon_featured_res),

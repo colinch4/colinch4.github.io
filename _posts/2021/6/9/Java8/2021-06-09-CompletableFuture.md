@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[Java8] CompletableFuture 조합할 수 있는 비동기 프로그래밍"
-description: " "
+title: "Java8 CompletableFuture 조합할 수 있는 비동기 프로그래밍"
+description: "CompletableFuture 조합할 수 있는 비동기 프로그래밍 한 개 이상의 원격 외부 서비스를 사용하는 긴 동작을 실행할 때는 비동기 방식으로 애플리케이션의 성능과 반응성을 향상시킬 수 있다. 우리 고객에게 비동기 API를 제공하는 것을 고려해야 한다."
 date: 2021-06-09
 tags: [java]
 comments: true
@@ -11,7 +11,7 @@ share: true
 CompletableFuture 조합할 수 있는 비동기 프로그래밍
 --------------------------------------------------
 
-### 요약
+## 요약
 
 -	한 개 이상의 원격 외부 서비스를 사용하는 긴 동작을 실행할 때는 비동기 방식으로 애플리케이션의 성능과 반응성을 향상시킬 수 있다.
 -	우리 고객에게 비동기 API를 제공하는 것을 고려해야 한다. CompletableFuture의 기능을 이용하면 쉽게 비동기 API를 구현할 수 있다.

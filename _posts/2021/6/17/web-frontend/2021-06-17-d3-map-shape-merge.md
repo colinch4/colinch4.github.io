@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[web] 행정구역 병합하여 보여주기"
-description: " "
+title: "web 행정구역 병합하여 보여주기"
+description: "county-level로 지도를 그리는데, 여러 카운티를 선택하는 경우, 선택된 지역을 병합하여 하나의 지역으로 보여주고 싶었다. 현재 연구 중인 도시에서의 육류 소비를 시각화하는 과정에서, metropolitan area를 표시해주어야 했다."
 date: 2021-06-17
 tags: [web]
 comments: true
@@ -14,7 +14,7 @@ share: true
 
 county-level로 지도를 그리는데, 여러 카운티를 선택하는 경우, 선택된 지역을 병합하여 하나의 지역으로 보여주고 싶었다.
 현재 연구 중인 도시에서의 육류 소비를 시각화하는 과정에서, metropolitan area를 표시해주어야 했다.
-결론적으로 ​말하자면, Mike Bostoc의 예제를 그대로 따라하면 별 문제 없이 해결 가능하다.
+​말하자면, Mike Bostoc의 예제를 그대로 따라하면 별 문제 없이 해결 가능하다.
 
 ## 문제 해결
 

@@ -1,20 +1,18 @@
 ---
 layout: post
-title: "[코틀린] Generics"
-description: " "
+title: "Kotlin Generics"
+description: "kotlin의 Generics을 정리 Java에서 사용하는 Generics과 동일하게 사용할 수 있지만, Kotlin은 Generics 정의한 클래스를 상속받을 때 명시적으로 지정해야 한다."
 date: 2020-12-03
 tags: [kotlin]
 comments: true
 share: true
 ---
 
-
 kotlin의 Generics을 정리 Java에서 사용하는 Generics과 동일하게 사용할 수 있지만, Kotlin은 Generics 정의한 클래스를 상속받을 때 명시적으로 지정해야 한다.
 
 다시 말해 java에서는 제네릭 정의를 하지 않아도 기본 Object로 만들어주지만, 코틀린에서는 명시적으로 꼭 적어주도록 만들었다.
 
 #### Java와 Kotlin의 Generics 차이
-
 
 자바에서의 Generics는 
 
@@ -45,7 +43,6 @@ class Sample : Generic<Generic Type을 정의> {
 }
 ```
 
-
 ## Wildcard tpye argument
 
 Java에는 와일드카드라 불리는 부분이 있습니다. Kotlin에서는 in/out을 명시해야 하는데 이러한 부분을 이해하기 위해서 Java의 와일드카드를 먼저 살펴보자
@@ -53,7 +50,6 @@ Java에는 와일드카드라 불리는 부분이 있습니다. Kotlin에서는 
 이러한 형태는 보통 List 내부 구현체에서 많이 볼 수 있는데 다음과 같이 addAll의 Collection에 extends로 정의한 것을 볼 수 있다. 
 
 코틀린은 Generics을 정의할 때 in/out을 자동으로 표현할 수 있도록 워닝 메시지를 출력한다. option + enter을 함께 눌러서 in/out을 자동으로 표현할 수 있으니 참고
-
 
 #### Wildcard type argument - java
 
@@ -64,7 +60,6 @@ T : read/write 모두 가능
 ? extends T : read만 가능한 서브타입 와일드카드
 
 ? super T : write만 가능한 슈퍼 타입 와일드카드
-
 
 #### Wildcard type argument - kotlin
 
@@ -102,5 +97,3 @@ class ExampleUnitTest {
     }
 }
 ```
-
-

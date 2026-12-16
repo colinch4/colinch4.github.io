@@ -7,15 +7,29 @@
     <div class="shell header-inner">
       <a class="site-name" href="{{ '/' | relative_url }}">{{ site.name | escape }}</a>
       <nav aria-label="주 메뉴">
+        <a href="{{ '/topics/' | relative_url }}">주제별</a>
         <a href="{{ '/archive/' | relative_url }}">글 찾기</a>
         <a href="{{ '/tags/' | relative_url }}">태그</a>
         <a href="{{ '/about/' | relative_url }}">소개</a>
       </nav>
+      <form class="header-search" role="search" action="{{ '/archive/' | relative_url }}">
+        <label class="sr-only" for="header-search-input">블로그 검색</label>
+        <input type="search" id="header-search-input" name="q" placeholder="검색 (/)" maxlength="120" autocomplete="off">
+      </form>
     </div>
   </header>
   <main id="content" class="shell" tabindex="-1">
     {{ content }}
   </main>
   {% include footer.html %}
+  <script>
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      var tag = (document.activeElement && document.activeElement.tagName) || '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (document.activeElement && document.activeElement.isContentEditable)) return;
+      var target = document.getElementById('search-query') || document.getElementById('home-search-input') || document.getElementById('header-search-input');
+      if (target) { e.preventDefault(); target.focus(); target.select(); }
+    });
+  </script>
 </body>
 </html>

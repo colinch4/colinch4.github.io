@@ -1,17 +1,16 @@
 ---
 layout: post
-title: "[안드로이드 기초] Android는 어떻게 UI를 구성할까?(2) - View"
-description: " "
+title: "안드로이드 기초 Android는 어떻게 UI를 구성할까?(2) - View"
+description: "사실 Inflate하는 과정은 Activity에서 View 객체가 어떻게 눈에 보이게 되는지에 대한 내용이었다. 그렇다면 개별적인 View 객체들은 어떻게 화면에 그려지고 배치되는 것일까? 뷰는 layout의 root node부터 그리기를 시작한다."
 date: 2020-12-01
 tags: [android]
 comments: true
 share: true
 ---
 
-
 사실 Inflate하는 과정은 Activity에서 View 객체가 어떻게 눈에 보이게 되는지에 대한 내용이었다. 그렇다면 개별적인 View 객체들은 어떻게 화면에 **그려지고 배치되는** 것일까?
 
-![](https://developer.android.com/images/viewgroup_2x.png)
+![viewgroup 2x](https://developer.android.com/images/viewgroup_2x.png)
 
 ## Measure, Layout, Draw
 
@@ -35,7 +34,7 @@ measure(int widthMeasureSpec, int heightMeasureSpec)
 
 **ViewGroup.LayoutParams**
 
-측정되는 View가 부모 View에게 자신이 어떻게 측정되고 위치가 정해지고 싶은지 전달하기 위해 쓰인다. 보통  width와 height가 얼마나 되기를 원하는지 묘사한다. RelativeLayout이나 LinearLayout 같은 ViewGroup의 Subclass를 위한 고유의 ViewGroup.LayoutParams의 SubClass가 존재한다. 자식 View는 자신이 속한 ViewGroup의 Subclass의 LayoutParams를 변경해야한다.
+측정되는 View가 부모 View에게 자신이 어떻게 측정되고 위치가 정해지고 싶은지 전달하기 위해 쓰인다. 보통 width와 height가 얼마나 되기를 원하는지 묘사한다. RelativeLayout이나 LinearLayout 같은 ViewGroup의 Subclass를 위한 고유의 ViewGroup.LayoutParams의 SubClass가 존재한다. 자식 View는 자신이 속한 ViewGroup의 Subclass의 LayoutParams를 변경해야한다.
 
 - 숫자 (ex. android:layout_width=”320dp”)
 - MATCH_PARENT (ex.android:layout_width=”match_parent”)

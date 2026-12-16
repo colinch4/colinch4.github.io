@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[java] Apache Commons Codec의 Hex 인코딩과 디코딩"
-description: " "
+title: "Java Apache Commons Codec의 Hex 인코딩과 디코딩"
+description: "Apache Commons Codec 라이브러리는 다양한 인코딩 및 디코딩 기능을 제공하는 유용한 도구 모음입니다. 이 중에서 Hex 인코딩과 디코딩 기능은 특히 유용하며, Hex 인코딩은 이진 데이터를 16진수로 변환하는 방법입니다."
 date: 2023-11-16
 tags: [java]
 comments: true
 share: true
 ---
 
-Apache Commons Codec 라이브러리는 다양한 인코딩 및 디코딩 기능을 제공하는 유용한 도구 모음입니다. 이 중에서 Hex 인코딩과 디코딩 기능은 특히 유용하며, 이 글에서는 이 기능에 대해 알아보겠습니다.
+Apache Commons Codec 라이브러리는 다양한 인코딩 및 디코딩 기능을 제공하는 유용한 도구 모음입니다. 이 중에서 Hex 인코딩과 디코딩 기능은 특히 유용하며, 
 
 ## Hex 인코딩
 
@@ -54,6 +54,6 @@ public class HexDecodingExample {
 
 위 코드에서 `Hex.decodeHex()` 메서드는 Hex 형식의 문자열을 바이트 배열로 디코딩합니다. 이렇게 디코딩된 바이트 배열을 다시 문자열로 변환하여 출력합니다.
 
-## 결론
+## 참고 자료
 
-Apache Commons Codec의 Hex 클래스를 사용하면 간편하게 Hex 인코딩과 디코딩을 수행할 수 있습니다. 이 기능을 활용하여 이진 데이터를 텍스트로 표현하거나, 역으로 텍스트를 이진 데이터로 변환할 수 있습니다. 자세한 내용은 [공식 문서](https://commons.apache.org/proper/commons-codec/apidocs/org/apache/commons/codec/binary/Hex.html)를 참조하시기 바랍니다.
+- [공식 문서](https://commons.apache.org/proper/commons-codec/apidocs/org/apache/commons/codec/binary/Hex.html)

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)로의 롤플레잉 게임 물리 시뮬레이션"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)로의 롤플레잉 게임 물리 시뮬레이션"
+description: "롤플레잉 게임은 다양한 물리 시뮬레이션을 필요로 합니다. 캐릭터의 움직임, 충돌, 그리고 물리적 상호작용은 게임의 현실성을 결정하는 중요한 부분입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true

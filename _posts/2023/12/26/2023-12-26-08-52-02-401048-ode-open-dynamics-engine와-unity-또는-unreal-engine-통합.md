@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "[c++] ODE (Open Dynamics Engine)와 Unity 또는 Unreal Engine 통합"
-description: " "
+title: "C++ ODE (Open Dynamics Engine)와 Unity 또는 Unreal Engine 통합"
+description: "게임 또는 시뮬레이션 개발을 위해 물리 시뮬레이션 엔진을 사용하는 경우, ODE (Open Dynamics Engine)는 강력하고 인기 있는 선택지 중 하나입니다."
 date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
 ---
 
-게임 또는 시뮬레이션 개발을 위해 물리 시뮬레이션 엔진을 사용하는 경우, ODE (Open Dynamics Engine)는 강력하고 인기 있는 선택지 중 하나입니다. ODE는 실제 세계 물리학을 시뮬레이션하고 이에 따른 개체의 운동을 처리할 수 있는 물리 시뮬레이션 엔진입니다. 이번에는 ODE와 Unity 또는 Unreal Engine을 통합하여 게임 또는 시뮬레이션의 물리 엔진으로 활용할 수 있는 방법을 알아보겠습니다.
+게임 또는 시뮬레이션 개발을 위해 물리 시뮬레이션 엔진을 사용하는 경우, ODE (Open Dynamics Engine)는 강력하고 인기 있는 선택지 중 하나입니다. ODE는 실제 세계 물리학을 시뮬레이션하고 이에 따른 개체의 운동을 처리할 수 있는 물리 시뮬레이션 엔진입니다. 이번에는 ODE와 Unity 또는 Unreal Engine을 통합하여 게임 또는 시뮬레이션의 물리 엔진으로 활용할 수 있는 방법을 정리합니다.
 
 ## 1. ODE와 Unity 통합
 

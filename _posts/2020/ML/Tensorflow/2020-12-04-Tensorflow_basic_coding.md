@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "[Tensorflow] Tensorflow 기본 프로그래밍"
-description: " "
+title: "Tensorflow 기본 프로그래밍"
+description: ">TF2.x의 기본 구현 방법에 대해서 알아본다. random 값 & 출력 : Session없이 출력 가능하다. converttotensor : tensor로 전환하지 않아도 연산이 되지만 converttotensorf를 이용해 변형해주는 편이 낫다."
 date: 2020-12-04
 tags: [tensorflow]
 comments: true
@@ -20,8 +20,6 @@ print(tf.__version__)
 ## 2.1.0
 ```
 
-
-
 * random 값 & 출력 : `Session`없이 출력 가능하다.
 
 ```python
@@ -31,8 +29,6 @@ print(random)
 print(random.numpy())
 ## [-1.5870395]
 ```
-
-
 
 * constant
 
@@ -47,8 +43,6 @@ print(c.numpy())
 ## 30.0
 ```
 
-
-
 * convert_to_tensor : tensor로 전환하지 않아도 연산이 되지만 `convert_to_tensorf`를 이용해 변형해주는 편이 낫다.
 
 ```python
@@ -59,8 +53,6 @@ tensor_d = tf.convert_to_tensorf(d)
 print((a+tensor_d).numpy()) # 40
 ```
 
-
-
 * Variable : 더이상 `tf.global_variabls_initializer()`를 실행하지 않아도 된다.
 
 ```python
@@ -69,9 +61,4 @@ print(w.numpy())
 ## [0.966355]
 ```
 
-
-
 * Lazy execution이었던 placeholder는 삭제 되었다.
-
-
-

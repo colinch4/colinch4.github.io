@@ -1,13 +1,12 @@
 ---
 layout: post
-title: "[VSCode] vscode 단축키 오류 해결하기"
-description: " "
+title: "vscode 단축키 오류 해결하기"
+description: "현재 커서가 있는 한 줄을 선택하는 단축키가 분명히 있을 것 같았다. vscode shortcut select line... 와 같은 검색어로 서칭했을 때 아래와 같은 결과가 나온다. Select Entire Line: Command + L."
 date: 2021-09-09
 tags: [개발]
 comments: true
 share: true
 ---
-
 
 ## vscode 단축키 오류 해결하기
 
@@ -28,4 +27,3 @@ share: true
 Live Server를 켜고 끄는 단축키때문에 꼬여있었다.
 
 Live server는 우측 아래 Go Live 버튼으로 켜고 끄는 경우가 훨씬 많기 때문에 단축키는 제거해주었다.
-
