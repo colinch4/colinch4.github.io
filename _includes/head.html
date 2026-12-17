@@ -2,7 +2,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% if page.url == "/" %}<meta name="google-site-verification" content="a0juri_ZWoD0x4I16apXAsasl419-Vf6qpz1DzD39QQ">{% endif %}
-  {% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+  {%- assign is_noindex = page.noindex -%}
+  {%- if paginator.page and paginator.page > 1 -%}{%- assign is_noindex = true -%}{%- endif -%}
+  {% if is_noindex %}<meta name="robots" content="noindex,follow">{% endif %}
   {% if page.layout == 'post' %}
   {%- assign summary = page.description | strip -%}
   {%- if summary == '' or summary == nil -%}
