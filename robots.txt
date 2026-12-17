@@ -34,3 +34,5 @@ Allow: /
 Clean-param: tag /archive/
 
 Sitemap: https://colinch4.github.io/sitemap_index.xml
+
+#DaumWebMasterTool:9658e20c3ed87538ee83a2df0e69c57643a9b8aeeb5148fd50dd34ae093769d4:NL+/hHI9BCi+CkEzk7qTug==
