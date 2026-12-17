@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## Perceptron(퍼셉트론)
 
 > 1957년 로젠블라트가 고안한 알고리즘이다. 이 알고리즘은 딥러닝의 기원이 되는 알고리즘이다.
@@ -61,7 +62,7 @@ share: true
 
 > **AND**, **OR**, **NAND** 게이트와 달리 **XOR** 의 경우 문제가 발생한다. 다음 그림을 통해 알아보자.
 
-![img](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/99612E4B5C0B73DD34)
+![img](/assets/images/legacy/c68f8228-99612E4B5C0B73DD34)
 
 * 위의 **OR**, **AND** 그래프를 보면 **+, - ** 를 하나의 직선으로 분류할 수 있다. 그러나 **XOR**과 같은 경우는 하나의 직선으로 분류가 불가능하다.
 * 이로 인해 Logistic Regression과 같이 선형 model을 이용해서 해결하는것이 불가능 하다.

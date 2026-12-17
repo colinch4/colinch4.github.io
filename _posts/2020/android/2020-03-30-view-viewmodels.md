@@ -10,6 +10,7 @@ summary:
 description: "Typical interaction of entities in an app built with Architecture Components Ideally, ViewModels shouldn’t know anything about Android."
 comments: true
 share: true
+noindex: true
 ---
 
 ## Views and ViewModels

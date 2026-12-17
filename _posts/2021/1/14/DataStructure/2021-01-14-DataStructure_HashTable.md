@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 구현 코드 링크 : [https://github.com/Shinye/TIL/blob/master/DataStructure/hashtable.cpp](https://github.com/Shinye/TIL/blob/master/DataStructure/hashtable.cpp)
 
 " 해시테이블 : 해싱을 통한 검색 - key에 의해 key의 value를 찾음 "
@@ -176,8 +177,6 @@ THIS MEANS! (assuming we define our hash table well)
 
 탐사 방식에 따라 open-addressing 해쉬의 성능이 달라지지만, 가장 치명적인 영향을 미치는 요소는 바로 해쉬 테이블의 load factor(전체 슬롯에서 사용중인 슬롯 비율. 해시테이블에 들어있는 오브젝트 수를, 버킷 수로 나눈 것.)이다. Load factor가 100%로 증가할수록 데이터를 찾거나 삽입하기 위해 필요한 탐사 횟수는 비약적으로(dramatically) 증가한다. 일단 테이블이 꽉 차게 되면 probing이 실패하여 끝나버리기도 한다. 아래 표는 load factor에 따른 평균 성공 탐색수와 실패수이다.
 
-![d0014632 1002394](http://pds5.egloos.com/pds/200702/15/32/d0014632_1002394.jpg)
-
 위 표와 같이 아무리 좋은 해쉬 함수를 쓰더라도 일반적으로 load factor는 80%로 제한된다.(자바에서의 Hashmap은 기본 load factor threshold가 75%이다) 클러스터링에 가장 취약한 linear probing 방식이 load factor가 높을수록 가장 급격하게 성능 저하가 발생하는 것을 확인할 수 있다. 따라서 load factor가 임계점을 넘어 큰 경우의 성능은
 
 double hashing > quadratic > linear 의 순서다.
@@ -193,8 +192,6 @@ Chaining은 Open Addressing에 비해 다음과 같은 장점을 갖는다.
 - 삭제 작업이 간단하다. 삭제 작업이 빈번하다면 *open addressing* 보다는 *chaining* 이 낫다.
 - **chaining** 은 클러스터링에 거의 영향을 받지 않아 충돌의 최소화만 고려하면 된다. 반면 **open addressing** 은 클러스터링까지 피해야 하므로 해쉬함수를 구현하기가 쉽지 않다.
 - *load factor*(전체 슬롯에서 사용중인 슬롯 비율) 가 높아져도 성능 저하가 선형적이다. 아래 그림에서 볼 수 있듯이, *open-addressing* 방법처럼 급격히 *lookup time* 이 늘지 않는다. 따라서 테이블 확장을 상당히 늦출 수 있다.
-
-![d0014632 11023351](http://pds5.egloos.com/pds/200702/14/32/d0014632_11023351.jpg)
 
 <br>반면 Open Addressing이 Chaining에 비해 가지는 장점은 다음과 같다.
 

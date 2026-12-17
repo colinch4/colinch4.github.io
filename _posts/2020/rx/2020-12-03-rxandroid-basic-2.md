@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 [RxAndroid Basic: Part2](https://medium.com/@kurtisnusbaum/rxandroid-basics-part-2-6e877af352#.7cepyfaz1)
 
 Part1에서는 
@@ -108,8 +109,6 @@ Subjects은 Observer이기도 하기 때문에 onNext() 메서드를 가짐
 - Functional Programming에서 주로 값을 변형하는 함수로 많이 쓰임
 - 하나의 데이터를 다른 데이터로 바꾸는 operator(참고, [RxJava의 다양한 operators](http://reactivex.io/documentation/operators.html))
 - 원본 스트림(Observable)을 변경하지 않고, 변형된 새로운 스트림(Observable)을 생성함
-
-![데이터 가공 Map](https://realm.io/assets/img/news/lk-rx2-1.png)
 
 **Operator**
 

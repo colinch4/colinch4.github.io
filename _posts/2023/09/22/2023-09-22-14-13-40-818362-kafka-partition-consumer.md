@@ -7,6 +7,7 @@ date: 2023-09-22
 tags: [kafka]
 comments: true
 share: true
+noindex: true
 ---
 
 Kafka is a distributed streaming platform that allows you to publish and subscribe to streams of records. One of the key concepts in Kafka is the partition. A partition is an ordered, immutable sequence of records that can be consumed in parallel.

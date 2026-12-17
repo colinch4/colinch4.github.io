@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 [http://dev.mysql.com/downloads/mysql/](http://dev.mysql.com/downloads/mysql/) 에 접속해서 다운받는 방법이 있지만, 이렇게 다운받으면 환경변수 설정 등 비교적 번거로움이 있어 homebrew를 통한 설치를 하고자 한다. (공식 홈페이지를 통한 자세한 설치 방법은 http://palpit.tistory.com/871 여기에 잘 설명되어 있다.)
 
 ## Homebrew를 통한 MySQL 설치
@@ -16,7 +17,7 @@ share: true
 
 2. mysql 설치 `$ brew install mysql`<br>혹시 이전에 설치했나 궁금하다면 `brew info mysql` 명령어를 치면 된다. 
 
-   ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwQmJuMUM1d0l4clE](https://drive.google.com/uc?id=0B3Or0Wv2t1xwQmJuMUM1d0l4clE)
+   
 
  이전에 HomeBrew로 설치한적이 있다면 위와 같은 정보를 확인할수있다. mysql을 미리 띄워놓지않고 필요할때만 서버를 띄워서 개발하는 편이라면 아래 후술 할 `mysql.server start` 명령어를 사용하면 좋다. 아래에도 이어서 설명이 나오겠지만 HomeBrew의 강점중에 하나는 /usr/local/Cellar 폴더에 패키지를 설치한후 심볼릭 링크를 알아서 만들어주기 때문에 어디서든 명령어만 입력하면 된다. 즉 설치한 경로를 늘 일일이 다 입력하지 않아도 되는 장점이 있다.
 

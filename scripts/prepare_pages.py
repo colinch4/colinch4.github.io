@@ -41,6 +41,7 @@ PUBLIC_PAGES = (
     "/archive/",
     "/tags/",
     "/about/",
+    "/privacy/",
 )
 TOPIC_PAGE_SIZE = 48
 TOPICS = (

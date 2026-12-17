@@ -6,6 +6,7 @@ date: 2020-12-03
 tags: [android]
 comments: true
 share: true
+noindex: true
 ---
 
 ## android Portrait_landscape 속성

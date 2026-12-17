@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## DOM과 자바스크립트
 
 ### [DOM이란?](https://github.com/Shinye/TIL/blob/master/HTML%2CCSS/DOM.md) 
@@ -56,8 +57,6 @@ foo.textContent = "I'm hungry..."; // #idName 안의 텍스트가 hello world에
 
 📌 **innerText와 textContent 사이의 차이점**
 
-![https://drive.google.com/uc?id=0B3Or0Wv2t1xwOExuS3VpYTZDN1k](https://drive.google.com/uc?id=0B3Or0Wv2t1xwOExuS3VpYTZDN1k)
-
 **`textContent` 프로퍼티의 경우**
 
 - 지정한 요소의 모든 자손 노드 중에서 Text 노드만을 뽑아서 보기 좋게 하나로 연결해준다. 
@@ -69,7 +68,7 @@ foo.textContent = "I'm hungry..."; // #idName 안의 텍스트가 hello world에
 
 - 따라서 `<table>`, `<tbody>`, `<tr>` 과 같은 중요한 테이블 요소에 대해서 읽기 전용 속성이 된다.
 
-  ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwU3RGZXNCeGhWb0k](https://drive.google.com/uc?id=0B3Or0Wv2t1xwU3RGZXNCeGhWb0k)
+  
 
 - textContent속성과는 달리 지정한 요소 안에 `<script>` 나 `<style>` 요소가 있어도 이 요소들 안의 텍스트 노드를 반환하지 않는다.
 

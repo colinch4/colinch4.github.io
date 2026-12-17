@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## Progress Control
 
 진행률 컨트롤 (Progress control)은 긴 작업을 진행중인 사용자에게 피드백을 제공한다. 진행률 표시가 표시될 때 사용자가 앱을 조작할 수 없다는 의미이며 사용되는 표시기에 따라 대기 시간을 예측할 수 있다는 의미이다.
@@ -87,20 +88,14 @@ share: true
  - 작업 기간을 알고 있는 경우
  - 설치, 다운로드, 설정 하는 경우 등에 확정 ProgressBar가 적합
 
-![ProgressBar - 확정 예시 이미지 ](https://docs.microsoft.com/ko-kr/windows/uwp/design/controls-and-patterns/images/pb_determinateexample.png)
-
 - ProgressBar - 미확정
  - 작업 기간을 알 수 없는 경우
  - 미확정 ProgressBar는 가상화된 목록을 채운다
  - 미확정 ProgressBar에서 확정 ProgressBar로의 자연스러운 시각 전환을 만들때 좋다
 
-![ProgressBar - 미확정 예시 이미지](https://docs.microsoft.com/ko-kr/windows/uwp/design/controls-and-patterns/images/pb_indeterminateexample.png)
-
 - ProgressRing - 미확정
  - 사용자의 추가 조작이 중단될 경우
  - 앱이 사용자가 계속 입력하기를 기다릴 때
-
-![ProgressRing - 미확정 예시 이미지](https://docs.microsoft.com/ko-kr/windows/uwp/design/controls-and-patterns/images/pr_indeterminateexample.png)
 
 ## 📖 Reference
 

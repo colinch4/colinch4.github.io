@@ -9,6 +9,7 @@ summary:
 description: "A little over two years ago, I was working on Android for Beginners; a class that takes students from zero programming to their first Android app."
 comments: true
 share: true
+noindex: true
 ---
 
 A little over two years ago, I was working on [Android for Beginners](https://www.udacity.com/course/android-development-for-beginners--ud837); a class that takes students from zero programming to their first Android app. As part of the course, students build a very simple one screen app called [Court-Counter](https://github.com/udacity/Court-Counter).

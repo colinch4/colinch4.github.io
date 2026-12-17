@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## Tensorflow Basic #1
 
 > [모두를 위한 딥러닝](https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm) 강좌를 듣고 배운 내용을 기반으로 기록합니다.
@@ -39,7 +40,7 @@ share: true
 
  또 다른 예로, 아래와 같이 지역,평수,층수에 따른 가격 데이터가 있다고 하자
 
-  ![http://cfile27.uf.tistory.com/image/213D4D40544F9C3326A70A](http://cfile27.uf.tistory.com/image/213D4D40544F9C3326A70A)
+  
 
  가격은 앞의 3개 조건에 따라 변화하는 결과인데, 이 지역,평수,층수와 같은 조건을 `Feature` 또는 `Attribute` 라고 하며, 이 Feature에 따라 결정되는 값을 `Targeted value(목적값)` 이라고 한다.
 
@@ -63,8 +64,6 @@ share: true
 ## Tensorflow에 대하여
 
 ### 텐서플로우란?
-
-![https://camo.githubusercontent.com/4ee55154486232ec9edd8f1a3bad4c4a146f6cfe/68747470733a2f2f7777772e74656e736f72666c6f772e6f72672f696d616765732f74656e736f72735f666c6f77696e672e676966](https://camo.githubusercontent.com/4ee55154486232ec9edd8f1a3bad4c4a146f6cfe/68747470733a2f2f7777772e74656e736f72666c6f772e6f72672f696d616765732f74656e736f72735f666c6f77696e672e676966)
 
 > 텐서플로우는 그래프라고 하는 자료구조(Data Structure)처럼 동작한다는 것을 알려주는 그림이다.
 

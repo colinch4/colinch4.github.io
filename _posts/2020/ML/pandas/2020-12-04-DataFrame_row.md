@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## 기본 DataFrame row
 
 > Dataframe의 `row`와 `column` 처리 방법에는 어느정도 차이가 존재한다. 
@@ -30,7 +31,7 @@ df = pd.DataFrame(data,
 display(df)
 ```
 
-![dataFrame_detail](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/dataFrame_detail.png?raw=true)
+![dataFrame_detail](/assets/images/legacy/dc942bcc-dataFrame_detail.png)
 
 ## 기본적인 column 추출 방법
 

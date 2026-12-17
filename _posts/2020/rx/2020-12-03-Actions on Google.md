@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## Actions on Google
 
 ## Overview
@@ -42,16 +43,12 @@ Mehdi Samadi, co-founder and CTO at Solvvy, explains
 
 Conversation Action은 이러한 문맥 인식 문제(Contextually aware challenges)를 해결할 수 있는 대화형 앱을 개발하는데 도움이 되도록 구글이 개발함
 
-![Extract meaning](https://cdn.infoq.com/statics_s2_20170228-0434_4/resource/news/2016/12/Google-AI-API/en/resources/conversation.png)
-
 ## Conversation Actions
 Conversation Actions의 세 가지 주요 컴포넌트 
 
 * **Invocation triggers** 사용자가 action을 어떻게 호출하고, 찾을지를 정의함. 한 번 trigger되고 나면, actions은 dialog에 의해 정의된 대화를 수행함
 * **Dialogs** 사용자가 action과 어떻게 대화할 지를 정의함. actions을 위한 user interface 역할을 함
 * **Fulfillment** user input을 처리하고 reponse를 돌려주는 코드로, recipes를 가져오거나 news를 읽어주는 등과 같은 외부 서비스의 로직을 구현함. REST endpoint로 노출됨
-
-![Major components of a Conversation Action](https://developers.google.com/actions/images/conversation-action.png)
 
 Conversation action을 호출하기 위한 세 가지 방법
 
@@ -63,8 +60,6 @@ Conversation action을 호출하기 위한 세 가지 방법
 Conversation API는 Google Assistant와 통신하기 위해 반드시 사용해야하는 request/response format.
 Action이 invoke되어 사용자와 상호작용 할 때도, Google Assistant는 action과 사용자 사이에서 브로커 역할을 하기 때문에 Conversation API를 사용해야 함
 
-![Conversation API](https://developers.google.com/actions/images/conversation-api.png)
-
 Actions SDK는 이러한 Conversation API request를 parsing하고, response를 생성하는 라이브러리를 제공함
 
 ## API.AI
@@ -73,20 +68,14 @@ API.AI는 구글이 최근에 인수한 것으로, 개발자들이 대화형 인
 Piekarsk highlights
 > API.AI는 대화형 인터페이스를 생성하기 위한 직관적인 GUI를 제공하고, 대화 상태를 관리하고, slots과 forms을 채우는 측면에서 힘든 작업을 수행합니다.
 
-![MacDown logo](https://cdn.infoq.com/statics_s2_20170228-0434_4/resource/news/2016/12/Google-AI-API/en/resources/apiai.png)
-
 대화를 처리르 하기 위해서, 개발자들은 Develper console에서 intent들을 정의할 수 있음. 
 Personal Chef 예제의 문맥에서 보면, 사용자로부터 재료와 온도, 음식 종류, 그리고 조리 시간 등이 필요하다는 정보를 정의해야 함 
 다음으로, 개발자는 *user says*에 예제 문장을 제공해야 함. API.AI는 Machine Learning argorithm을 트레이닝 시키기 위해 이 에제 문장들을 이용함 
-
-![API.AI Developer console](https://cdn.infoq.com/statics_s2_20170228-0434_4/resource/news/2016/12/Google-AI-API/en/resources/intents.png)
 
 개발자들은 각각의 정보들을 위한 value를 설정할 수 있고, API.AI는 사용자 발화에서 의미를 추출하기 위해 이 정보들을 이용한다. 
 예를 들어 Personal Chef app이 recipe의 일부로 protein이 필요하다면, 개발자들은 beef, lamb, tofu, chicken 등과 같은 동의어 리스트 포함할 수 있다. 
 
 API.AI를 이용해 action을 만들어 배포할 때의 flow.
-
-![conversation action apiai](https://developers.google.com/actions/images/conversation-action-apiai.png)
 
 * **API.AI NLU** Natural Language Understanding은 입력 대화를 처리함. 자연스러운 구문 확장 및 사용자 입력에서 파라미터를 쉽게 구별하고, 파싱할 수 있는 내장 기능을 제공
 * **A GUI interface** dialogs나 invocation을 쉽게 정의하고 설정할 수 있음

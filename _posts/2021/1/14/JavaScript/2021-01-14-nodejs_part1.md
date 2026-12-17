@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## Node.JS와 Express 1
 
 ## nodeJS란?
@@ -26,7 +27,7 @@ share: true
 
 4. `Express` 를 설치한다. `npm install --save` 명령어로!<br>이 때, --save 는 **현재 설치한 내역을 `package.json` 파일에 등록하라는 뜻**이다. 프로젝트 소스가 모듈에 의존하고 있기 때문에 모듈의 버전에 따라서 문제가 생길 여지가 있기 때문에 의존성 모듈의 버전관리를 해줄 필요가 있다. npm은 프로젝트에 대한 설정을 package.json이라는 파일에 의존하고 있고, 이 파일에 JSON형식으로 작성해서 프로젝트에 대한 관리를 할 수 있다. <br> `dependencies` 항목에서 설치된 모듈들의 버전을 확인할 수 있다.
 
-   ![https://drive.google.com/uc?id=0B3Or0Wv2t1xwb3RDejF2UE5ESnc](https://drive.google.com/uc?id=0B3Or0Wv2t1xwb3RDejF2UE5ESnc)
+   
 
 **app.js**
 

@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## 유효범위와 클로져
 
 ## 유효범위 (Scope) : var 기준
@@ -146,8 +147,6 @@ function showVar(i) {
 
 showVar함수가 정의 되었을 때, 이 코드의 스코프 체인은 다음과 같은 구조를 가지고 있다.
 
-![https://drive.google.com/uc?id=0B3Or0Wv2t1xwNGljczk2ZVFTRWc](https://drive.google.com/uc?id=0B3Or0Wv2t1xwNGljczk2ZVFTRWc)
-
 자바스크립트에서 함수를 **실행**하면, 자바스크립트 엔진은 먼저 `실행 문맥(Execution context)`을 생성한다. <br>실행문맥과 함수는 1:1 관계가 아니고, 함수가 실행될 때 마다 실행문맥이 하나씩 생성되는 것이다.
 
 실행 문맥은 스택에 차례대로 쌓이게 되고, 실행이 되고 난 후에는 파괴되는 것이 일반적이다.
@@ -171,8 +170,6 @@ showVar함수가 정의 되었을 때, 이 코드의 스코프 체인은 다음�
 실행 문맥은 코드를 실행하면서 변수나 프로퍼티를 만날 경우 실행중인 영역이 가진, 스코프 체인을 순서대로 넘기면서 해당 변수와 프로퍼티를 찾아 값을 참조하면서 코드를 실행시킨다.
 
 위의 예시 코드 하단에 `showVar("This is ");` 를 추가하여 showVar() 함수를 실행한다면, showVar함수 실행문맥의 스코프체인은 다음과 같은 구조를 갖게 될 것이다.
-
-![https://drive.google.com/uc?id=0B3Or0Wv2t1xwclJCODJlYVZqSTQ](https://drive.google.com/uc?id=0B3Or0Wv2t1xwclJCODJlYVZqSTQ)
 
 index 0의 변수 객체 부터 차례대로 원하는 변수의 값을 찾을 수 있을 것이다.
 
@@ -200,14 +197,10 @@ hello() 함수를 실행하기 위한 `실행 문맥` 이 생성되고, 해당 �
 
 위의 설명을 토대로 구조화한 클로져 say의 scope chain은 다음과 같을 것이다.
 
-![https://drive.google.com/uc?id=0B3Or0Wv2t1xwWTF4UE1oRmRKbjg](https://drive.google.com/uc?id=0B3Or0Wv2t1xwWTF4UE1oRmRKbjg)
-
 앞서 설명한 바와 같이, 일반적으로 활성화 객체는 해당 실행 문맥이 종료되면 함께 없어지는 특성을 가지고 있다. 하지만 클로져의 경우는 활성화객체가 없어지지 않고 클로져의 스코프체인 안에 남아있는 것을 확인할 수 있다.<br>클로저가 다수 생성되고, 그것을 해제해주지 않는다면 다수의 활성화 객체가 생성된채로 남고 이것은 문제가 된다.
 
 이제 클로저 say를 실행해 보자.<br>
 클로저 say가 실행되면 역시 실행 문맥이 만들어지고 say의 스코프 체인을 실행 문맥의 스코프 체인에 복사한 뒤, say를 위한 새로운 활성화 객체가 생성되고 스코프 체인의 앞에 삽입된다.
-
-![https://drive.google.com/uc?id=0B3Or0Wv2t1xwenBqaEN6T3lvOTg](https://drive.google.com/uc?id=0B3Or0Wv2t1xwenBqaEN6T3lvOTg)
 
 다른 일반적 함수와 다르게 스코프 체인이 하나 더 늘었을 뿐 아니라 자주 접근해야 할 글로벌 오브젝트 변수 객체가 제일 마지막이라 검색시간이 늘어나게 된다는 단점이 생긴다.
 

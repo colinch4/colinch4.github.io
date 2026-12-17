@@ -6,6 +6,7 @@ date: 2020-12-01
 tags: [android]
 comments: true
 share: true
+noindex: true
 ---
 
 여태까지 안드로이드 UI를 구성하는데 크게 고민하지 않고 XML을 그리고 setContentView함수를 통해 불러오기만 했었다. 안드로이드 시스템은 어떻게 XML을 실제로 그려낼 수 있을까? 지금부터 파헤쳐본다.

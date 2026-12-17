@@ -10,6 +10,7 @@ summary:
 description: "In the last blog post I explored a simple use case with the new ViewModel class for saving basketball score data during a configuration change."
 comments: true
 share: true
+noindex: true
 ---
 
 In the [last blog post](https://medium.com/google-developers/viewmodels-a-simple-example-ed5ac416317e) I explored a simple use case with the new [ViewModel](https://developer.android.com/reference/android/arch/lifecycle/ViewModel.html) class for saving basketball score data during a configuration change. ViewModels are designed to hold and manage UI-related data in a life-cycle conscious way. ViewModels allow data to survive configuration changes such as screen rotations.

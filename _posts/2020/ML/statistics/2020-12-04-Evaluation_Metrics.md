@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## 성능평가 지표(Evaluation Metrics)
 
 > 기계학습에서 모델의 분류 성능 평가에 사용되는 지표에 대해서 언급한다.
@@ -18,7 +19,7 @@ share: true
 
 > 모델을 평가하는 요소에 있어서 모델이 내놓은 정답과 실제 정답의 관계로 부터 정의 한다.
 
-<img src="https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/confusion_matrix.png" alt="confusion_matrix" style="zoom:80%;" />
+<img src="/assets/images/legacy/886fbff9-confusion_matrix.png" alt="confusion_matrix" style="zoom:80%;" />
 
 여기서 True는 정답을 맞춘것을 의미하고 Positive, Negative는 분류결과가 True, False인지를 의미한다.
 
@@ -52,11 +53,11 @@ share: true
 
 ![image-20201123204544691](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201123204544691.png?raw=true)
 
-<img src="https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/confusion_matrix1.png" alt="confusion_matrix1" style="zoom: 67%;" />
+<img src="/assets/images/legacy/05593322-confusion_matrix1.png" alt="confusion_matrix1" style="zoom: 67%;" />
 
 #### (벤다이어그램)
 
-<img src="https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/ven-1606133328173.png" alt="ven" style="zoom: 50%;" />
+<img src="/assets/images/legacy/5ad4d226-ven-1606133328173.png" alt="ven" style="zoom: 50%;" />
 
 ![image-20201124002627225](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201124002627225.png?raw=true)
 

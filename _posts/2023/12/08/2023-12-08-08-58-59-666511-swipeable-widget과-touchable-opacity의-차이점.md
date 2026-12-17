@@ -7,6 +7,7 @@ date: 2023-12-08
 tags: [flutter]
 comments: true
 share: true
+noindex: true
 ---
 
 In Flutter, there are several ways to make parts of your app interactive. Two popular methods are **Swipeable Widget** and **Touchable Opacity**. While both are used to create interactive elements, they have differences that make them suitable for different use cases.

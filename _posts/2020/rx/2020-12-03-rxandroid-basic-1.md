@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## RxAndroid Basic: Part1
 
 본 내용은 RxJava(Android)에 대해 기본적인 내용을 이해하고 숙지하기 위해 아래 포스팅의 정리한 것 입니다 . 
@@ -93,8 +94,6 @@ Observable은 데이터를 제공하는 생산자로서 세 가지 유형의 act
 
 Observable은 데이터 스트림이기 때문에 여러 번 데이터를 발행할 수 있고, 스트림을 종료하거나 에러가 발생할 수 있음
 
-![Observable](https://realm.io/assets/img/news/rx-sequence.png)
-
 첫 번째 스트림은 세 번 데이터를 받고, 정상 종료
 
 두 번째 스트림은 두 번 데이터를 받고, 에러가 발생
@@ -154,7 +153,7 @@ Scheduler는 해당 Observable, Operator, Observer(or Subscriber)를 어떤 Thre
 
 3. **subscribeOn & observeOn**
 
-   ![overall](https://realm.io/assets/img/news/rx-schedulers.png)
+   
 
  observeOn에서 지정한 Scheduler는 이후에 따라오는 operator인 map과 subscriber에 모두 적용 됨
 

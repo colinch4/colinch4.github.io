@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## [6강] 영상 인식 (image recognition) 이해
 
 ## 영상 인식(image recognition)
@@ -18,7 +19,7 @@ share: true
 * 이를 영상 인식 (recognition)이라 한다.
 * 하지만 그냥 object detection 이라고 말한다.
 
-<img src="https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/image-20201202103226773.png" alt="image-20201202103226773" style="zoom: 67%;" />
+<img src="/assets/images/legacy/e06329bd-image-20201202103226773.png" alt="image-20201202103226773" style="zoom: 67%;" />
 
 ## 탐지(detection)와 분류(classfication)
 

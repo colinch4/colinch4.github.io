@@ -43,7 +43,9 @@
     "inLanguage": {{ post_lang | jsonify }},
     "author": {
       "@type": "Person",
-      "name": {{ post_author | jsonify }}
+      "name": {{ post_author | jsonify }},
+      "url": {{ '/about/' | absolute_url | jsonify }},
+      "sameAs": ["https://github.com/{{ site.author.github | default: 'colinch4' }}"]
     },
     "publisher": {
       "@type": "Organization",

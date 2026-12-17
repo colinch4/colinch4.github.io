@@ -8,7 +8,6 @@ comments: true
 share: true
 ---
 
-![android view phrase](http://i0.wp.com/blog.burt.pe.kr/wp-content/uploads/2014/11/android_view_phrase.png)
 
 ![1*abc0UlGj1myFD0eph4pZjQ](https://miro.medium.com/max/1384/1*abc0UlGj1myFD0eph4pZjQ.png)
 

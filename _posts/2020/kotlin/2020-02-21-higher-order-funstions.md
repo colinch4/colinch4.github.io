@@ -8,6 +8,7 @@ tags: [kotlin]
 description: "Higher-Order Functions은 함수를 변수로 넘겨주거나, 이를 반환하는 것을 말합니다."
 ---
 
+
 Kotlin에는 [Higher-Order Functions](https://kotlinlang.org/docs/reference/lambdas.html)이 제공됩니다.
 
 Higher-Order Functions은 함수를 변수로 넘겨주거나, 이를 반환하는 것을 말합니다. 아래 코드는 레퍼런스 문서에 나와있는 lock 함수를 그대로 옮겨왔습니다.
@@ -379,8 +380,6 @@ lateinit var onItemClick: (Int) -> Unit
 이러한 Higher-Order Functions을 Java에서도 호출하는 게 가능합니다. Java에서는 Function으로 시작하고, 0~N까지의 클래스 정의가 있습니다. 이를 활용하게 되어, 넘어오는 파라메터의 숫자에 따라 자동으로 0~N까지 지정됩니다.
 
 아래 샘플은 1개의 String을 전달받기에 Function1을 사용하고 있으며, 아래처럼 return하는 게 가능합니다.
-
-![java-higher-order-fucntions](https://thdev.tech/images/posts/2017/10/Kotlin-Higher-Order-Function/java-higher-order-fucntions.png)
 
 ```java
 public class Sample {

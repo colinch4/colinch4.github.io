@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 Part1, 2는 몇 가지 예제를 따라가면서 RxJava의 주요 컨셉과 요소들에 대해 알아봄
 
 Part3에서는 추가로 유용한 Observable과 Operator들에 대해 소개함
@@ -51,8 +52,6 @@ RxView
 ```
 
 ## Merge
-
-![Observable Merger](https://realm.io/assets/img/news/lk-rx3-merge.png)
 
 여러 경로로 온 이벤트를 한 곳에서 처리해야할 때 개별 이벤트를 Observable로 받은 후 Merge해서 처리할 수 있음
 

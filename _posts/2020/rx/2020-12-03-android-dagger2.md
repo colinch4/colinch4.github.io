@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## 1. Dependency Injection
 Dependency Injection(의존성 주입)을 하려면 먼저 dependency에 대해 알아야 함
 
@@ -28,7 +29,6 @@ How?
 - 생성자를 통해 통해 객체를 전달 
  기본적으로 dependency inversion principle이 의미하는 바와 동일함
 - Concrete modules의 객체에 의존해서는 안되고, 추상화해야 됨(using interface or abstract class) 
-![dependency inversion1](http://fernandocejas.com/wp-content/uploads/2015/04/dependency_inversion1.png)
 
 #### 의존성 주입(Dependency Injection, DI)
 - 의존성(dependency)를 전달하는 것

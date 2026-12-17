@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## Object creation / Part4
 ## Object.create()
 > "Static method on the object prototype"
@@ -35,7 +36,6 @@ var foo = Object.create(Object.prototype);
 ```
 
 두 번째 인자를 사용한 예시는 다음과 같다.
-![https://drive.google.com/uc?id=0B3Or0Wv2t1xwLW8waS1RUEtlbWc](https://drive.google.com/uc?id=0B3Or0Wv2t1xwLW8waS1RUEtlbWc)
 
 ### Q. 왜 Object.create()가 필요한건지?
 자바스크립트에서 객체를 새로 생성할 때 프로토타입이 반드시 수반된다는 것을, `new 키워드` 를 사용하는 것 보다 좀 더 직관적으로 표현할 수 있기 때문이다.

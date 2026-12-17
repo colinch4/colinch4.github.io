@@ -7,6 +7,7 @@ date: 2021-09-03
 tags: [개발]
 comments: true
 share: true
+noindex: true
 ---
 
 ## Command_Group 

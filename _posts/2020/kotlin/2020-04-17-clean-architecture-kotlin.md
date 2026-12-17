@@ -8,6 +8,7 @@ author: kskim2
 tags: [kotlin]
 description: "A strong base architecture is extremely important for an app to scale and meet the expectation of the user base."
 summary: 
+noindex: true
 ---
 
 ![0*sfCDEb571WD 7EfP](https://miro.medium.com/max/772/0*sfCDEb571WD-7EfP.jpg)

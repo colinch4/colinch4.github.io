@@ -9,6 +9,7 @@ tags: [android]
 description: "Dependency injection (DI) is a technique widely used in programming and well suited to Android development."
 comments: true
 share: true
+noindex: true
 ---
 
 ## Dependency injection in Android

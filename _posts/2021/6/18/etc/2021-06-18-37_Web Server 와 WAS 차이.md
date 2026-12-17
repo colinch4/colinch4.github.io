@@ -6,6 +6,7 @@ date: 2021-06-18
 tags: [개발]
 comments: true
 share: true
+noindex: true
 ---
 
 ## Web Server 와 WAS 차이

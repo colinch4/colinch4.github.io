@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## DataFrame
 
 > `DataFrame`은 `Series`의 집합으로 구성된다. 각각의 `column`이 `Series`에 해당한다. 또한 2차원이다.
@@ -43,7 +44,7 @@ print(df)
 	display(df)
 ```
 
-![dict_dataframe](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/dict_dataframe-1599670078274.png?raw=true)
+![dict_dataframe](/assets/images/legacy/950fe216-dict_dataframe-1599670078274.png)
 
 * `DataFrame`은 기본적인 크기속성 `shape`, `size`, `ndim`을 지닌다.
 
@@ -74,7 +75,7 @@ print(df)
   display(df)
 ```
 
-  ![dict_dataframe1](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/dict_dataframe1.png?raw=true)
+  ![dict_dataframe1](/assets/images/legacy/7dd9eec1-dict_dataframe1.png)
 
 ## CSV파일을 이용한 DataFrame 생성
 
@@ -103,7 +104,7 @@ print(df)
   df = pd.read_csv('./data/student.csv')
   display(df)
 ```
-  ![csv_dataframe](https://github.com/colinch4/colinch4.github.io/blob/master/_posts/2020/ML/markdown-images/csv_dataframe.png?raw=true)
+  ![csv_dataframe](/assets/images/legacy/77903363-csv_dataframe.png)
 
 #####  참고 : 자료의 크기가 클때 `display(df.head())`와 `display(df.tail())` 을 이용해 위에서 5개, 아래에서 5개 자료를 확인할 수 있다.
 

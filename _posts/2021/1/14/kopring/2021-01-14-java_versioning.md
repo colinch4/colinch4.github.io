@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## JAVA 버전에 대하여 😱
 
 JAVA SE? JDK? OPENJDK? JAVA1.8??? 자바 버전과 관련된 용어들이 너무 많아서 멘탈이 나가 찾아보았다.
@@ -17,8 +18,6 @@ JAVA SE? JDK? OPENJDK? JAVA1.8??? 자바 버전과 관련된 용어들이 너무
 Java Development Kit 의 줄임말로, 자바 개발 도구라고 한다.
 
 ### JAVA 버전 표기법
-
-![img](https://post-phinf.pstatic.net/MjAxOTA3MjNfMjg2/MDAxNTYzODQzNTA2NDIw.JFWHPSdyep1zkHhLDPwHr7-9QHbDpvEvngZ934I46Jkg.39zpaBF0ibSOBlQdSMvyCaoYZUyDnoouHNxm45GWNzYg.PNG/image.png?type=w1200)
 
 *SE: Standard Edition
 

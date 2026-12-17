@@ -8,6 +8,7 @@ comments: true
 share: true
 ---
 
+
 ## Kafka 기초 다지기
 
  **출처 : [카프카 핵심 가이드 (O'Reilly)](https://book.naver.com/bookdb/book_detail.nhn?bid=14093855)**
@@ -59,25 +60,25 @@ share: true
 
 - **파티션 수 > 컨슈머 수 (1)**
 
-  ![one](https://www.oreilly.com/library/view/kafka-the-definitive/9781491936153/assets/ktdg_04in01.png)
+  
 
  - C1 컨슈머는 T1 토픽의 **네 개 파티션 모두에 있는 메시지들을 읽을 것**이다.
 
 - **파티션 수 > 컨슈머 수**
 
-  ![two](https://www.oreilly.com/library/view/kafka-the-definitive/9781491936153/assets/ktdg_04in02.png)
+  
 
  - G1 컨슈머 그룹에 또 다른 C2 컨슈머를 추가한다면, **각 컨슈머는 두 개의 파티션에서만** 읽어들이면 됨!
 
 - **파티션 수 = 컨슈머 수**
 
-  ![equal](https://www.oreilly.com/library/view/kafka-the-definitive/9781491936153/assets/ktdg_04in03.png)
+  
 
  - 만일 G1 컨슈머 그룹에 네 개의 컨슈머가 있다면, **각 컨슈머는 하나의 파티션에서만** 읽으면 된다!
 
 - **파티션 수 < 컨슈머 수**
 
-  ![over](https://www.oreilly.com/library/view/kafka-the-definitive/9781491936153/assets/ktdg_04in04.png)
+  
 
  - 만약 컨슈머 그룹에 더 많은 수의 컨슈머를 추가한다면, **일부 컨슈머가 놀게 된다!**
 
@@ -96,7 +97,7 @@ share: true
  - 각 애플리케이션이 토픽의 일부 메시지가 아닌 **모든 메시지를 읽어야** 한다.
  - 이렇게 하려면 각 애플리케이션이 **자신의 컨슈머 그룹을 가지도록** 해야 한다.
 
-  ![add](https://www.oreilly.com/library/view/kafka-the-definitive/9781491936153/assets/ktdg_04in05.png)
+  
 
  - 새로운 컨슈머 그룹인 **G2**를 추가하면, **G1 그룹과 무관하게** T1 토픽의 **모든 메시지를 읽는다**
  - **G1**의 경우처럼 각 컨슈머가 파티션들을 **분담**하게 된다.
@@ -199,14 +200,14 @@ ___
 
 - **두 번 처리되는 메시지**
 
-  ![two](https://www.oreilly.com/library/view/kafka-the-definitive/9781491936153/assets/ktdg_04in06.png)
+  
 
  - 마지막으로 커밋된 오프셋이 컨슈머가 가장 최근에 읽고 처리한 메시지의 오프셋보다 **작으면**
  - 그 사이의 메시지들이 **두 번 처리된다**
 
 - **오프셋 간 누락되는 메시지**
 
-  ![leave](https://www.oreilly.com/library/view/kafka-the-definitive/9781491936153/assets/ktdg_04in07.png)
+  
 
  - 마지막으로 커밋된 오프셋이 가장 최근에 읽고 처리한 메시지의 오프셋보다 **크다면**
  - 그 사이의 메시지들은 **컨슈머 그룹에서 누락된다**
