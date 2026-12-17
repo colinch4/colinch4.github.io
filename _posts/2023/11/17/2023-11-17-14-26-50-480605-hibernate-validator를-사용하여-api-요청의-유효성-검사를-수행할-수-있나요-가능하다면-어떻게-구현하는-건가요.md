@@ -6,6 +6,7 @@ date: 2023-11-17
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 1. 의존성 추가 및 설정

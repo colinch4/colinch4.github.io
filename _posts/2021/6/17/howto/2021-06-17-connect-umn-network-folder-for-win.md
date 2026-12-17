@@ -6,6 +6,7 @@ date: 2021-06-17
 tags: [개발]
 comments: true
 share: true
+noindex: true
 ---
 
 ## Windows에서 네트워크 드라이브 연결하기

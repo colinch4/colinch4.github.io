@@ -6,6 +6,7 @@ date: 2023-11-22
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 배치 정규화는 딥러닝 모델에서 훈련 과정에서 안정적인 학습을 도와주는 중요한 기술 중 하나입니다. PyTorch에서는 `torch.nn.BatchNorm2d` 클래스를 사용하여 간편하게 배치 정규화를 적용할 수 있습니다. 다음은 PyTorch에서 배치 정규화를 사용하는 예제 코드입니다.

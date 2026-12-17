@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 Java 프로그래밍 언어용 유틸리티 라이브러리로, 자주 사용되는 Collection 및 데이터 구조를 보다 효율적으로 다룰 수 있도록 도와줍니다. 이 라이브러리는 Apache Software Foundation에서 제공하며, Apache License 2.0으로 배포됩니다.

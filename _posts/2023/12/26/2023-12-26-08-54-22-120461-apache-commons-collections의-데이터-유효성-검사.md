@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 Java에서 자주 사용되는 라이브러리 중 하나입니다. 이 라이브러리에는 데이터 구조 및 데이터 유효성 검사에 유용한 기능들이 포함되어 있습니다.

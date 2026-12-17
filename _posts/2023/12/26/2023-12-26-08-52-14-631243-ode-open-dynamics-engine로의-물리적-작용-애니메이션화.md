@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 물리 엔진은 게임 개발과 애니메이션에서 중요한 역할을 합니다. ODE(Open Dynamics Engine)는 오픈 소스 물리 엔진으로, 실제 세계에서 발생하는 물리적 작용과 반응을 시뮬레이션하는 데 사용됩니다. 이를 통해 게임 및 시뮬레이션 프로젝트에서 실제적인 동작을 구현할 수 있습니다.

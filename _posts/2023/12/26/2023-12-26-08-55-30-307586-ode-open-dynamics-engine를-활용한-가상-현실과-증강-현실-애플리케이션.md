@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 가상 현실(VR)과 증강 현실(AR)은 현실과 상호작용하며 사용자 경험을 향상시키는 기술적 혁신으로 인기를 얻고 있습니다. ODE (Open Dynamics Engine)는 이러한 애플리케이션을 개발하는 데 유용한 오픈 소스 물리 엔진입니다. 이 물리 엔진은 강력한 물리학 시뮬레이션을 제공하여 VR 및 AR 애플리케이션의 현실감을 높일 수 있습니다.

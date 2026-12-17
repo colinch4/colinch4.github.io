@@ -6,6 +6,7 @@ date: 2023-11-24
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 SkyFloatingLabelTextField은 Swift에서 많이 사용되는 UITextField의 확장 라이브러리입니다. 이 라이브러리는 입력한 텍스트에 아름답게 애니메이션과 스타일을 적용할 수 있는 기능을 제공합니다. 이번에는 SkyFloatingLabelTextField에서 입력한 텍스트의 밑줄 사이 간격을 조절하는 방법에 대해 정리합니다.

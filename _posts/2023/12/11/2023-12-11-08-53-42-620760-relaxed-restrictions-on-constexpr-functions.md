@@ -7,6 +7,7 @@ date: 2023-12-11
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 In C++20, the restrictions on `constexpr` functions have been relaxed, allowing for more flexibility and power in defining compile-time computable functions. 

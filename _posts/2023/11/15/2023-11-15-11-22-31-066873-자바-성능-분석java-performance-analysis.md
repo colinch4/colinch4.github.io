@@ -6,6 +6,7 @@ date: 2023-11-15
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 자바는 많은 애플리케이션에서 사용되는 인기있는 프로그래밍 언어입니다. 그러나 자바 애플리케이션의 성능을 최적화하는 것은 도전적인 과제일 수 있습니다. 

@@ -6,6 +6,7 @@ date: 2023-11-15
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 ## 목차

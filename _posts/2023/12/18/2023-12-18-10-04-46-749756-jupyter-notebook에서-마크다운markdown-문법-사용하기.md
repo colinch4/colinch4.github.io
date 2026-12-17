@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 Jupyter Notebook은 데이터 분석 및 시각화 작업을 위한 도구로서, 코드와 텍스트를 통합하여 사용할 수 있는 환경을 제공합니다. 특히, Markdown을 사용하여 문서를 작성할 수 있는데, 이를 통해 텍스트의 형식을 지정하고 문서를 보기 좋게 작성할 수 있습니다.

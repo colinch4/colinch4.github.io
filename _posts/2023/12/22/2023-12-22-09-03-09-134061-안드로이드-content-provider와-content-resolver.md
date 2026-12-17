@@ -6,6 +6,7 @@ date: 2023-12-22
 tags: [android]
 comments: true
 share: true
+noindex: true
 ---
 
 안드로이드 앱에서는 **Content Provider**와 **Content Resolver**를 사용하여 데이터를 관리하고 다른 앱과 데이터를 공유하는 기능을 구현할 수 있습니다. 

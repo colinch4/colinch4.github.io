@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [graphql]
 comments: true
 share: true
+noindex: true
 ---
 
 GraphQL은 데이터를 효율적으로 가져오고 업데이트하기 위한 강력한 쿼리 언어입니다. GraphQL Subscriptions은 실시간으로 데이터 변경 사항을 알려주는 기능을 제공합니다. 

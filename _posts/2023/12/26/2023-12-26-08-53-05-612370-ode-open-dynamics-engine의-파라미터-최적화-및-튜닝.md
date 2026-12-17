@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 Open Dynamics Engine (ODE)은 강력한 실시간 물리 엔진으로, 게임 및 시뮬레이션에 널리 사용됩니다. ODE를 사용하는 경우, 물체의 동작을 조정하기 위해 파라미터를 최적화하고 튜닝하는 것이 중요합니다.

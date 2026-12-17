@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Mockito는 자바에서 Mock 객체를 만들고 행위를 검증하는 데 사용되는 인기있는 테스트 라이브러리입니다. ArgumentCaptor는 Mockito에서 매개변수를 캡처하고 검증하는 데 사용되는 유용한 도구입니다. 

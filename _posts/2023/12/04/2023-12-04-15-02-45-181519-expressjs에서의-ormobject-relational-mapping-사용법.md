@@ -6,6 +6,7 @@ date: 2023-12-04
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 ORM(Object-Relational Mapping)은 관계형 데이터베이스와 객체 지향 프로그래밍 간의 데이터 변환을 자동화해주는 도구입니다. js에서 ORM을 사용하는 방법을 정리합니다.

@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [ios]
 comments: true
 share: true
+noindex: true
 ---
 
 iOS 애플리케이션을 개발하다보면 사용자를 인증해야 하는 경우가 있습니다. 이 때 SFAuthenticationSession은 유용한 도구가 될 수 있습니다.

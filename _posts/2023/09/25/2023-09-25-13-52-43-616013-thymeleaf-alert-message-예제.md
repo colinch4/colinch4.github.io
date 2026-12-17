@@ -6,6 +6,7 @@ date: 2023-09-25
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 이번 예제에서는 Thymeleaf를 사용하여 웹 애플리케이션에서 알림 메시지를 표시하는 방법을 확인합니다.

@@ -6,6 +6,7 @@ date: 2023-11-06
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 많은 웹 애플리케이션에서 실시간으로 사용자에게 알림을 보내는 기능이 필요합니다. 이를 위해 WebSocket과 같은 실시간 통신 기술을 사용할 수 있습니다. 

@@ -6,6 +6,7 @@ date: 2021-09-09
 tags: [git]
 comments: true
 share: true
+noindex: true
 ---
 
 ## Add 취소하기

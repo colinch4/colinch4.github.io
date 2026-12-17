@@ -6,6 +6,7 @@ date: 2023-11-23
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 ![Swift](https://www.gstatic.com/devrel-devsite/v0717acb297ad06549ccdb10ce16719e3db01a6b841f9e140273b573644d07f8e/developers/images/touchicon-180.png)

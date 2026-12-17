@@ -6,6 +6,7 @@ date: 2023-12-08
 tags: [flutter]
 comments: true
 share: true
+noindex: true
 ---
 
 Swipeable Widget과 Gesture Detector는 모바일 앱 개발에서 사용되는 두 가지 다른 기술입니다. 각각의 특징과 사용 사례에 대해 확인합니다.

@@ -6,6 +6,7 @@ date: 2023-11-30
 tags: [flutter]
 comments: true
 share: true
+noindex: true
 ---
 
 플러터(Flutter)는 사용자 인터페이스를 개발하기 위한 훌륭한 프레임워크입니다. 그러나 앱에서 상태 관리나 데이터 저장이 필요할 때에는 추가적인 도구나 패키지를 사용해야 합니다. 

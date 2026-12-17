@@ -6,6 +6,7 @@ date: 2023-12-11
 tags: [typescript]
 comments: true
 share: true
+noindex: true
 ---
 
 일반적으로 브라우저는 같은 출처 정책(same-origin policy)을 따라, 다른 출처의 리소스에 직접적인 접근을 허용하지 않습니다. 하지만 CORS는 서버 측에서 응답 헤더를 구성하여 브라우저에게 다른 출처의 애플리케이션에서 해당 자원에 접근할 수 있는 권한이 있다는 것을 알려줍니다.

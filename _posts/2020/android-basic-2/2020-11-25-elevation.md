@@ -6,6 +6,7 @@ date: 2020-11-25
 tags: [android]
 comments: true
 share: true
+noindex: true
 ---
 
 뷰의 테두리에 그림자 효과를 주는 xml 속성

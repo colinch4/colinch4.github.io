@@ -6,6 +6,7 @@ date: 2023-12-01
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 이 문서에서는 Vue.js를 사용하여 SPA(Single Page Application)를 개발하는 방법에 대해 정리합니다.

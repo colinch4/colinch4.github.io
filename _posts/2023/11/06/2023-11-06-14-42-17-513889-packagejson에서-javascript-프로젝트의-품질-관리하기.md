@@ -6,6 +6,7 @@ date: 2023-11-06
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 프로젝트의 품질은 소프트웨어 개발의 핵심 요소 중 하나입니다. JavaScript 프로젝트를 개발할 때, 코드의 가독성, 유지 보수성 및 오류 방지를 위한 품질 관리는 중요합니다. 이를 돕기 위해 Package.json 파일을 사용하여 프로젝트의 품질을 관리할 수 있습니다.

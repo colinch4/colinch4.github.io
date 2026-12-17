@@ -6,6 +6,7 @@ date: 2023-11-22
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 이미지 레이지 로딩은 웹 페이지의 성능을 향상시키기 위한 중요한 기술입니다. Backbone.js를 사용하여 웹 애플리케이션을 개발하는 경우에도 이미지 레이지 로딩을 구현할 수 있습니다. js에서 이미지 레이지 로딩을 구현하는 방법을 소개합니다.

@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 파이썬에서 날짜와 시간을 다루다 보면 날짜 간의 차이를 계산하거나, 특정한 날짜에 대해 상대적인 날짜를 계산해야 하는 경우가 많습니다. 이러한 작업을 간단히 처리할 수 있도록 **dateutil.relativedelta** 모듈이 유용하게 활용됩니다. 이 모듈은 파이썬 내장 모듈인 *datetime*과 함께 사용되며, 상대적인 시간 간격을 다루는 데 도움을 줍니다.

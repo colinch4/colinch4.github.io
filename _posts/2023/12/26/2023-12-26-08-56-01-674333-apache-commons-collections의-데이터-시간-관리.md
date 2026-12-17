@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 Java 프로그래머가 자주 사용하는 라이브러리 중 하나입니다. 이 라이브러리는 다양한 유형의 데이터 구조, 컬렉션, 맵, 리스트 등을 제공하여 데이터 관리를 용이하게 해줍니다.

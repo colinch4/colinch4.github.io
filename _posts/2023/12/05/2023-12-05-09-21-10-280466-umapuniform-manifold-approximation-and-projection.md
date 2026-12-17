@@ -6,6 +6,7 @@ date: 2023-12-05
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 UMAP (Uniform Manifold Approximation and Projection)는 고차원 데이터의 비선형 차원 축소를 수행하는 알고리즘입니다. UMAP은 데이터를 저차원으로 투영하여 시각화하거나, 클러스터링 및 분류 모델링에 사용됩니다. 이 기술은 여러 도메인에서 널리 사용되며, 특히 세포 생물학, 유전학, 이미지 처리 등 다양한 분야에서 효과적인 결과를 보여줍니다.

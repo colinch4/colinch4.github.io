@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 로봇 공학 분야에서 로봇을 모델링하고 시뮬레이션하는 것은 중요한 과정입니다. 이를 위해 ODE (Open Dynamics Engine)는 인기 있는 오픈 소스 물리 엔진 중 하나입니다. ODE를 사용하여 다양한 유형의 로봇을 모델링하는 방법에 대해 정리합니다.

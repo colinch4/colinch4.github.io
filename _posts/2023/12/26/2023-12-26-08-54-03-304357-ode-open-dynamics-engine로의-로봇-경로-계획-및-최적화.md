@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 로봇 공학 및 자율주행에 관심이 있는 많은 사람들은 로봇의 운동을 제어하고 시뮬레이션하기 위해 ODE (Open Dynamics Engine)를 사용하고 있습니다. 

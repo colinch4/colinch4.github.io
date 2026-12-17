@@ -6,6 +6,7 @@ date: 2023-12-05
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 **멀티스레드(Multithread)**와 **싱글스레드(Singlethread)**는 프로그램의 실행 방식에 있어서 중요한 차이점이 있습니다. 이 두 가지 개념을 이해하면 프로그램의 성능 향상과 동시성을 관리하는 방법에 대한 이해도가 높아질 수 있습니다.

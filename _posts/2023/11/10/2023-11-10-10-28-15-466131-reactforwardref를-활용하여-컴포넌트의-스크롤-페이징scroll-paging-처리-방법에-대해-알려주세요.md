@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [reactjs]
 comments: true
 share: true
+noindex: true
 ---
 
 React는 컴포넌트 기반의 JavaScript 라이브러리로, 사용자 인터페이스를 구축하기 위한 많은 기능을 제공합니다. 이 중 하나는 스크롤 페이징(Scroll Paging)입니다. 스크롤 페이징은 웹페이지나 앱에서 스크롤을 내리면 새로운 데이터를 로드하여 연속적인 페이지 스크롤을 구현하는 기능을 말합니다.

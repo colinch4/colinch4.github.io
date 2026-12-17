@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [go]
 comments: true
 share: true
+noindex: true
 ---
 
 CLI(Command Line Interface)는 사용자와 컴퓨터 사이의 상호작용을 위해 텍스트 명령을 사용하는 방법을 제공합니다. Go 언어는 이러한 CLI 프로그램을 개발하는 데 매우 적합한 언어입니다. Go 언어는 간결하고 효율적인 문법을 가지고 있으며, 병행성을 지원하여 대규모 CLI 프로그램을 쉽게 작성할 수 있도록 도와줍니다.

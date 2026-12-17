@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [npm]
 comments: true
 share: true
+noindex: true
 ---
 
 컴퓨터 비전 모델은 이미지나 비디오 데이터를 사용하여 다양한 작업을 수행하는데 사용됩니다. 이러한 모델을 배포하여 다른 개발자들이 사용할 수 있게 만들고 싶다면, npm (Node Package Manager) 을 활용할 수 있습니다. npm은 JavaScript 패키지 관리 도구로 널리 사용되며, 컴퓨터 비전 모델과 관련된 패키지를 배포하기에 이상적입니다.

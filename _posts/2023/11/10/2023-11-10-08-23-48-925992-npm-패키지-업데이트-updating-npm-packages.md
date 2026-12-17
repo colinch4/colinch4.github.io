@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [npm]
 comments: true
 share: true
+noindex: true
 ---
 
 npm 패키지를 업데이트하는 방법에 대해 정리합니다. npm을 사용하면 간단히 패키지들을 관리하고 업데이트할 수 있습니다. 

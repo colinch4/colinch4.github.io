@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 물리 시뮬레이션에 대한 고성능, 상호작용 시스템을 만들고 싶다면 ODE (Open Dynamics Engine)를 고려해보십시오. ODE는 자유롭고 오픈 소스로 제공되는 소프트웨어 라이브러리로, 3D 물리 시뮬레이션을 구현하는 데 널리 사용됩니다.

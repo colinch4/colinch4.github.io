@@ -6,6 +6,7 @@ date: 2023-11-24
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 주식 거래 알림 기능은 앱 개발에서 중요한 부분입니다. Firebase Realtime Database는 실시간 데이터 동기화를 제공하여 이러한 실시간 알림 기능을 구현하는 데 유용합니다.

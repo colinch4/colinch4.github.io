@@ -6,6 +6,7 @@ date: 2023-12-11
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 자바 RMI(Remote Method Invocation)은 분산 시스템에서 객체 간 상호 작용을 허용하는 자바 기술이다. 하지만 RMI 시스템에서 보안 문제가 발생할 수 있으며, 이에 대한 적절한 대응이 필요하다. 

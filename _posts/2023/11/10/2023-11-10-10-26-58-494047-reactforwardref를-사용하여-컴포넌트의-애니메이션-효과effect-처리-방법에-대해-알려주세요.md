@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [reactjs]
 comments: true
 share: true
+noindex: true
 ---
 
 React는 대부분의 개발자들이 애니메이션 효과를 구현하는 데 사용하는 인기 있는 JavaScript 라이브러리입니다. 이러한 애니메이션 효과를 적용하기 위해 React.forwardRef()를 사용하여 컴포넌트의 애니메이션 효과를 처리할 수 있습니다.

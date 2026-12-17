@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [ios]
 comments: true
 share: true
+noindex: true
 ---
 
 SFSafariViewController(iOS 9+)는 내장된 Safari 브라우저를 앱에 통합하여 사용자가 앱을 벗어나지 않고도 웹 콘텐츠를 간편하게 볼 수 있도록 하는 기능을 제공합니다. 이 기능을 잘 활용하기 위해서는 사용자 경험을 고려하여 설계해야 합니다.

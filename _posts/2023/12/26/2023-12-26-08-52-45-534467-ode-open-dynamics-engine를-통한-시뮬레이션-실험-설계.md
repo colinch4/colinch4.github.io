@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 ODE (Open Dynamics Engine)는 물리 엔진 라이브러리로, 다양한 시뮬레이션 실험에 활용됩니다. 

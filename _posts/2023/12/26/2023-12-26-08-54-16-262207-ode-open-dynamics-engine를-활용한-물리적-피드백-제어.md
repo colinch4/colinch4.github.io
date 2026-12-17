@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 물리적 시뮬레이션은 컴퓨터 그래픽스, 게임, 시뮬레이션 및 제어 시스템에서 중요한 역할을 합니다. ODE (Open Dynamics Engine)는 실시간 물리 시뮬레이션에 사용되는 엔진으로, 다양한 애플리케이션에서 물리적 피드백 제어 시스템을 구현하는 데 사용됩니다.

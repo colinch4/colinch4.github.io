@@ -6,6 +6,7 @@ date: 2023-12-04
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 SPA(Single Page Application)는 웹 애플리케이션을 개발할 때 널리 사용되는 방법 중 하나입니다. SPA는 전통적인 웹 애플리케이션과 다르게 페이지 전환이 없이 동적으로 컨텐츠를 업데이트할 수 있습니다. 이러한 기능을 구현하는 데에 Knockout.js를 사용할 수 있습니다. Knockout.js는 MVVM(Model-View-ViewModel) 패턴을 기반으로 한 자바스크립트 라이브러리입니다.

@@ -6,6 +6,7 @@ date: 2023-11-24
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 앱 개발 중에 사용자에게 시각적인 피드백을 제공하는 애니메이션 효과는 중요합니다. NVActivityIndicatorView는 Swift에서 사용할 수 있는 강력한 애니메이션 라이브러리입니다. 이 라이브러리를 사용하면 간단한 몇 줄의 코드로 다양한 유형의 로딩 인디케이터를 만들 수 있습니다. 

@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 Open Dynamics Engine(ODE)는 리얼 타임 시뮬레이션용으로 설계된 고성능 물리 엔진입니다. ODE를 사용하여 다양한 물리적 시뮬레이션을 구현할 수 있습니다. 

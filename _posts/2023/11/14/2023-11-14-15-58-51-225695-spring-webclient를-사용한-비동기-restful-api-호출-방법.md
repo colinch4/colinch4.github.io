@@ -6,6 +6,7 @@ date: 2023-11-14
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Spring WebClient는 Spring 5부터 도입된 비동기 HTTP 클라이언트입니다. WebClient는 기존의 RestTemplate보다 더 유연하고 효율적인 방식으로 RESTful API를 호출할 수 있습니다. 

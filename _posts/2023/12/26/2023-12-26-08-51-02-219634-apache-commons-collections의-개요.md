@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 **Java 언어**용 유용한 확장형 데이터 구조 및 유틸리티를 제공하는 라이브러리입니다. 이 라이브러리는 자바 컬렉션 프레임워크를 보완하고, 더 풍부한 기능과 유연성을 제공합니다.

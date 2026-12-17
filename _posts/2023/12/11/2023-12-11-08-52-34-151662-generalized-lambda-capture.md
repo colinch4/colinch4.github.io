@@ -7,6 +7,7 @@ date: 2023-12-11
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 In C++, lambda expressions provide a convenient way to define anonymous functions. They can capture variables from their enclosing scope using a capture list. With the introduction of C++14, generalized lambda capture was added, allowing for more flexibility in capturing variables.

@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 다중 에이전트 상호작용 모델링은 ODE (Open Dynamics Engine)를 사용하여 실제 시나리오의 물리적 상호작용을 시뮬레이션하는 데 중요한 기능입니다. 이 기술은 게임, 로봇공학 및 가상 시뮬레이션 분야에서 광범위하게 사용됩니다. 

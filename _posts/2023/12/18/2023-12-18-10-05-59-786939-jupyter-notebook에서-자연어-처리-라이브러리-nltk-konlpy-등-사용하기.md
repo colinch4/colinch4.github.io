@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 Jupyter Notebook은 데이터 분석과 시각화 작업을 위한 훌륭한 도구입니다. 이 튜토리얼에서는 Jupyter Notebook에서 자연어 처리를 위해 `nltk`(Natural Language Toolkit)와 `konlpy`(한국어 자연어 처리를 위한 패키지) 같은 라이브러리를 어떻게 사용하는지 정리합니다.

@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 ODE (Open Dynamics Engine)은 실시간 시뮬레이션을 위한 고성능 엔진으로, 물리적인 상호작용에 중점을 둔 자유 소프트웨어입니다. ODE를 사용하여 시스템이 다른 시스템과 상호작용하도록 디자인하고 구현하는 방법을 확인합니다.

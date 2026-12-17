@@ -6,6 +6,7 @@ date: 2023-11-06
 tags: [package]
 comments: true
 share: true
+noindex: true
 ---
 
 JavaScript 프로젝트를 개발하다 보면, 코드를 난독화하여 보안을 강화하고 소스코드를 보호하는 것이 중요해집니다. 코드 난독화는 해커들이 소스코드를 이해하거나 수정하기 어렵게 만들어줍니다. 이번에는 package.json 파일을 사용하여 JavaScript 프로젝트의 코드 난독화를 설정하는 방법에 대해 정리합니다.

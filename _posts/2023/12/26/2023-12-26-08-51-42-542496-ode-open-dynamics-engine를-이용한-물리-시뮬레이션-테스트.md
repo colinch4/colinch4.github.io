@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 물리 시뮬레이션은 게임 및 시뮬레이션 소프트웨어에서 중요한 부분을 차지합니다. ODE(Open Dynamics Engine)는 물리 시뮬레이션을 위한 오픈 소스 라이브러리입니다. 

@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 CoreGraphics와 CoreAnimation은 iOS 및 macOS 앱 개발에서 그래픽 처리와 애니메이션을 다루는 데 사용되는 프레임워크입니다. 두 프레임워크는 각자의 고유한 기능과 목적을 가지고 있으며, 다음은 그 차이점을 설명하겠습니다.

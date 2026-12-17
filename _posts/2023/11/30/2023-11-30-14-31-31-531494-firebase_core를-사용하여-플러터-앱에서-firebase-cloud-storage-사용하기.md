@@ -6,6 +6,7 @@ date: 2023-11-30
 tags: [flutter]
 comments: true
 share: true
+noindex: true
 ---
 
 Firebase는 Google이 개발한 모바일 및 웹 앱 개발을 위한 플랫폼입니다. Firebase Cloud Storage는 Firebase의 기능 중 하나로, 클라우드에서 파일을 저장하고 관리하는 서비스입니다. 이번에는 Flutter 앱에서 Firebase Cloud Storage를 사용하는 방법에 대해 정리합니다.

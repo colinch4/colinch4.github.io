@@ -53,9 +53,10 @@ description: Flutter, Python, JavaScript, Java, Android, iOS 및 백엔드 프�
 
 <section class="listing home-section">
   {% if paginator.page > 1 %}<h1>글 목록 · {{ paginator.page }}페이지</h1>
-  {% else %}<h2>최근 게시글</h2>{% endif %}
   {% assign recent_posts = paginator.posts %}
-  {% unless paginator.posts %}{% assign recent_posts = site.posts | slice: 0, 18 %}{% endunless %}
+  {% else %}<h2>최근 게시글</h2>
+  {% assign recent_posts = site.posts | where_exp: "p", "p.noindex != true" | slice: 0, 24 %}
+  {% endif %}
   {% include post-list.html posts=recent_posts %}
   {% if paginator.total_pages > 1 %}
   <nav class="pagination" aria-label="글 목록 페이지">

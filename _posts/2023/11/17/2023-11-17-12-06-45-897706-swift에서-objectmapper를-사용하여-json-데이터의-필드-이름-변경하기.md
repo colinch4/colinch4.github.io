@@ -6,6 +6,7 @@ date: 2023-11-17
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 Swift에서 ObjectMapper 라이브러리는 JSON 데이터를 Swift 객체로 매핑하기 위한 도구입니다. 이 라이브러리는 JSON 키와 Swift 객체의 프로퍼티 이름이 서로 일치하지 않을 때 유용하게 사용될 수 있습니다. 

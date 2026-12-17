@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 데이터 유효성을 검증하는 데 사용할 수 있는 유용한 기능을 제공합니다. 데이터 유효성 검사는 프로그램이 잘못된 데이터를 처리하는 것을 방지하고, 실행 중 오류를 사전에 방지할 수 있습니다. Apache Commons Collections의 데이터 유효성 검사 도구를 사용하여 안정성을 향상시킬 수 있습니다.

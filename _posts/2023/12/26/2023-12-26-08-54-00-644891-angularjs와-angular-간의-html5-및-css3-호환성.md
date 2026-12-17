@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [angular]
 comments: true
 share: true
+noindex: true
 ---
 
 HTML5와 CSS3는 웹 개발에서 새로운 기술과 기능을 제공하여 더욱 풍부하고 유연한 웹 경험을 제공합니다. AngularJS와 Angular은 모두 이러한 새로운 웹 표준을 지원합니다. 이 기술 블로그에서는 AngularJS와 Angular 간의 HTML5 및 CSS3 호환성을 비교하고, 각각의 프레임워크에서의 호환성을 살펴보도록 하겠습니다.

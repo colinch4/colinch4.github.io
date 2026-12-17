@@ -6,6 +6,7 @@ date: 2023-11-24
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 이번 예제에서는 Swift에서 NVActivityIndicatorView 라이브러리를 사용하여 버튼 클릭 시 로딩 표시하는 방법을 정리합니다.

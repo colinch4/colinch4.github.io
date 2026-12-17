@@ -6,6 +6,7 @@ date: 2023-11-30
 tags: [flutter]
 comments: true
 share: true
+noindex: true
 ---
 
 이번에는 Flutter 앱에서 Firebase Firestore를 사용하여 데이터를 쓰고 읽는 방법에 대해 소개하겠습니다. Firebase Firestore는 실시간 데이터 동기화를 제공하는 NoSQL 데이터베이스입니다. Firebase Firestore를 사용하면 플러터 앱에서 간단하게 데이터를 저장하고 검색할 수 있습니다.

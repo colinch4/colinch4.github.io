@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [typescript]
 comments: true
 share: true
+noindex: true
 ---
 
 TypeScript 프로젝트에서 코드 퀄리티를 유지하고 향상시키기 위해 테스트 스위트와 코드 커버리지를 모니터링하는 것은 중요합니다. 이를 위해서 Mocha Reporter 및 Istanbul Reporter와 같은 테스트 결과 리포팅 도구를 사용할 수 있습니다.

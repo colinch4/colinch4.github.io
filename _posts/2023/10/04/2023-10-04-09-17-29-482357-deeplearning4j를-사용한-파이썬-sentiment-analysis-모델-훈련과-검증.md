@@ -6,6 +6,7 @@ date: 2023-10-04
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 Sentiment analysis는 텍스트 데이터를 분석하여 해당 텍스트에서 나타나는 감정을 판별하는 기술입니다. 이 기술은 소셜 미디어나 온라인 리뷰 등에서 사용자들의 감정과 의견을 이해하는 데에 널리 사용됩니다.

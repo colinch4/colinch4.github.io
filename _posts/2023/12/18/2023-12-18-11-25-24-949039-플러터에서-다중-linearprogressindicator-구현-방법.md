@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [flutter]
 comments: true
 share: true
+noindex: true
 ---
 
 플러터(Flutter) 앱을 개발하다 보면 여러 작업의 진행 상황을 동시에 볼 수 있게 하고 싶을 때가 있습니다. 이때 **다중 LinearProgressIndicator**를 사용하여 여러 작업의 진행률을 한 눈에 확인할 수 있습니다.

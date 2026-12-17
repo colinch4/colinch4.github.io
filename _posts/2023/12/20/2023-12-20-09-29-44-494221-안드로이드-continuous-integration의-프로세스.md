@@ -6,6 +6,7 @@ date: 2023-12-20
 tags: [android]
 comments: true
 share: true
+noindex: true
 ---
 
 안드로이드 앱을 개발할 때는 코드의 품질을 유지하고 지속적으로 통합하는 것이 중요합니다. 이를 위해 Continuous Integration (CI) 프로세스를 도입하여 개발과정에서 발생할 수 있는 문제를 조기에 발견하고 해결할 수 있습니다. 안드로이드 앱의 CI 프로세스를 구축하는 방법을 확인합니다.

@@ -6,6 +6,7 @@ date: 2023-11-21
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 1. BehaviorSubject: BehaviorSubject는 현재 값과 함께 초기화됩니다. 구독(subscribe) 시점에서 가장 최신 값을 받습니다. 중요한 점은 BehaviorSubject는 새로운 값을 받는 것뿐만 아니라 이전 값들도 저장합니다. 따라서 새로운 구독자(subscriber)에게 최신 값을 즉시 전달할 수 있습니다. BehaviorSubject는 현재 상태 관리에 유용한 도구입니다.

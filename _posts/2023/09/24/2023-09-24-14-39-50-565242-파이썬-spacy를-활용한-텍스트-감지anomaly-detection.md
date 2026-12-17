@@ -6,6 +6,7 @@ date: 2023-09-24
 tags: [spacy]
 comments: true
 share: true
+noindex: true
 ---
 
 ![SpaCy Logo](https://spacy.io/_static/styles/blue_bg.png)

@@ -6,6 +6,7 @@ date: 2023-11-28
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache CXF는 Java 기반의 웹 서비스 프레임워크이고, Apache Oozie는 워크플로우 및 조정 시스템입니다.

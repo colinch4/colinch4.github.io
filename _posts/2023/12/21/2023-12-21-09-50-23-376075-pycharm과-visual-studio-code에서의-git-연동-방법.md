@@ -6,6 +6,7 @@ date: 2023-12-21
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 Git은 협업 개발과 버전 관리를 위해 널리 사용되는 도구입니다. 

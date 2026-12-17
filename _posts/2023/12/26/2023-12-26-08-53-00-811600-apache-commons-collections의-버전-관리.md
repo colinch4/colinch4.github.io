@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 자바 언어용 컬렉션 프레임워크의 확장된 버전으로, 고급 데이터 구조 및 유용한 컬렉션 유틸리티를 제공합니다. 이 라이브러리는 다양한 자바 프로젝트에서 널리 사용되고 있으며, 버전 관리가 중요합니다. 

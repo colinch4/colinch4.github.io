@@ -7,6 +7,7 @@ date: 2023-09-17
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 ## Example usage

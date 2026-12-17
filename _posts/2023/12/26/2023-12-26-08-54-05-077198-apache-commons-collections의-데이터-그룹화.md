@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 자바 개발자가 컬렉션 데이터를 다루는 데 유용한 많은 유틸리티 클래스를 제공합니다. 이러한 라이브러리를 사용하여 데이터를 그룹화하고 처리할 수 있습니다. 

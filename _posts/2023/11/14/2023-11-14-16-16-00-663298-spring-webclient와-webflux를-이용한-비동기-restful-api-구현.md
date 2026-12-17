@@ -6,6 +6,7 @@ date: 2023-11-14
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Spring WebClient와 WebFlux는 Spring Framework에서 비동기적으로 RESTful API를 구현하는데 사용되는 도구들입니다. WebClient는 클라이언트 측 HTTP 통신을 처리하는데 사용되며, WebFlux는 서버 측 비동기 엔드포인트를 처리하는데 사용됩니다. 이들을 함께 사용하여 효율적이고 확장 가능한 비동기 웹 애플리케이션을 구현할 수 있습니다.

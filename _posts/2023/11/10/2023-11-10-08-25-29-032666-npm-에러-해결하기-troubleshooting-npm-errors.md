@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [npm]
 comments: true
 share: true
+noindex: true
 ---
 
 Node.js를 사용하여 프로젝트를 개발하고 있다면, npm이 필수 도구입니다. npm은 다양한 패키지를 설치하고 의존성을 관리하는 등의 작업을 수행할 수 있습니다. 그러나 때로는 npm 설치 또는 실행 중에 발생하는 에러를 해결해야 할 때가 있습니다. 

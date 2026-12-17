@@ -6,6 +6,7 @@ date: 2023-11-13
 tags: [Vaex]
 comments: true
 share: true
+noindex: true
 ---
 
 대용량 스트림 데이터를 효과적으로 처리하려면 우수한 처리 성능과 확장성이 필요합니다. 이를 위해 Vaex와 Apache Kafka Streams를 비교진행합니다. 두 도구는 대용량 데이터를 처리하기 위해 고안되었으며 각자의 장점을 가지고 있습니다.

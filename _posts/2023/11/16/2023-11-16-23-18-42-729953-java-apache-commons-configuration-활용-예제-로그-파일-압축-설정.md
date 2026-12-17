@@ -6,6 +6,7 @@ date: 2023-11-16
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Java 애플리케이션에서 로그 파일 압축을 설정하기 위해 Apache Commons Configuration 라이브러리를 사용하는 방법에 대해 정리합니다.

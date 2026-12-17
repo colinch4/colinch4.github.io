@@ -6,6 +6,7 @@ date: 2023-09-10
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 자바스크립트는 단일 쓰레드 언어이기 때문에 CPU 작업을 동시에 처리하는 것은 어렵습니다. 그러나 비동기 함수를 사용하여 병렬 처리를 구현할 수 있습니다. 

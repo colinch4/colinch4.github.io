@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [ios]
 comments: true
 share: true
+noindex: true
 ---
 
 iOS 개발에서 사용자가 웹 콘텐츠를 간편하게 볼 수 있도록 하려면 Safari와 같은 브라우저 앱을 열 필요가 있을 때가 있습니다. 이때 SFSafariViewController를 사용하면 사용자가 앱을 떠나지 않고 내장 Safari 브라우저를 통해 웹 콘텐츠를 확인할 수 있습니다. 

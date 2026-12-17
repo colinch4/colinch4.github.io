@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [npm]
 comments: true
 share: true
+noindex: true
 ---
 
 프론트엔드 개발은 웹 애플리케이션을 개발하기 위해 필요한 기술과 도구를 사용하여 사용자의 웹 브라우저에서 실행되는 부분을 개발하는 것을 말합니다. 이러한 개발 과정에서 npm (Node Package Manager)은 유용한 도구입니다. 

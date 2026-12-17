@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 많은 유용한 자료 구조 및 도구를 제공하는 라이브러리입니다. 그러나 이 라이브러리의 클래스들은 기본적으로 스레드 안전하지 않기 때문에 동시에 여러 스레드에서 사용될 때 문제가 발생할 수 있습니다. 이런 경우에는 어떻게 동기화를 처리할 수 있는지 정리합니다.

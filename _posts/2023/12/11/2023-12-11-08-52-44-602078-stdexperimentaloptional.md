@@ -7,6 +7,7 @@ date: 2023-12-11
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 The `std::experimental::optional` is a template class introduced in the C++17 standard library. It is part of the C++17 Library Fundamentals Technical Specification 2 (TS2) and provides a way to represent optional (nullable) objects.

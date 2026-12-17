@@ -6,6 +6,7 @@ date: 2023-10-16
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 많은 웹 애플리케이션은 국제 사용자를 대상으로 하기 때문에 국제화(Internationalization)는 중요한 요소입니다. 국제화란 애플리케이션을 여러 언어와 문화에 대응할 수 있도록 하는 것을 말하며, 이는 사용자의 언어, 날짜 형식, 금액 표시 등을 지원하여 사용자 경험을 향상시킵니다.

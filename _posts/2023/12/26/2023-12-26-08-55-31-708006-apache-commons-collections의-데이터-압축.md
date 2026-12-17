@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections 라이브러리는 효율적인 데이터 압축 알고리즘을 구현하는 여러 유틸리티 클래스를 제공합니다. 이를 통해 데이터를 압축하여 저장 공간을 절약하고 데이터 전송 시간을 단축할 수 있습니다.

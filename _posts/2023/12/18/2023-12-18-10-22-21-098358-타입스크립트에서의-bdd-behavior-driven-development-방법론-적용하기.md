@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [typescript]
 comments: true
 share: true
+noindex: true
 ---
 
 BDD (Behavior-Driven Development)는 소프트웨어를 개발할 때 비즈니스 요구사항을 명확하게 이해하고 개발하는 방법론입니다. BDD는 테스트 주도 개발(TDD)과 유사하지만, 비즈니스 요구사항에 초점을 맞추어 팀 간의 의사소통과 소프트웨어의 품질 향상에 중점을 둡니다. 타입스크립트에서 BDD를 적용하여 품질 높은 소프트웨어를 개발하는 방법을 정리합니다.

@@ -6,6 +6,7 @@ date: 2023-12-08
 tags: [go]
 comments: true
 share: true
+noindex: true
 ---
 
 1. [소개](#1-소개)

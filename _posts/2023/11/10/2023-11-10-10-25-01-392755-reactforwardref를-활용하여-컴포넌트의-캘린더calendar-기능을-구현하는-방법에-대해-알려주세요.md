@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [reactjs]
 comments: true
 share: true
+noindex: true
 ---
 
 React.forwardRef() 함수는 리액트에서 사용자 정의 컴포넌트를 생성할 때 유용한 기능입니다. 이 함수를 활용하면 부모 컴포넌트에서 자식 컴포넌트에 접근하여 직접 프로퍼티나 메서드를 호출할 수 있습니다.

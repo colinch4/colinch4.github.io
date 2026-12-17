@@ -7,6 +7,7 @@ date: 2023-12-11
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 When writing C++ code, it's crucial to ensure that the types used in the code are correct and compatible. Detecting type mismatches at compile time can help reduce runtime errors and enhance code reliability. This process of verifying types at compile time is known as **compile-time type checking**.

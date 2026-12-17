@@ -6,6 +6,7 @@ date: 2023-11-30
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 Apache Commons Collections는 자바 개발자들이 자주 사용하는 유용한 라이브러리입니다. 그러나 최근에는 이 라이브러리에서 보안 취약점이 발견되었습니다. 이번 블로그에서는 Apache Commons Collections의 주요 보안 취약점을 알아보고 대응 방안을 소개하겠습니다.

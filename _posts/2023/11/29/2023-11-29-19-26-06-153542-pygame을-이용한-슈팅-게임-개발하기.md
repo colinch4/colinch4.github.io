@@ -6,6 +6,7 @@ date: 2023-11-29
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 ## 목차

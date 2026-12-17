@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 Jupyter Notebook은 이미지 처리와 관련된 작업을 쉽게 수행할 수 있는 훌륭한 환경입니다. 다양한 이미지 처리 작업을 수행하기 위해 Pillow와 OpenCV와 같은 이미지 처리 라이브러리를 쉽게 사용할 수 있습니다.

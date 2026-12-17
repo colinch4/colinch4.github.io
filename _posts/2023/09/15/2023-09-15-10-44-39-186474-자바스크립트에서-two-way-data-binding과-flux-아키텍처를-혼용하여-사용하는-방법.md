@@ -6,6 +6,7 @@ date: 2023-09-15
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 자바스크립트에서 Two-way Data Binding과 Flux 아키텍처는 데이터와 사용자 인터페이스 사이의 상호 작용을 강화하고 관리하기 위해 사용되는 두 가지 패턴입니다. Two-way Data Binding은 데이터의 변경이 사용자 인터페이스에 자동으로 반영되고, 사용자 입력이 데이터에 자동으로 반영되는 기능을 제공합니다. Flux 아키텍처는 데이터의 단방향 흐름을 강조하여 예측 가능하고 유지 관리하기 쉬운 상태 관리를 제공합니다.

@@ -6,6 +6,7 @@ date: 2023-12-20
 tags: [android]
 comments: true
 share: true
+noindex: true
 ---
 
 안드로이드 애플리케이션을 개발하다 보면 여러 모듈로 구성된 프로젝트를 관리해야 할 때가 있습니다. 이런 경우 CI (Continuous Integration) 시스템을 설정하여 모든 모듈이 함께 테스트되고 빌드될 수 있도록 해야 합니다. 

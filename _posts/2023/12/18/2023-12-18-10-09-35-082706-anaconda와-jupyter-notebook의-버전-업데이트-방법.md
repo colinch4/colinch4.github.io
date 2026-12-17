@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 Anaconda 및 Jupyter Notebook은 데이터 과학 및 기계 학습 작업에 유용한 두 가지 도구입니다. 이러한 도구들은 지속적으로 버전이 업데이트되며, 최신 버전을 사용하면 새로운 기능 및 보안 업데이트를 활용할 수 있습니다. 이 문서에서는 Anaconda와 Jupyter Notebook의 최신 버전으로 업데이트하는 방법에 대해 확인합니다.

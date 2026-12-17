@@ -6,6 +6,7 @@ date: 2023-12-21
 tags: [php]
 comments: true
 share: true
+noindex: true
 ---
 
 웹 개발을 진행하다 보면 웹 페이지에서 다른 도메인의 API를 호출해야 하는 경우가 발생합니다. 이때 CORS(Cross-Origin Resource Sharing) 정책으로 인해 API 호출이 제한될 수 있습니다. 이러한 경우에 PHP를 사용하여 CORS를 처리하는 방법에 대해 알아보도록 하겠습니다.

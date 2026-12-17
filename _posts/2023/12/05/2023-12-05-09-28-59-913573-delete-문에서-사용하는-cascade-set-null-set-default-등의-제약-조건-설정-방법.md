@@ -6,6 +6,7 @@ date: 2023-12-05
 tags: [sql]
 comments: true
 share: true
+noindex: true
 ---
 
 SQL에서 DELETE 문을 사용하여 데이터를 삭제할 때, 종종 제약 조건을 설정해야 할 경우가 있습니다. 이러한 제약 조건은 CASCADE, SET NULL, SET DEFAULT 등과 같은 옵션을 사용하여 설정할 수 있습니다. 각각의 옵션은 다음과 같이 사용됩니다:

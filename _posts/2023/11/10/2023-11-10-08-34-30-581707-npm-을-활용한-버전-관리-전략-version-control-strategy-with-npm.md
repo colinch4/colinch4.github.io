@@ -6,6 +6,7 @@ date: 2023-11-10
 tags: [npm]
 comments: true
 share: true
+noindex: true
 ---
 
 ![npm logo](https://www.npmjs.com/static/images/touch-icons/apple-touch-icon-192x192.png)

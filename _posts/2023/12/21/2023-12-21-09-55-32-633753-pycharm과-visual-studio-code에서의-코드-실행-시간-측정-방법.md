@@ -6,6 +6,7 @@ date: 2023-12-21
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 효율적인 코드를 작성하려면 실행 시간을 측정하여 코드의 성능을 분석해야 합니다. 

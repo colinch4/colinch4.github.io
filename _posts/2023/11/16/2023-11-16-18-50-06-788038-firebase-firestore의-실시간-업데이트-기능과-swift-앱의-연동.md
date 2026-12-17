@@ -6,6 +6,7 @@ date: 2023-11-16
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 Firebase는 개발자들에게 클라우드 기반의 백엔드 서비스를 제공하는 플랫폼으로, 여러가지 기능을 제공하고 있습니다. 그 중 하나인 Firebase Firestore는 NoSQL 문서 데이터베이스로, 실시간 데이터 업데이트 기능을 제공하여 실시간으로 데이터를 동기화할 수 있습니다.

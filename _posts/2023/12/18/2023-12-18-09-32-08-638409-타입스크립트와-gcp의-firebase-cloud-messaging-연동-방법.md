@@ -6,6 +6,7 @@ date: 2023-12-18
 tags: [typescript]
 comments: true
 share: true
+noindex: true
 ---
 
 GCP(Google Cloud Platform)의 Firebase Cloud Messaging(FCM)은 모바일 애플리케이션을 위한 메시지 전송을 지원하는 기능입니다. 이 기능을 타입스크립트 애플리케이션에 연동하는 방법을 확인합니다.

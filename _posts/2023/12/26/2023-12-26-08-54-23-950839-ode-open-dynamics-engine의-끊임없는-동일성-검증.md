@@ -6,6 +6,7 @@ date: 2023-12-26
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 더 효율적이고 안정적인 시뮬레이션을 위해 물리 엔진을 개발하고 있는 개발자들에게 ODE (Open Dynamics Engine)는 유용한 선택지입니다. ODE는 자유롭게 사용할 수 있는 공개 소프트웨어로, 다양한 종류의 물체 간의 상호작용을 효과적으로 시뮬레이션하는 데 사용됩니다.

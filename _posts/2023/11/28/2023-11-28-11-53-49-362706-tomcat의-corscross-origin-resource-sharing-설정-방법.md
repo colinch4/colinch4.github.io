@@ -6,6 +6,7 @@ date: 2023-11-28
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 CORS는 웹 애플리케이션이 다른 도메인에서 리소스를 요청하는 것을 허용하는 보안 메커니즘입니다. 자바로 작성된 웹 애플리케이션인 Tomcat에서 CORS를 설정하는 방법에 대해 정리합니다.

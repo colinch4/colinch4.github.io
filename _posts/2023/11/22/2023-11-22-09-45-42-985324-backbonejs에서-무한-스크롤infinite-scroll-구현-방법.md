@@ -6,6 +6,7 @@ date: 2023-11-22
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 Backbone.js는 웹 애플리케이션 개발을 위한 자바스크립트 프레임워크로, 모델과 뷰를 효과적으로 관리할 수 있습니다. js를 사용하여 무한 스크롤(Infinite Scroll)을 구현하는 방법에 대해 정리합니다.

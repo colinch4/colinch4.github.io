@@ -6,6 +6,7 @@ date: 2023-11-29
 tags: [python]
 comments: true
 share: true
+noindex: true
 ---
 
 Django REST framework은 강력하고 유연한 API 개발을 위한 프레임워크입니다. API를 개발할 때, 문서화는 중요한 요소입니다. 

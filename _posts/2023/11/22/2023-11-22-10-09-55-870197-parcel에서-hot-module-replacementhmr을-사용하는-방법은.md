@@ -6,6 +6,7 @@ date: 2023-11-22
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 먼저, Parcel 프로젝트를 설정합니다. 프로젝트 디렉토리 안에 `index.html` 파일과 `index.js` 파일을 생성합니다. 그리고 다음과 같은 코드를 `index.html`에 추가합니다:

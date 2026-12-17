@@ -6,6 +6,7 @@ date: 2023-11-17
 tags: [swift]
 comments: true
 share: true
+noindex: true
 ---
 
 JSON 데이터를 Swift 객체의 속성에 매핑하는 작업은 매우 일반적입니다. 이를 위해 Swift에서 ObjectMapper라는 라이브러리를 사용할 수 있습니다. ObjectMapper는 JSON과 Swift 객체 사이의 매핑을 쉽게 처리해주는 유용한 도구입니다. 

@@ -6,6 +6,7 @@ date: 2023-09-15
 tags: [javascript]
 comments: true
 share: true
+noindex: true
 ---
 
 AngularJS는 데이터 바인딩의 주요 기능 중 하나인 Two-way Data Binding을 제공하여 실시간으로 데이터를 동기화하는 기능을 구현할 수 있습니다. 이를 활용하면 사용자 입력이나 서버에서 받은 데이터의 변경이 자동으로 화면에 반영되어 동적인 웹 애플리케이션을 개발할 수 있습니다.

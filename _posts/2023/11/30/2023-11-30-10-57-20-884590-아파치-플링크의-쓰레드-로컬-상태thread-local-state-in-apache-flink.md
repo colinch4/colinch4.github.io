@@ -6,6 +6,7 @@ date: 2023-11-30
 tags: [java]
 comments: true
 share: true
+noindex: true
 ---
 
 아파치 플링크(Apache Flink)는 대규모 데이터 처리 및 분석을 위한 오픈 소스 분산 처리 프레임워크입니다. 이러한 프레임워크는 많은 작업을 병렬로 실행하기 위해 다수의 쓰레드를 사용합니다. 그 중에서도 특정 작업에 대한 상태 유지를 위해 쓰레드 로컬 상태(Thread-local state)를 사용할 수 있습니다.

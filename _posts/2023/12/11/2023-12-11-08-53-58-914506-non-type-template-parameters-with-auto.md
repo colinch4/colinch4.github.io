@@ -7,6 +7,7 @@ date: 2023-12-11
 tags: [c++]
 comments: true
 share: true
+noindex: true
 ---
 
 In C++, non-type template parameters allow you to pass values as template arguments. This feature has been enhanced in C++17 with the introduction of the auto keyword, which simplifies the declaration of non-type template parameters. In this post, we will explore how to use auto in non-type template parameters and discuss its benefits.
