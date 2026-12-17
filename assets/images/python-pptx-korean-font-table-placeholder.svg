@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">python-pptx 템플릿 표 작성 및 한글 폰트 적용 흐름</title>
+  <desc>1단계 템플릿 placeholder idx 확인 후 표 삽입, 2단계 cell.merge 병합과 is_spanned 예외 처리, 3단계 텍스트 입력 후 a:latin과 a:ea 한글 폰트 동시 설정</desc>
+  <rect width="880" height="260" rx="14" fill="#f7f8f5"/>
+
+  <!-- Card 1 -->
+  <rect x="28" y="34" width="246" height="192" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="44" y="50" width="84" height="24" rx="6" fill="#eff6ff"/>
+  <text x="86" y="66" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle">STEP 1</text>
+  <text x="44" y="98" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f2937">1. 템플릿 idx 확인</text>
+  <text x="44" y="126" font-family="sans-serif" font-size="13" fill="#4b5563">slide.placeholders 순회로</text>
+  <text x="44" y="145" font-family="sans-serif" font-size="13" fill="#4b5563">실제 idx와 type을 먼저 조회</text>
+  <rect x="44" y="166" width="214" height="42" rx="8" fill="#f3f4f6"/>
+  <text x="54" y="184" font-family="monospace" font-size="12" fill="#1d4ed8">placeholder.insert_table(</text>
+  <text x="54" y="200" font-family="monospace" font-size="12" fill="#1d4ed8">  rows, cols)</text>
+
+  <!-- Arrow 1 -->
+  <line x1="278" y1="130" x2="310" y2="130" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="310,124 320,130 310,136" fill="#2563eb"/>
+
+  <!-- Card 2 -->
+  <rect x="320" y="34" width="246" height="192" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="336" y="50" width="84" height="24" rx="6" fill="#eff6ff"/>
+  <text x="378" y="66" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle">STEP 2</text>
+  <text x="336" y="98" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f2937">2. 표 병합 &amp; 가드</text>
+  <text x="336" y="126" font-family="sans-serif" font-size="13" fill="#4b5563">대각선 끝 셀로 merge() 후</text>
+  <text x="336" y="145" font-family="sans-serif" font-size="13" fill="#4b5563">일괄 순회 시 피병합 셀 제외</text>
+  <rect x="336" y="166" width="214" height="42" rx="8" fill="#f3f4f6"/>
+  <text x="346" y="184" font-family="monospace" font-size="12" fill="#1d4ed8">if cell.is_spanned:</text>
+  <text x="346" y="200" font-family="monospace" font-size="12" fill="#1d4ed8">  continue</text>
+
+  <!-- Arrow 2 -->
+  <line x1="570" y1="130" x2="602" y2="130" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="602,124 612,130 602,136" fill="#2563eb"/>
+
+  <!-- Card 3 -->
+  <rect x="612" y="34" width="240" height="192" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="628" y="50" width="84" height="24" rx="6" fill="#eff6ff"/>
+  <text x="670" y="66" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle">STEP 3</text>
+  <text x="628" y="98" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f2937">3. 한글 폰트 지정</text>
+  <text x="628" y="126" font-family="sans-serif" font-size="13" fill="#4b5563">cell.text 대입 뒤 run마다</text>
+  <text x="628" y="145" font-family="sans-serif" font-size="13" fill="#4b5563">a:latin + a:ea 동시 설정</text>
+  <rect x="628" y="166" width="208" height="42" rx="8" fill="#f3f4f6"/>
+  <text x="638" y="184" font-family="monospace" font-size="12" fill="#1d4ed8">&lt;a:ea typeface=</text>
+  <text x="638" y="200" font-family="monospace" font-size="12" fill="#1d4ed8">  "Malgun Gothic"/&gt;</text>
+</svg>
