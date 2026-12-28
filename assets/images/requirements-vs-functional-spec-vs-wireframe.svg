@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">요구사항 정의서, 화면 설계서, 기능 명세서 역할 구분과 ID 추적 흐름</title>
+  <desc>1단계 요구사항 정의서(REQ)로 범위와 비기능 조건을 확정하고, 2단계 화면 설계서(SCR)로 화면 배치와 UI 상태를 정의하며, 3단계 기능 명세서(FUNC)로 입력·처리·출력·예외 규칙을 명세하고 고유 ID로 상호 추적하는 구조</desc>
+  <rect width="880" height="300" rx="14" fill="#f7f8f5"/>
+
+  <!-- Card 1 -->
+  <rect x="28" y="26" width="246" height="196" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="44" y="42" width="110" height="24" rx="6" fill="#eff6ff"/>
+  <text x="99" y="58" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle">1. 범위 · 목적</text>
+  <text x="44" y="90" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f2937">요구사항 정의서</text>
+  <text x="44" y="116" font-family="sans-serif" font-size="13" fill="#4b5563">무엇을 왜 만드는가 (Scope)</text>
+  <text x="44" y="136" font-family="sans-serif" font-size="13" fill="#4b5563">FR · NFR · 우선순위 확정</text>
+  <rect x="44" y="156" width="214" height="48" rx="8" fill="#f3f4f6"/>
+  <text x="54" y="175" font-family="monospace" font-size="12" fill="#1d4ed8">ID: REQ-MEM-001</text>
+  <text x="54" y="193" font-family="sans-serif" font-size="12" fill="#6b7280">독자: 발주처 · PM · 아키텍트</text>
+
+  <!-- Arrow 1 -->
+  <line x1="278" y1="124" x2="310" y2="124" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="310,118 320,124 310,130" fill="#2563eb"/>
+
+  <!-- Card 2 -->
+  <rect x="320" y="26" width="246" height="196" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="336" y="42" width="110" height="24" rx="6" fill="#eff6ff"/>
+  <text x="391" y="58" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle">2. 구조 · UI 상태</text>
+  <text x="336" y="90" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f2937">화면 설계서</text>
+  <text x="336" y="116" font-family="sans-serif" font-size="13" fill="#4b5563">어디에 어떻게 보이는가</text>
+  <text x="336" y="136" font-family="sans-serif" font-size="13" fill="#4b5563">배치 · 이동 흐름 · UI 4상태</text>
+  <rect x="336" y="156" width="214" height="48" rx="8" fill="#f3f4f6"/>
+  <text x="346" y="175" font-family="monospace" font-size="12" fill="#1d4ed8">ID: SCR-MEM-010</text>
+  <text x="346" y="193" font-family="sans-serif" font-size="12" fill="#6b7280">독자: 디자이너 · 프론트엔드</text>
+
+  <!-- Arrow 2 -->
+  <line x1="570" y1="124" x2="602" y2="124" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="602,118 612,124 602,130" fill="#2563eb"/>
+
+  <!-- Card 3 -->
+  <rect x="612" y="26" width="240" height="196" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="628" y="42" width="110" height="24" rx="6" fill="#eff6ff"/>
+  <text x="683" y="58" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle">3. 로직 · 예외 규칙</text>
+  <text x="628" y="90" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f2937">기능 명세서</text>
+  <text x="628" y="116" font-family="sans-serif" font-size="13" fill="#4b5563">어떤 조건으로 동작하는가</text>
+  <text x="628" y="136" font-family="sans-serif" font-size="13" fill="#4b5563">입력 · 처리 · 출력 · 예외 코드</text>
+  <rect x="628" y="156" width="208" height="48" rx="8" fill="#f3f4f6"/>
+  <text x="638" y="175" font-family="monospace" font-size="12" fill="#1d4ed8">ID: FUNC-MEM-010</text>
+  <text x="638" y="193" font-family="sans-serif" font-size="12" fill="#6b7280">독자: 백엔드 · 프론트 · QA</text>
+
+  <!-- Traceability Bar -->
+  <rect x="28" y="238" width="824" height="38" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="440" y="262" font-family="sans-serif" font-size="13" font-weight="600" fill="#1e40af" text-anchor="middle">추적성 매핑(Traceability): REQ-MEM-001 (범위) ↔ SCR-MEM-010 (화면 번호 주석) ↔ FUNC-MEM-010 (로직·테스트 케이스)</text>
+</svg>
